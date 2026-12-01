@@ -1,0 +1,1001 @@
+{
+  "schemaVersion": 2,
+  "curricula": {
+    "nsw": {
+      "label": "NSW (NESA)",
+      "status": "available",
+      "years": {
+        "7": [
+          "year7_integers_hub",
+          "year7_fdp_hub",
+          "year7_ratios_rates_hub",
+          "year7_algebraic_techniques_hub",
+          "year7_equations_hub",
+          "year7_linear_relationships_hub",
+          "year7_measurement_hub",
+          "year7_angle_relationships_hub",
+          "year7_properties_of_geometrical_figures_hub",
+          "year7_data_classification_and_visualisation_hub",
+          "year7_data_analysis_hub",
+          "year7_probability_hub"
+        ],
+        "8": [
+          "year8_algebra_hub",
+          "year8_linear_hub",
+          "year8_fdp_hub",
+          "year8_quadrilaterals_hub",
+          "year8_rates_ratios_hub",
+          "year8_number_hub",
+          "year8_financial_hub",
+          "year8_equations_hub",
+          "year8_circles_hub",
+          "year8_indices_hub",
+          "year8_measurement_hub",
+          "year8_pythagoras_hub",
+          "year8_data_hub",
+          "year8_probability_hub"
+        ],
+        "9": [
+          "year9_algebraic_techniques_hub",
+          "year9_data_analysis_hub",
+          "year9_equations_hub",
+          "year9_financial_mathematics_hub",
+          "year9_indices_hub",
+          "year9_linear_relationships_hub",
+          "year9_nonlinear_relationships_hub",
+          "year9_numbers_of_any_magnitude_hub",
+          "year9_trigonometry_hub"
+        ],
+        "10": [
+          "year10-core-are",
+          "year10-core-dat",
+          "year10-core-fin",
+          "year10-core-lin",
+          "year10-core-nli",
+          "year10-core-pro",
+          "year10-core-geo",
+          "year10-core-trg",
+          "year10-core-vol"
+        ]
+      },
+      "mappingStatus": "existing-pathway"
+    },
+    "vic": {
+      "label": "Victoria (testing preview)",
+      "status": "available",
+      "years": {
+        "7": [
+          "vic-level-7"
+        ],
+        "8": [
+          "vic-level-8"
+        ],
+        "9": [
+          "vic-level-9"
+        ],
+        "10": [
+          "vic-level-10",
+          "vic-level-10A"
+        ]
+      },
+      "mappingStatus": "preliminary-review-testing"
+    },
+    "ac-v9": {
+      "label": "Australian Curriculum v9",
+      "status": "planned",
+      "years": {
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": []
+      },
+      "mappingStatus": "unreviewed"
+    }
+  },
+  "resources": {
+    "year7_integers_hub": {
+      "title": "Integers",
+      "url": "year7_integers_hub.html",
+      "id": "year7_integers_hub",
+      "topicId": "integers",
+      "skillIds": [
+        "integers.direction-and-magnitude.year7_integers_hub",
+        "integers.number-lines-and-ordering.year7_integers_hub",
+        "integers.adding-integers.year7_integers_hub",
+        "integers.subtracting-integers.year7_integers_hub",
+        "integers.directed-number-sentences.year7_integers_hub",
+        "integers.multiplying-integers.year7_integers_hub",
+        "integers.dividing-integers.year7_integers_hub",
+        "integers.grouping-symbols-and-powers.year7_integers_hub",
+        "integers.mixed-operations.year7_integers_hub",
+        "integers.problem-solving-and-digital-checks.year7_integers_hub"
+      ]
+    },
+    "year7_fdp_hub": {
+      "title": "Fractions, Decimals and Percentages",
+      "url": "year7_fdp_hub.html",
+      "id": "year7_fdp_hub",
+      "topicId": "fractions-decimals-percentages",
+      "skillIds": [
+        "fractions-decimals-percentages.equivalent-fractions-and-hcf.year7_fdp_hub",
+        "fractions-decimals-percentages.comparing-fractions-and-mixed-numbers.year7_fdp_hub",
+        "fractions-decimals-percentages.decimal-place-value-and-rounding.year7_fdp_hub",
+        "fractions-decimals-percentages.terminating-recurring-and-irrational-numbers.year7_fdp_hub",
+        "fractions-decimals-percentages.converting-fractions-decimals-and-percentages.year7_fdp_hub",
+        "fractions-decimals-percentages.ordering-signed-numbers-and-fdp.year7_fdp_hub",
+        "fractions-decimals-percentages.adding-and-subtracting-fractions.year7_fdp_hub",
+        "fractions-decimals-percentages.multiplying-and-dividing-fractions.year7_fdp_hub",
+        "fractions-decimals-percentages.decimal-operations.year7_fdp_hub",
+        "fractions-decimals-percentages.fractions-and-percentages-of-quantities.year7_fdp_hub",
+        "fractions-decimals-percentages.percentage-change-and-financial-maths.year7_fdp_hub",
+        "fractions-decimals-percentages.unitary-method-and-problem-solving.year7_fdp_hub"
+      ]
+    },
+    "year7_ratios_rates_hub": {
+      "title": "Ratios and Rates",
+      "url": "year7_ratios_rates_hub.html",
+      "id": "year7_ratios_rates_hub",
+      "topicId": "ratios-rates",
+      "skillIds": [
+        "ratios-rates.understanding-ratios.year7_ratios_rates_hub",
+        "ratios-rates.equivalent-and-simplified-ratios.year7_ratios_rates_hub",
+        "ratios-rates.ratios-with-different-units.year7_ratios_rates_hub",
+        "ratios-rates.sharing-in-a-ratio.year7_ratios_rates_hub",
+        "ratios-rates.unitary-method.year7_ratios_rates_hub",
+        "ratios-rates.understanding-rates.year7_ratios_rates_hub",
+        "ratios-rates.best-buys.year7_ratios_rates_hub",
+        "ratios-rates.speed-distance-and-time.year7_ratios_rates_hub",
+        "ratios-rates.converting-rates.year7_ratios_rates_hub",
+        "ratios-rates.distance-time-graphs.year7_ratios_rates_hub",
+        "ratios-rates.constructing-distance-time-graphs.year7_ratios_rates_hub",
+        "ratios-rates.scale-and-proportional-reasoning.year7_ratios_rates_hub"
+      ]
+    },
+    "year7_algebraic_techniques_hub": {
+      "title": "Algebraic Techniques",
+      "url": "year7_algebraic_techniques_hub.html",
+      "id": "year7_algebraic_techniques_hub",
+      "topicId": "algebra",
+      "skillIds": [
+        "algebra.algebraic-notation.year7_algebraic_techniques_hub",
+        "algebra.terms-coefficients-and-constants.year7_algebraic_techniques_hub",
+        "algebra.number-properties.year7_algebraic_techniques_hub",
+        "algebra.writing-expressions.year7_algebraic_techniques_hub",
+        "algebra.substitution.year7_algebraic_techniques_hub",
+        "algebra.number-patterns.year7_algebraic_techniques_hub",
+        "algebra.collecting-like-terms.year7_algebraic_techniques_hub",
+        "algebra.multiplying-terms.year7_algebraic_techniques_hub",
+        "algebra.dividing-terms.year7_algebraic_techniques_hub",
+        "algebra.expanding-brackets.year7_algebraic_techniques_hub",
+        "algebra.factorising.year7_algebraic_techniques_hub",
+        "algebra.applications-and-reasoning.year7_algebraic_techniques_hub"
+      ]
+    },
+    "year7_equations_hub": {
+      "title": "Equations",
+      "url": "year7_equations_hub.html",
+      "id": "year7_equations_hub",
+      "topicId": "equations",
+      "skillIds": [
+        "equations.expressions-and-equations.year7_equations_hub",
+        "equations.equality-and-balance.year7_equations_hub",
+        "equations.addition-and-subtraction.year7_equations_hub",
+        "equations.multiplication-and-division.year7_equations_hub",
+        "equations.two-step-equations.year7_equations_hub",
+        "equations.fractional-and-negative-solutions.year7_equations_hub",
+        "equations.unknowns-on-both-sides.year7_equations_hub",
+        "equations.checking-by-substitution.year7_equations_hub",
+        "equations.word-problems.year7_equations_hub",
+        "equations.equations-from-formulas.year7_equations_hub",
+        "equations.simple-quadratic-equations.year7_equations_hub",
+        "equations.quadratics-in-context-and-exact-answers.year7_equations_hub"
+      ]
+    },
+    "year7_linear_relationships_hub": {
+      "title": "Linear Relationships",
+      "url": "year7_linear_relationships_hub.html",
+      "id": "year7_linear_relationships_hub",
+      "topicId": "linear-relationships",
+      "skillIds": [
+        "linear-relationships.the-cartesian-plane.year7_linear_relationships_hub",
+        "linear-relationships.fractional-coordinates.year7_linear_relationships_hub",
+        "linear-relationships.geometric-patterns.year7_linear_relationships_hub",
+        "linear-relationships.increasing-and-decreasing-patterns.year7_linear_relationships_hub",
+        "linear-relationships.rules-and-substitution.year7_linear_relationships_hub",
+        "linear-relationships.tables-of-values.year7_linear_relationships_hub",
+        "linear-relationships.drawing-straight-line-graphs.year7_linear_relationships_hub",
+        "linear-relationships.comparing-graphs.year7_linear_relationships_hub",
+        "linear-relationships.linear-and-non-linear-relationships.year7_linear_relationships_hub",
+        "linear-relationships.real-world-linear-models.year7_linear_relationships_hub",
+        "linear-relationships.solving-equations-graphically.year7_linear_relationships_hub",
+        "linear-relationships.intersecting-lines.year7_linear_relationships_hub"
+      ]
+    },
+    "year7_measurement_hub": {
+      "title": "Length, Area and Volume",
+      "url": "year7_measurement_hub.html",
+      "id": "year7_measurement_hub",
+      "topicId": "measurement",
+      "skillIds": [
+        "measurement.metric-length.year7_measurement_hub",
+        "measurement.perimeter-of-polygons.year7_measurement_hub",
+        "measurement.composite-perimeter.year7_measurement_hub",
+        "measurement.area-units.year7_measurement_hub",
+        "measurement.rectangles-and-triangles.year7_measurement_hub",
+        "measurement.parallelograms.year7_measurement_hub",
+        "measurement.trapeziums-rhombuses-and-kites.year7_measurement_hub",
+        "measurement.composite-area.year7_measurement_hub",
+        "measurement.circles.year7_measurement_hub",
+        "measurement.volume-and-capacity-units.year7_measurement_hub",
+        "measurement.volume-of-prisms.year7_measurement_hub",
+        "measurement.multi-step-measurement.year7_measurement_hub"
+      ]
+    },
+    "year7_angle_relationships_hub": {
+      "title": "Angle Relationships",
+      "url": "year7_angle_relationships_hub.html",
+      "id": "year7_angle_relationships_hub",
+      "topicId": "angles",
+      "skillIds": [
+        "angles.geometry-notation.year7_angle_relationships_hub",
+        "angles.classifying-and-measuring-angles.year7_angle_relationships_hub",
+        "angles.complementary-and-adjacent-angles.year7_angle_relationships_hub",
+        "angles.supplementary-angles.year7_angle_relationships_hub",
+        "angles.angles-around-a-point.year7_angle_relationships_hub",
+        "angles.vertically-opposite-angles.year7_angle_relationships_hub",
+        "angles.parallel-and-perpendicular-lines.year7_angle_relationships_hub",
+        "angles.corresponding-angles.year7_angle_relationships_hub",
+        "angles.alternate-angles.year7_angle_relationships_hub",
+        "angles.co-interior-angles.year7_angle_relationships_hub",
+        "angles.proving-lines-parallel.year7_angle_relationships_hub",
+        "angles.multi-step-angle-reasoning.year7_angle_relationships_hub"
+      ]
+    },
+    "year7_properties_of_geometrical_figures_hub": {
+      "title": "Properties of Geometrical Figures",
+      "url": "year7_properties_of_geometrical_figures_hub.html",
+      "id": "year7_properties_of_geometrical_figures_hub",
+      "topicId": "geometry",
+      "skillIds": [
+        "geometry.naming-and-labelling-figures.year7_properties_of_geometrical_figures_hub",
+        "geometry.triangles-by-side-length.year7_properties_of_geometrical_figures_hub",
+        "geometry.triangles-by-angle.year7_properties_of_geometrical_figures_hub",
+        "geometry.triangle-angle-sum.year7_properties_of_geometrical_figures_hub",
+        "geometry.exterior-angles.year7_properties_of_geometrical_figures_hub",
+        "geometry.isosceles-and-equilateral-angles.year7_properties_of_geometrical_figures_hub",
+        "geometry.convex-and-non-convex-quadrilaterals.year7_properties_of_geometrical_figures_hub",
+        "geometry.parallelograms-rectangles-and-squares.year7_properties_of_geometrical_figures_hub",
+        "geometry.rhombuses-kites-and-trapeziums.year7_properties_of_geometrical_figures_hub",
+        "geometry.quadrilateral-classification.year7_properties_of_geometrical_figures_hub",
+        "geometry.quadrilateral-angle-sum.year7_properties_of_geometrical_figures_hub",
+        "geometry.multi-step-geometrical-reasoning.year7_properties_of_geometrical_figures_hub"
+      ]
+    },
+    "year7_data_classification_and_visualisation_hub": {
+      "title": "Data Classification and Visualisation",
+      "url": "year7_data_classification_and_visualisation_hub.html",
+      "id": "year7_data_classification_and_visualisation_hub",
+      "topicId": "data-visualisation",
+      "skillIds": [
+        "data-visualisation.variables-and-data-types.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.frequency-tables.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.column-graphs.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.dot-plots.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.stem-and-leaf-plots.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.pictograms.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.sector-graphs.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.divided-bar-graphs.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.frequency-histograms.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.frequency-polygons.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.line-graphs-and-predictions.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.choosing-graphs-and-misleading-displays.year7_data_classification_and_visualisation_hub"
+      ]
+    },
+    "year7_data_analysis_hub": {
+      "title": "Data Analysis",
+      "url": "year7_data_analysis_hub.html",
+      "id": "year7_data_analysis_hub",
+      "topicId": "data-analysis",
+      "skillIds": [
+        "data-analysis.mean.year7_data_analysis_hub",
+        "data-analysis.median.year7_data_analysis_hub",
+        "data-analysis.mode-and-modality.year7_data_analysis_hub",
+        "data-analysis.range.year7_data_analysis_hub",
+        "data-analysis.frequency-tables.year7_data_analysis_hub",
+        "data-analysis.digital-tools.year7_data_analysis_hub",
+        "data-analysis.comparing-datasets.year7_data_analysis_hub",
+        "data-analysis.clusters-gaps-and-outliers.year7_data_analysis_hub",
+        "data-analysis.adding-and-removing-values.year7_data_analysis_hub",
+        "data-analysis.outliers-and-choosing-a-measure.year7_data_analysis_hub",
+        "data-analysis.shape-of-distributions.year7_data_analysis_hub",
+        "data-analysis.census-samples-and-conclusions.year7_data_analysis_hub"
+      ]
+    },
+    "year7_probability_hub": {
+      "title": "Probability",
+      "url": "year7_probability_hub.html",
+      "id": "year7_probability_hub",
+      "topicId": "probability",
+      "skillIds": [
+        "probability.probability-scale.year7_probability_hub",
+        "probability.outcomes-and-sample-spaces.year7_probability_hub",
+        "probability.events-and-equally-likely-outcomes.year7_probability_hub",
+        "probability.theoretical-probability.year7_probability_hub",
+        "probability.fractions-decimals-and-percentages.year7_probability_hub",
+        "probability.total-probability.year7_probability_hub",
+        "probability.complementary-events.year7_probability_hub",
+        "probability.complement-rule.year7_probability_hub",
+        "probability.observed-probability.year7_probability_hub",
+        "probability.expected-frequency.year7_probability_hub",
+        "probability.simulations-and-relative-frequency.year7_probability_hub",
+        "probability.comparing-observed-and-theoretical-probability.year7_probability_hub"
+      ]
+    },
+    "year8_algebra_hub": {
+      "title": "Algebra",
+      "url": "year8_algebra_hub.html",
+      "id": "year8_algebra_hub",
+      "topicId": "algebra",
+      "skillIds": [
+        "algebra.variables-and-expressions.year8_algebra_hub",
+        "algebra.substitution-with-negatives.year8_algebra_hub",
+        "algebra.patterns-and-arithmetic-laws.year8_algebra_hub",
+        "algebra.collecting-like-terms.year8_algebra_hub",
+        "algebra.products-and-quotients.year8_algebra_hub",
+        "algebra.algebraic-fractions.year8_algebra_hub",
+        "algebra.expanding-brackets.year8_algebra_hub",
+        "algebra.expanding-and-simplifying.year8_algebra_hub",
+        "algebra.factors-of-algebraic-terms.year8_algebra_hub",
+        "algebra.factorising-expressions.year8_algebra_hub",
+        "algebra.mixed-operations.year8_algebra_hub",
+        "algebra.applications-and-verification.year8_algebra_hub"
+      ]
+    },
+    "year8_linear_hub": {
+      "title": "Linear Relationships",
+      "url": "year8_linear_hub.html",
+      "id": "year8_linear_hub",
+      "topicId": "linear-relationships",
+      "skillIds": [
+        "linear-relationships.coordinates-including-fractions.year8_linear_hub",
+        "linear-relationships.geometric-patterns.year8_linear_hub",
+        "linear-relationships.increasing-and-decreasing-patterns.year8_linear_hub",
+        "linear-relationships.finding-a-rule.year8_linear_hub",
+        "linear-relationships.tables-of-values.year8_linear_hub",
+        "linear-relationships.graphing-linear-relationships.year8_linear_hub",
+        "linear-relationships.comparing-straight-lines.year8_linear_hub",
+        "linear-relationships.checking-points.year8_linear_hub",
+        "linear-relationships.real-life-linear-models.year8_linear_hub",
+        "linear-relationships.graphical-solutions.year8_linear_hub",
+        "linear-relationships.intersecting-lines.year8_linear_hub",
+        "linear-relationships.moving-between-representations.year8_linear_hub"
+      ]
+    },
+    "year8_fdp_hub": {
+      "title": "Fractions, Decimals and Percentages",
+      "url": "year8_fdp_hub.html",
+      "id": "year8_fdp_hub",
+      "topicId": "fractions-decimals-percentages",
+      "skillIds": [
+        "fractions-decimals-percentages.rational-and-irrational-numbers.year8_fdp_hub",
+        "fractions-decimals-percentages.recurring-decimals.year8_fdp_hub",
+        "fractions-decimals-percentages.adding-and-subtracting-fractions.year8_fdp_hub",
+        "fractions-decimals-percentages.multiplying-fractions.year8_fdp_hub",
+        "fractions-decimals-percentages.dividing-fractions.year8_fdp_hub",
+        "fractions-decimals-percentages.decimal-calculations.year8_fdp_hub",
+        "fractions-decimals-percentages.conversions.year8_fdp_hub",
+        "fractions-decimals-percentages.percentage-of-a-quantity.year8_fdp_hub",
+        "fractions-decimals-percentages.percentage-change.year8_fdp_hub",
+        "fractions-decimals-percentages.percentage-multipliers.year8_fdp_hub",
+        "fractions-decimals-percentages.reverse-percentages.year8_fdp_hub",
+        "fractions-decimals-percentages.gst-and-profit.year8_fdp_hub"
+      ]
+    },
+    "year8_quadrilaterals_hub": {
+      "title": "Geometry and Angle Relationships",
+      "url": "year8_quadrilaterals_hub.html",
+      "id": "year8_quadrilaterals_hub",
+      "topicId": "geometry",
+      "skillIds": [
+        "geometry.quadrilateral-properties.year8_quadrilaterals_hub",
+        "geometry.triangle-angle-sum.year8_quadrilaterals_hub",
+        "geometry.exterior-angles.year8_quadrilaterals_hub",
+        "geometry.isosceles-triangles.year8_quadrilaterals_hub",
+        "geometry.quadrilateral-angle-sum.year8_quadrilaterals_hub",
+        "geometry.parallelogram-angles.year8_quadrilaterals_hub",
+        "geometry.rhombus-diagonals.year8_quadrilaterals_hub",
+        "geometry.kite-properties.year8_quadrilaterals_hub",
+        "geometry.trapezium-angles.year8_quadrilaterals_hub",
+        "geometry.parallel-line-reasoning.year8_quadrilaterals_hub",
+        "geometry.missing-sides.year8_quadrilaterals_hub",
+        "geometry.multi-step-angle-reasoning.year8_quadrilaterals_hub"
+      ]
+    },
+    "year8_rates_ratios_hub": {
+      "title": "Rates and Ratios",
+      "url": "year8_rates_ratios_hub.html",
+      "id": "year8_rates_ratios_hub",
+      "topicId": "ratios-rates",
+      "skillIds": [
+        "ratios-rates.simplifying-ratios.year8_rates_ratios_hub",
+        "ratios-rates.equivalent-ratios.year8_rates_ratios_hub",
+        "ratios-rates.sharing-in-a-ratio.year8_rates_ratios_hub",
+        "ratios-rates.ratios-with-units.year8_rates_ratios_hub",
+        "ratios-rates.unit-rates.year8_rates_ratios_hub",
+        "ratios-rates.best-buys.year8_rates_ratios_hub",
+        "ratios-rates.direct-proportion.year8_rates_ratios_hub",
+        "ratios-rates.scale-drawings.year8_rates_ratios_hub",
+        "ratios-rates.speed-distance-and-time.year8_rates_ratios_hub",
+        "ratios-rates.converting-rates.year8_rates_ratios_hub",
+        "ratios-rates.distance-time-graphs.year8_rates_ratios_hub",
+        "ratios-rates.multi-stage-journeys.year8_rates_ratios_hub"
+      ]
+    },
+    "year8_number_hub": {
+      "title": "Number and Rational Numbers",
+      "url": "year8_number_hub.html",
+      "id": "year8_number_hub",
+      "topicId": "rational-numbers",
+      "skillIds": [
+        "rational-numbers.integer-direction-and-magnitude.year8_number_hub",
+        "rational-numbers.adding-integers.year8_number_hub",
+        "rational-numbers.subtracting-integers.year8_number_hub",
+        "rational-numbers.multiplying-integers.year8_number_hub",
+        "rational-numbers.dividing-integers.year8_number_hub",
+        "rational-numbers.order-of-operations.year8_number_hub",
+        "rational-numbers.divisibility.year8_number_hub",
+        "rational-numbers.common-factors.year8_number_hub",
+        "rational-numbers.rational-numbers.year8_number_hub",
+        "rational-numbers.ordering-rational-numbers.year8_number_hub",
+        "rational-numbers.fraction-operations.year8_number_hub",
+        "rational-numbers.recurring-decimals-and-checking.year8_number_hub"
+      ]
+    },
+    "year8_financial_hub": {
+      "title": "Financial Mathematics",
+      "url": "year8_financial_hub.html",
+      "id": "year8_financial_hub",
+      "topicId": "financial-mathematics",
+      "skillIds": [
+        "financial-mathematics.percentage-of-a-price.year8_financial_hub",
+        "financial-mathematics.discounts.year8_financial_hub",
+        "financial-mathematics.price-increases.year8_financial_hub",
+        "financial-mathematics.gst-added.year8_financial_hub",
+        "financial-mathematics.gst-included.year8_financial_hub",
+        "financial-mathematics.profit.year8_financial_hub",
+        "financial-mathematics.loss.year8_financial_hub",
+        "financial-mathematics.profit-as-a-percentage-of-cost.year8_financial_hub",
+        "financial-mathematics.loss-percentage.year8_financial_hub",
+        "financial-mathematics.profit-margin.year8_financial_hub",
+        "financial-mathematics.reverse-percentages.year8_financial_hub",
+        "financial-mathematics.successive-changes.year8_financial_hub"
+      ]
+    },
+    "year8_equations_hub": {
+      "title": "Equations",
+      "url": "year8_equations_hub.html",
+      "id": "year8_equations_hub",
+      "topicId": "equations",
+      "skillIds": [
+        "equations.expressions-and-equations.year8_equations_hub",
+        "equations.one-step-addition-and-subtraction.year8_equations_hub",
+        "equations.one-step-multiplication-and-division.year8_equations_hub",
+        "equations.two-step-equations.year8_equations_hub",
+        "equations.negative-coefficients.year8_equations_hub",
+        "equations.fractional-equations.year8_equations_hub",
+        "equations.non-integer-solutions.year8_equations_hub",
+        "equations.unknown-on-both-sides.year8_equations_hub",
+        "equations.word-problems.year8_equations_hub",
+        "equations.verification-by-substitution.year8_equations_hub",
+        "equations.substitution-into-formulas.year8_equations_hub",
+        "equations.quadratic-equations.year8_equations_hub"
+      ]
+    },
+    "year8_circles_hub": {
+      "title": "Circles",
+      "url": "year8_circles_hub.html",
+      "id": "year8_circles_hub",
+      "topicId": "circles",
+      "skillIds": [
+        "circles.circle-features.year8_circles_hub",
+        "circles.discovering.year8_circles_hub",
+        "circles.circumference.year8_circles_hub",
+        "circles.finding-radius-or-diameter.year8_circles_hub",
+        "circles.arc-length.year8_circles_hub",
+        "circles.sector-perimeter.year8_circles_hub",
+        "circles.semicircle-and-quadrant-perimeter.year8_circles_hub",
+        "circles.area-of-a-circle.year8_circles_hub",
+        "circles.area-of-a-sector.year8_circles_hub",
+        "circles.composite-perimeter.year8_circles_hub",
+        "circles.composite-area.year8_circles_hub",
+        "circles.applications-and-rounding.year8_circles_hub"
+      ]
+    },
+    "year8_indices_hub": {
+      "title": "Indices and Powers",
+      "url": "year8_indices_hub.html",
+      "id": "year8_indices_hub",
+      "topicId": "indices",
+      "skillIds": [
+        "indices.index-notation.year8_indices_hub",
+        "indices.powers-of-ten.year8_indices_hub",
+        "indices.divisibility-and-prime-factors.year8_indices_hub",
+        "indices.squares-and-square-roots.year8_indices_hub",
+        "indices.cubes-and-cube-roots.year8_indices_hub",
+        "indices.estimating-roots.year8_indices_hub",
+        "indices.multiplication-law.year8_indices_hub",
+        "indices.division-law.year8_indices_hub",
+        "indices.power-of-a-power.year8_indices_hub",
+        "indices.zero-index.year8_indices_hub",
+        "indices.negative-bases-and-order-of-operations.year8_indices_hub",
+        "indices.mixed-powers-and-roots.year8_indices_hub"
+      ]
+    },
+    "year8_measurement_hub": {
+      "title": "Measurement",
+      "url": "year8_measurement_hub.html",
+      "id": "year8_measurement_hub",
+      "topicId": "measurement",
+      "skillIds": [
+        "measurement.length-conversions.year8_measurement_hub",
+        "measurement.area-conversions.year8_measurement_hub",
+        "measurement.composite-perimeter.year8_measurement_hub",
+        "measurement.composite-area.year8_measurement_hub",
+        "measurement.triangle-area.year8_measurement_hub",
+        "measurement.trapezium-area.year8_measurement_hub",
+        "measurement.volume-conversions.year8_measurement_hub",
+        "measurement.capacity.year8_measurement_hub",
+        "measurement.rectangular-prisms.year8_measurement_hub",
+        "measurement.triangular-prisms.year8_measurement_hub",
+        "measurement.cylinders.year8_measurement_hub",
+        "measurement.measurement-applications.year8_measurement_hub"
+      ]
+    },
+    "year8_pythagoras_hub": {
+      "title": "Pythagoras’ Theorem",
+      "url": "year8_pythagoras_hub.html",
+      "id": "year8_pythagoras_hub",
+      "topicId": "pythagoras",
+      "skillIds": [
+        "pythagoras.identifying-the-hypotenuse.year8_pythagoras_hub",
+        "pythagoras.squares-and-square-roots.year8_pythagoras_hub",
+        "pythagoras.the-theorem.year8_pythagoras_hub",
+        "pythagoras.finding-the-hypotenuse.year8_pythagoras_hub",
+        "pythagoras.finding-a-shorter-side.year8_pythagoras_hub",
+        "pythagoras.checking-right-triangles.year8_pythagoras_hub",
+        "pythagoras.pythagorean-triples.year8_pythagoras_hub",
+        "pythagoras.rectangle-diagonals.year8_pythagoras_hub",
+        "pythagoras.ladders-and-walls.year8_pythagoras_hub",
+        "pythagoras.horizontal-and-vertical-distance.year8_pythagoras_hub",
+        "pythagoras.multi-step-applications.year8_pythagoras_hub",
+        "pythagoras.checking-and-interpreting-answers.year8_pythagoras_hub"
+      ]
+    },
+    "year8_data_hub": {
+      "title": "Data Analysis",
+      "url": "year8_data_hub.html",
+      "id": "year8_data_hub",
+      "topicId": "data-analysis",
+      "skillIds": [
+        "data-analysis.mean.year8_data_hub",
+        "data-analysis.median.year8_data_hub",
+        "data-analysis.mode-and-range.year8_data_hub",
+        "data-analysis.frequency-tables.year8_data_hub",
+        "data-analysis.dot-plots.year8_data_hub",
+        "data-analysis.stem-and-leaf-plots.year8_data_hub",
+        "data-analysis.histograms.year8_data_hub",
+        "data-analysis.distribution-shape.year8_data_hub",
+        "data-analysis.outliers.year8_data_hub",
+        "data-analysis.choosing-measures.year8_data_hub",
+        "data-analysis.sampling-and-bias.year8_data_hub",
+        "data-analysis.comparing-distributions.year8_data_hub"
+      ]
+    },
+    "year8_probability_hub": {
+      "title": "Probability",
+      "url": "year8_probability_hub.html",
+      "id": "year8_probability_hub",
+      "topicId": "probability",
+      "skillIds": [
+        "probability.sample-spaces.year8_probability_hub",
+        "probability.theoretical-probability.year8_probability_hub",
+        "probability.complementary-events.year8_probability_hub",
+        "probability.unequal-spinner-sectors.year8_probability_hub",
+        "probability.two-stage-experiments.year8_probability_hub",
+        "probability.tables-of-outcomes.year8_probability_hub",
+        "probability.mutually-exclusive-events.year8_probability_hub",
+        "probability.experimental-probability.year8_probability_hub",
+        "probability.expected-frequency.year8_probability_hub",
+        "probability.simulations.year8_probability_hub",
+        "probability.long-run-relative-frequency.year8_probability_hub",
+        "probability.comparing-chance-models.year8_probability_hub"
+      ]
+    },
+    "year9_algebraic_techniques_hub": {
+      "title": "Algebraic Techniques A",
+      "url": "year9_algebraic_techniques_hub.html",
+      "id": "year9_algebraic_techniques_hub",
+      "topicId": "algebra",
+      "skillIds": [
+        "algebra.collecting-like-terms.year9_algebraic_techniques_hub",
+        "algebra.simplifying-fractions.year9_algebraic_techniques_hub",
+        "algebra.adding-fractions.year9_algebraic_techniques_hub",
+        "algebra.subtracting-fractions.year9_algebraic_techniques_hub",
+        "algebra.multiplying-fractions.year9_algebraic_techniques_hub",
+        "algebra.dividing-fractions.year9_algebraic_techniques_hub",
+        "algebra.expanding-brackets.year9_algebraic_techniques_hub",
+        "algebra.expanding-and-simplifying.year9_algebraic_techniques_hub",
+        "algebra.binomial-products.year9_algebraic_techniques_hub",
+        "algebra.signed-binomial-products.year9_algebraic_techniques_hub",
+        "algebra.mixed-operations.year9_algebraic_techniques_hub",
+        "algebra.error-analysis.year9_algebraic_techniques_hub"
+      ]
+    },
+    "year9_data_analysis_hub": {
+      "title": "Data Analysis A",
+      "url": "year9_data_analysis_hub.html",
+      "id": "year9_data_analysis_hub",
+      "topicId": "data-analysis",
+      "skillIds": [
+        "data-analysis.centre-and-spread.year9_data_analysis_hub",
+        "data-analysis.quartiles.year9_data_analysis_hub",
+        "data-analysis.five-number-summaries.year9_data_analysis_hub",
+        "data-analysis.interquartile-range.year9_data_analysis_hub",
+        "data-analysis.constructing-box-plots.year9_data_analysis_hub",
+        "data-analysis.reading-box-plots.year9_data_analysis_hub",
+        "data-analysis.parallel-box-plots.year9_data_analysis_hub",
+        "data-analysis.quartiles-from-dot-plots.year9_data_analysis_hub",
+        "data-analysis.histograms-and-quartiles.year9_data_analysis_hub",
+        "data-analysis.skewness.year9_data_analysis_hub",
+        "data-analysis.standard-deviation.year9_data_analysis_hub",
+        "data-analysis.statistical-conclusions.year9_data_analysis_hub"
+      ]
+    },
+    "year9_equations_hub": {
+      "title": "Equations A",
+      "url": "year9_equations_hub.html",
+      "id": "year9_equations_hub",
+      "topicId": "equations",
+      "skillIds": [
+        "equations.one-step-equations.year9_equations_hub",
+        "equations.negative-coefficients.year9_equations_hub",
+        "equations.two-step-equations.year9_equations_hub",
+        "equations.grouping-symbols.year9_equations_hub",
+        "equations.unknowns-on-both-sides.year9_equations_hub",
+        "equations.one-algebraic-fraction.year9_equations_hub",
+        "equations.fraction-with-grouped-numerator.year9_equations_hub",
+        "equations.fraction-plus-constant.year9_equations_hub",
+        "equations.verifying-solutions.year9_equations_hub",
+        "equations.substitution-into-formulas.year9_equations_hub",
+        "equations.word-problems.year9_equations_hub",
+        "equations.mixed-applications.year9_equations_hub"
+      ]
+    },
+    "year9_financial_mathematics_hub": {
+      "title": "Financial Mathematics A",
+      "url": "year9_financial_mathematics_hub.html",
+      "id": "year9_financial_mathematics_hub",
+      "topicId": "financial-mathematics",
+      "skillIds": [
+        "financial-mathematics.wages-and-penalty-rates.year9_financial_mathematics_hub",
+        "financial-mathematics.commission-piecework-and-royalties.year9_financial_mathematics_hub",
+        "financial-mathematics.pay-periods.year9_financial_mathematics_hub",
+        "financial-mathematics.leave-loading.year9_financial_mathematics_hub",
+        "financial-mathematics.payg-withholding.year9_financial_mathematics_hub",
+        "financial-mathematics.taxable-income-and-tax.year9_financial_mathematics_hub",
+        "financial-mathematics.net-earnings.year9_financial_mathematics_hub",
+        "financial-mathematics.simple-interest.year9_financial_mathematics_hub",
+        "financial-mathematics.simple-interest-graphs-and-unknowns.year9_financial_mathematics_hub",
+        "financial-mathematics.buying-on-terms.year9_financial_mathematics_hub",
+        "financial-mathematics.buy-now-pay-later.year9_financial_mathematics_hub",
+        "financial-mathematics.short-term-loans.year9_financial_mathematics_hub"
+      ]
+    },
+    "year9_indices_hub": {
+      "title": "Indices A",
+      "url": "year9_indices_hub.html",
+      "id": "year9_indices_hub",
+      "topicId": "indices",
+      "skillIds": [
+        "indices.index-notation.year9_indices_hub",
+        "indices.product-law.year9_indices_hub",
+        "indices.quotient-law.year9_indices_hub",
+        "indices.power-of-a-power.year9_indices_hub",
+        "indices.power-of-a-product.year9_indices_hub",
+        "indices.power-of-a-quotient.year9_indices_hub",
+        "indices.zero-index.year9_indices_hub",
+        "indices.algebraic-products.year9_indices_hub",
+        "indices.algebraic-quotients.year9_indices_hub",
+        "indices.negative-numerical-indices.year9_indices_hub",
+        "indices.index-form.year9_indices_hub",
+        "indices.mixed-index-laws.year9_indices_hub"
+      ]
+    },
+    "year9_linear_relationships_hub": {
+      "title": "Linear Relationships A",
+      "url": "year9_linear_relationships_hub.html",
+      "id": "year9_linear_relationships_hub",
+      "topicId": "linear-relationships",
+      "skillIds": [
+        "linear-relationships.intervals-and-rise-run.year9_linear_relationships_hub",
+        "linear-relationships.gradient.year9_linear_relationships_hub",
+        "linear-relationships.positive-and-negative-gradients.year9_linear_relationships_hub",
+        "linear-relationships.horizontal-and-vertical-gradients.year9_linear_relationships_hub",
+        "linear-relationships.midpoint.year9_linear_relationships_hub",
+        "linear-relationships.distance.year9_linear_relationships_hub",
+        "linear-relationships.tables-and-graphs.year9_linear_relationships_hub",
+        "linear-relationships.intercepts.year9_linear_relationships_hub",
+        "linear-relationships.checking-points.year9_linear_relationships_hub",
+        "linear-relationships.parallel-lines.year9_linear_relationships_hub",
+        "linear-relationships.horizontal-and-vertical-lines.year9_linear_relationships_hub",
+        "linear-relationships.digital-graphing.year9_linear_relationships_hub"
+      ]
+    },
+    "year9_nonlinear_relationships_hub": {
+      "title": "Non-linear Relationships A",
+      "url": "year9_nonlinear_relationships_hub.html",
+      "id": "year9_nonlinear_relationships_hub",
+      "topicId": "nonlinear-relationships",
+      "skillIds": [
+        "nonlinear-relationships.quadratic-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratic-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.plotting-parabolas.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.recognising-parabolas.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-growth.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-decay.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.comparing-graphs.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratics-in-context.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponentials-in-context.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.digital-graphing.year9_nonlinear_relationships_hub"
+      ]
+    },
+    "year9_numbers_of_any_magnitude_hub": {
+      "title": "Numbers Of Any Magnitude",
+      "url": "year9_numbers_of_any_magnitude_hub.html",
+      "id": "year9_numbers_of_any_magnitude_hub",
+      "topicId": "magnitude",
+      "skillIds": [
+        "magnitude.metric-prefixes.year9_numbers_of_any_magnitude_hub",
+        "magnitude.large-and-small-measurements.year9_numbers_of_any_magnitude_hub",
+        "magnitude.instrument-precision.year9_numbers_of_any_magnitude_hub",
+        "magnitude.absolute-error.year9_numbers_of_any_magnitude_hub",
+        "magnitude.percentage-error.year9_numbers_of_any_magnitude_hub",
+        "magnitude.significant-figures.year9_numbers_of_any_magnitude_hub",
+        "magnitude.rounding-and-truncation.year9_numbers_of_any_magnitude_hub",
+        "magnitude.scientific-notation.year9_numbers_of_any_magnitude_hub",
+        "magnitude.negative-powers-of-ten.year9_numbers_of_any_magnitude_hub",
+        "magnitude.ordering-scientific-notation.year9_numbers_of_any_magnitude_hub",
+        "magnitude.estimating-calculations.year9_numbers_of_any_magnitude_hub",
+        "magnitude.scientific-notation-calculations.year9_numbers_of_any_magnitude_hub"
+      ]
+    },
+    "year9_trigonometry_hub": {
+      "title": "Trigonometry A",
+      "url": "year9_trigonometry_hub.html",
+      "id": "year9_trigonometry_hub",
+      "topicId": "trigonometry",
+      "skillIds": [
+        "trigonometry.side-names.year9_trigonometry_hub",
+        "trigonometry.sine-ratio.year9_trigonometry_hub",
+        "trigonometry.cosine-ratio.year9_trigonometry_hub",
+        "trigonometry.tangent-ratio.year9_trigonometry_hub",
+        "trigonometry.calculator-ratios.year9_trigonometry_hub",
+        "trigonometry.finding-opposite-sides.year9_trigonometry_hub",
+        "trigonometry.finding-adjacent-sides.year9_trigonometry_hub",
+        "trigonometry.finding-a-denominator.year9_trigonometry_hub",
+        "trigonometry.finding-angles.year9_trigonometry_hub",
+        "trigonometry.degrees-and-minutes.year9_trigonometry_hub",
+        "trigonometry.practical-applications.year9_trigonometry_hub",
+        "trigonometry.similar-triangles-and-mixed-practice.year9_trigonometry_hub"
+      ]
+    },
+    "year10-core-are": {
+      "title": "Area and Surface Area A",
+      "url": "year10-core/are.html",
+      "id": "year10-core-are",
+      "topicId": "measurement",
+      "skillIds": [
+        "measurement.composite-areas.year10-core-are",
+        "measurement.circular-composite-areas.year10-core-are",
+        "measurement.practical-area-and-cost.year10-core-are",
+        "measurement.faces-and-edges.year10-core-are",
+        "measurement.recognising-nets.year10-core-are",
+        "measurement.constructing-prism-nets.year10-core-are",
+        "measurement.rectangular-prism-surface-area.year10-core-are",
+        "measurement.triangular-prism-surface-area.year10-core-are",
+        "measurement.cylinder-curved-surface.year10-core-are",
+        "measurement.closed-cylinders.year10-core-are",
+        "measurement.open-cylinders.year10-core-are",
+        "measurement.composite-solids.year10-core-are"
+      ]
+    },
+    "year10-core-dat": {
+      "title": "Data Analysis B",
+      "url": "year10-core/dat.html",
+      "id": "year10-core-dat",
+      "topicId": "data-analysis",
+      "skillIds": [
+        "data-analysis.univariate-and-bivariate-data.year10-core-dat",
+        "data-analysis.collecting-paired-data.year10-core-dat",
+        "data-analysis.independent-and-dependent-variables.year10-core-dat",
+        "data-analysis.constructing-scatter-plots.year10-core-dat",
+        "data-analysis.direction-of-association.year10-core-dat",
+        "data-analysis.strength-of-association.year10-core-dat",
+        "data-analysis.form-of-association.year10-core-dat",
+        "data-analysis.association-and-causation.year10-core-dat",
+        "data-analysis.line-of-best-fit-by-eye.year10-core-dat",
+        "data-analysis.interpolation.year10-core-dat",
+        "data-analysis.extrapolation.year10-core-dat",
+        "data-analysis.model-limitations.year10-core-dat"
+      ]
+    },
+    "year10-core-fin": {
+      "title": "Financial Mathematics B",
+      "url": "year10-core/fin.html",
+      "id": "year10-core-fin",
+      "topicId": "financial-mathematics",
+      "skillIds": [
+        "financial-mathematics.simple-interest-recap.year10-core-fin",
+        "financial-mathematics.compounding-by-repetition.year10-core-fin",
+        "financial-mathematics.growth-factors.year10-core-fin",
+        "financial-mathematics.compound-interest-formula.year10-core-fin",
+        "financial-mathematics.interest-earned.year10-core-fin",
+        "financial-mathematics.compounding-periods.year10-core-fin",
+        "financial-mathematics.digital-tools.year10-core-fin",
+        "financial-mathematics.simple-versus-compound.year10-core-fin",
+        "financial-mathematics.depreciation-factor.year10-core-fin",
+        "financial-mathematics.depreciation-formula.year10-core-fin",
+        "financial-mathematics.loss-in-value.year10-core-fin",
+        "financial-mathematics.comparing-financial-models.year10-core-fin"
+      ]
+    },
+    "year10-core-lin": {
+      "title": "Linear Relationships B",
+      "url": "year10-core/lin.html",
+      "id": "year10-core-lin",
+      "topicId": "linear-relationships",
+      "skillIds": [
+        "linear-relationships.slope-intercept-form.year10-core-lin",
+        "linear-relationships.writing-equations.year10-core-lin",
+        "linear-relationships.graphing-positive-gradients.year10-core-lin",
+        "linear-relationships.graphing-negative-gradients.year10-core-lin",
+        "linear-relationships.fractional-gradients.year10-core-lin",
+        "linear-relationships.reading-a-graph.year10-core-lin",
+        "linear-relationships.changing-gradient.year10-core-lin",
+        "linear-relationships.real-life-linear-models.year10-core-lin",
+        "linear-relationships.parallel-lines.year10-core-lin",
+        "linear-relationships.perpendicular-gradients.year10-core-lin",
+        "linear-relationships.parallel-line-through-a-point.year10-core-lin",
+        "linear-relationships.perpendicular-line-through-a-point.year10-core-lin"
+      ]
+    },
+    "year10-core-nli": {
+      "title": "Non-linear Relationships B",
+      "url": "year10-core/nli.html",
+      "id": "year10-core-nli",
+      "topicId": "nonlinear-relationships",
+      "skillIds": [
+        "nonlinear-relationships.parabolas.year10-core-nli",
+        "nonlinear-relationships.quadratic-tables.year10-core-nli",
+        "nonlinear-relationships.concavity-and-width.year10-core-nli",
+        "nonlinear-relationships.vertical-translations.year10-core-nli",
+        "nonlinear-relationships.identifying-quadratic-equations.year10-core-nli",
+        "nonlinear-relationships.exponential-growth.year10-core-nli",
+        "nonlinear-relationships.exponential-decay.year10-core-nli",
+        "nonlinear-relationships.asymptotes-and-intercepts.year10-core-nli",
+        "nonlinear-relationships.matching-graphs.year10-core-nli",
+        "nonlinear-relationships.graphical-simultaneous-equations.year10-core-nli",
+        "nonlinear-relationships.number-of-solutions.year10-core-nli",
+        "nonlinear-relationships.modelling-and-checking.year10-core-nli"
+      ]
+    },
+    "year10-core-pro": {
+      "title": "Probability A",
+      "url": "year10-core/pro.html",
+      "id": "year10-core-pro",
+      "topicId": "probability",
+      "skillIds": [
+        "probability.sample-spaces.year10-core-pro",
+        "probability.independent-events.year10-core-pro",
+        "probability.dependent-events.year10-core-pro",
+        "probability.tree-diagrams.year10-core-pro",
+        "probability.with-replacement.year10-core-pro",
+        "probability.without-replacement.year10-core-pro",
+        "probability.array-diagrams.year10-core-pro",
+        "probability.at-least-one.year10-core-pro",
+        "probability.exactly-one.year10-core-pro",
+        "probability.experimental-probability.year10-core-pro",
+        "probability.designing-simulations.year10-core-pro",
+        "probability.testing-a-hypothesis.year10-core-pro"
+      ]
+    },
+    "year10-core-geo": {
+      "title": "Properties of Geometrical Figures A",
+      "url": "year10-core/geo.html",
+      "id": "year10-core-geo",
+      "topicId": "geometry",
+      "skillIds": [
+        "geometry.similar-figures.year10-core-geo",
+        "geometry.corresponding-vertices.year10-core-geo",
+        "geometry.corresponding-angles.year10-core-geo",
+        "geometry.enlargements.year10-core-geo",
+        "geometry.reductions.year10-core-geo",
+        "geometry.unknown-sides.year10-core-geo",
+        "geometry.proportion.year10-core-geo",
+        "geometry.similar-circles.year10-core-geo",
+        "geometry.map-scales.year10-core-geo",
+        "geometry.plans.year10-core-geo",
+        "geometry.photographs.year10-core-geo",
+        "geometry.mixed-scale-problems.year10-core-geo"
+      ]
+    },
+    "year10-core-trg": {
+      "title": "Trigonometry B",
+      "url": "year10-core/trg.html",
+      "id": "year10-core-trg",
+      "topicId": "trigonometry",
+      "skillIds": [
+        "trigonometry.angles-of-elevation.year10-core-trg",
+        "trigonometry.angles-of-depression.year10-core-trg",
+        "trigonometry.finding-heights.year10-core-trg",
+        "trigonometry.finding-distances.year10-core-trg",
+        "trigonometry.finding-angles.year10-core-trg",
+        "trigonometry.eye-height.year10-core-trg",
+        "trigonometry.true-bearings.year10-core-trg",
+        "trigonometry.compass-bearings.year10-core-trg",
+        "trigonometry.converting-bearings.year10-core-trg",
+        "trigonometry.reverse-bearings.year10-core-trg",
+        "trigonometry.bearing-components.year10-core-trg",
+        "trigonometry.navigation-problems.year10-core-trg"
+      ]
+    },
+    "year10-core-vol": {
+      "title": "Volume A",
+      "url": "year10-core/vol.html",
+      "id": "year10-core-vol",
+      "topicId": "measurement",
+      "skillIds": [
+        "measurement.uniform-cross-sections.year10-core-vol",
+        "measurement.triangular-prisms.year10-core-vol",
+        "measurement.trapezoidal-prisms.year10-core-vol",
+        "measurement.l-shaped-prisms.year10-core-vol",
+        "measurement.house-shaped-prisms.year10-core-vol",
+        "measurement.cylinders.year10-core-vol",
+        "measurement.semicircular-prisms.year10-core-vol",
+        "measurement.quadrant-prisms.year10-core-vol",
+        "measurement.sector-prisms.year10-core-vol",
+        "measurement.composite-solids.year10-core-vol",
+        "measurement.hollow-solids.year10-core-vol",
+        "measurement.capacity-and-practical-problems.year10-core-vol"
+      ]
+    },
+    "vic-level-7": {
+      "id": "vic-level-7",
+      "title": "Victorian Level 7 — testing preview",
+      "url": "victoria-preview.html?level=7"
+    },
+    "vic-level-8": {
+      "id": "vic-level-8",
+      "title": "Victorian Level 8 — testing preview",
+      "url": "victoria-preview.html?level=8"
+    },
+    "vic-level-9": {
+      "id": "vic-level-9",
+      "title": "Victorian Level 9 — testing preview",
+      "url": "victoria-preview.html?level=9"
+    },
+    "vic-level-10": {
+      "id": "vic-level-10",
+      "title": "Victorian Level 10 — testing preview",
+      "url": "victoria-preview.html?level=10"
+    },
+    "vic-level-10A": {
+      "id": "vic-level-10A",
+      "title": "Victorian Level 10A — testing preview",
+      "url": "victoria-preview.html?level=10A"
+    }
+  },
+  "contentLibrary": "curriculum/maths-content-library.json"
+}

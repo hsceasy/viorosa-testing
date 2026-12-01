@@ -1,0 +1,384 @@
+{
+  "source": "VCAA Victorian Curriculum F–10 Mathematics Version 2.0, supplied VC2-Mathematics.docx",
+  "level": 9,
+  "status": "candidate-mapping-not-certified",
+  "requirements": [
+    {
+      "code": "VC2M9N01",
+      "description": "recognise that the real number system includes the rational numbers and the irrational numbers, and solve problems involving real numbers with and without using digital tools",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.rational-and-irrational-numbers.year8_fdp_hub",
+        "indices.estimating-roots.year8_indices_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check real-number problem solving"
+    },
+    {
+      "code": "VC2M9A01",
+      "description": "apply the exponent laws to numerical expressions with integer exponents and the zero exponent, and extend to variables",
+      "candidateSkillIds": [
+        "indices.algebraic-products.year9_indices_hub",
+        "indices.algebraic-quotients.year9_indices_hub",
+        "indices.index-form.year9_indices_hub",
+        "indices.index-notation.year9_indices_hub",
+        "indices.mixed-index-laws.year9_indices_hub",
+        "indices.negative-numerical-indices.year9_indices_hub",
+        "indices.power-of-a-power.year9_indices_hub",
+        "indices.power-of-a-product.year9_indices_hub",
+        "indices.power-of-a-quotient.year9_indices_hub",
+        "indices.product-law.year9_indices_hub",
+        "indices.quotient-law.year9_indices_hub",
+        "indices.zero-index.year9_indices_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check negative variable exponents"
+    },
+    {
+      "code": "VC2M9A02",
+      "description": "simplify algebraic expressions, apply the distributive law to expand algebraic expressions including binomial products, and factorise monic quadratic expressions",
+      "candidateSkillIds": [
+        "algebra.binomial-products.year9_algebraic_techniques_hub",
+        "algebra.collecting-like-terms.year9_algebraic_techniques_hub",
+        "algebra.expanding-and-simplifying.year9_algebraic_techniques_hub",
+        "algebra.expanding-brackets.year9_algebraic_techniques_hub",
+        "algebra.signed-binomial-products.year9_algebraic_techniques_hub",
+        "algebra.collecting-like-terms.year7_algebraic_techniques_hub",
+        "algebra.collecting-like-terms.year8_algebra_hub",
+        "algebra.expanding-and-simplifying.year8_algebra_hub",
+        "algebra.expanding-brackets.year7_algebraic_techniques_hub",
+        "algebra.expanding-brackets.year8_algebra_hub",
+        "algebra.factorising-expressions.year8_algebra_hub",
+        "algebra.factorising.year7_algebraic_techniques_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Monic quadratic factorisation needs review"
+    },
+    {
+      "code": "VC2M9A03",
+      "description": "sketch linear graphs of equations in various algebraic forms, using the coordinates of 2 points, and solve linear equations",
+      "candidateSkillIds": [
+        "equations.fraction-plus-constant.year9_equations_hub",
+        "equations.fraction-with-grouped-numerator.year9_equations_hub",
+        "equations.grouping-symbols.year9_equations_hub",
+        "equations.mixed-applications.year9_equations_hub",
+        "equations.negative-coefficients.year9_equations_hub",
+        "equations.one-algebraic-fraction.year9_equations_hub",
+        "equations.one-step-equations.year9_equations_hub",
+        "equations.substitution-into-formulas.year9_equations_hub",
+        "equations.two-step-equations.year9_equations_hub",
+        "equations.unknowns-on-both-sides.year9_equations_hub",
+        "equations.verifying-solutions.year9_equations_hub",
+        "equations.word-problems.year9_equations_hub",
+        "linear-relationships.intercepts.year9_linear_relationships_hub",
+        "linear-relationships.tables-and-graphs.year9_linear_relationships_hub",
+        "linear-relationships.slope-intercept-form.year10-core-lin",
+        "linear-relationships.writing-equations.year10-core-lin"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check graphing from two points in multiple forms"
+    },
+    {
+      "code": "VC2M9A04",
+      "description": "find the gradient of a line segment, the midpoint of the line interval and the distance between 2 distinct points on the Cartesian plane",
+      "candidateSkillIds": [
+        "linear-relationships.distance.year9_linear_relationships_hub",
+        "linear-relationships.gradient.year9_linear_relationships_hub",
+        "linear-relationships.horizontal-and-vertical-gradients.year9_linear_relationships_hub",
+        "linear-relationships.midpoint.year9_linear_relationships_hub",
+        "linear-relationships.positive-and-negative-gradients.year9_linear_relationships_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify examples and assessments"
+    },
+    {
+      "code": "VC2M9A05",
+      "description": "identify and graph quadratic functions, solve quadratic equations graphically and numerically, and use null factor law to solve monic quadratic equations with integer roots algebraically, using graphing software and digital tools as appropriate",
+      "candidateSkillIds": [
+        "nonlinear-relationships.plotting-parabolas.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratic-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratic-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratics-in-context.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.recognising-parabolas.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.identifying-quadratic-equations.year10-core-nli",
+        "nonlinear-relationships.number-of-solutions.year10-core-nli",
+        "nonlinear-relationships.parabolas.year10-core-nli",
+        "nonlinear-relationships.quadratic-tables.year10-core-nli"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check numerical roots and null factor law"
+    },
+    {
+      "code": "VC2M9A06",
+      "description": "use mathematical modelling to solve applied problems involving change, including financial contexts involving simple interest; formulate problems, choosing to use either linear or quadratic functions or other simple variations; interpret solutions in terms of the context; evaluate the model and report methods and findings",
+      "candidateSkillIds": [
+        "financial-mathematics.simple-interest-graphs-and-unknowns.year9_financial_mathematics_hub",
+        "financial-mathematics.simple-interest.year9_financial_mathematics_hub",
+        "nonlinear-relationships.quadratics-in-context.year9_nonlinear_relationships_hub",
+        "financial-mathematics.simple-interest-recap.year10-core-fin",
+        "linear-relationships.real-life-linear-models.year10-core-lin",
+        "linear-relationships.real-life-linear-models.year8_linear_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check model selection and evaluation"
+    },
+    {
+      "code": "VC2M9A07",
+      "description": "experiment with the effects of the variation of parameters on graphs of related functions, using digital tools, making connections between graphical and algebraic representations, and generalising emerging patterns",
+      "candidateSkillIds": [
+        "nonlinear-relationships.digital-graphing.year9_nonlinear_relationships_hub",
+        "linear-relationships.changing-gradient.year10-core-lin",
+        "nonlinear-relationships.concavity-and-width.year10-core-nli",
+        "nonlinear-relationships.vertical-translations.year10-core-nli"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check interactive parameter experiments"
+    },
+    {
+      "code": "VC2M9M01",
+      "description": "solve problems involving the volume and surface area of right prisms, cylinders and composite objects using appropriate units",
+      "candidateSkillIds": [
+        "measurement.capacity-and-practical-problems.year10-core-vol",
+        "measurement.circular-composite-areas.year10-core-are",
+        "measurement.closed-cylinders.year10-core-are",
+        "measurement.composite-areas.year10-core-are",
+        "measurement.composite-solids.year10-core-are",
+        "measurement.composite-solids.year10-core-vol",
+        "measurement.constructing-prism-nets.year10-core-are",
+        "measurement.cylinder-curved-surface.year10-core-are",
+        "measurement.cylinders.year10-core-vol",
+        "measurement.faces-and-edges.year10-core-are",
+        "measurement.hollow-solids.year10-core-vol",
+        "measurement.house-shaped-prisms.year10-core-vol",
+        "measurement.l-shaped-prisms.year10-core-vol",
+        "measurement.open-cylinders.year10-core-are",
+        "measurement.practical-area-and-cost.year10-core-are",
+        "measurement.quadrant-prisms.year10-core-vol"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check composite objects and units"
+    },
+    {
+      "code": "VC2M9M02",
+      "description": "solve problems involving very small and very large measurements, timescales and intervals expressed in scientific notation",
+      "candidateSkillIds": [
+        "magnitude.large-and-small-measurements.year9_numbers_of_any_magnitude_hub",
+        "magnitude.negative-powers-of-ten.year9_numbers_of_any_magnitude_hub",
+        "magnitude.ordering-scientific-notation.year9_numbers_of_any_magnitude_hub",
+        "magnitude.scientific-notation-calculations.year9_numbers_of_any_magnitude_hub",
+        "magnitude.scientific-notation.year9_numbers_of_any_magnitude_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check timescale and interval contexts"
+    },
+    {
+      "code": "VC2M9M03",
+      "description": "solve spatial problems, applying angle properties, scale, similarity, ratio, Pythagoras’ theorem and trigonometry in right-angled triangles",
+      "candidateSkillIds": [
+        "trigonometry.calculator-ratios.year9_trigonometry_hub",
+        "trigonometry.cosine-ratio.year9_trigonometry_hub",
+        "trigonometry.degrees-and-minutes.year9_trigonometry_hub",
+        "trigonometry.finding-a-denominator.year9_trigonometry_hub",
+        "trigonometry.finding-adjacent-sides.year9_trigonometry_hub",
+        "trigonometry.finding-angles.year9_trigonometry_hub",
+        "trigonometry.finding-opposite-sides.year9_trigonometry_hub",
+        "trigonometry.practical-applications.year9_trigonometry_hub",
+        "trigonometry.side-names.year9_trigonometry_hub",
+        "trigonometry.similar-triangles-and-mixed-practice.year9_trigonometry_hub",
+        "trigonometry.sine-ratio.year9_trigonometry_hub",
+        "trigonometry.tangent-ratio.year9_trigonometry_hub",
+        "geometry.map-scales.year10-core-geo",
+        "geometry.mixed-scale-problems.year10-core-geo",
+        "geometry.similar-circles.year10-core-geo",
+        "geometry.similar-figures.year10-core-geo"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check integrated spatial problems"
+    },
+    {
+      "code": "VC2M9M04",
+      "description": "calculate and interpret absolute, relative and percentage errors in measurements",
+      "candidateSkillIds": [
+        "magnitude.absolute-error.year9_numbers_of_any_magnitude_hub",
+        "magnitude.instrument-precision.year9_numbers_of_any_magnitude_hub",
+        "magnitude.percentage-error.year9_numbers_of_any_magnitude_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check relative error explicitly"
+    },
+    {
+      "code": "VC2M9M05",
+      "description": "use mathematical modelling to solve practical problems involving direct proportion, rates, ratio and scale, including financial contexts; formulate the problems and interpret solutions in terms of the situation; evaluate the model and report methods and findings",
+      "candidateSkillIds": [
+        "financial-mathematics.simple-interest-graphs-and-unknowns.year9_financial_mathematics_hub",
+        "financial-mathematics.simple-interest.year9_financial_mathematics_hub",
+        "financial-mathematics.simple-interest-recap.year10-core-fin",
+        "geometry.map-scales.year10-core-geo",
+        "geometry.mixed-scale-problems.year10-core-geo",
+        "geometry.proportion.year10-core-geo",
+        "ratios-rates.best-buys.year7_ratios_rates_hub",
+        "ratios-rates.best-buys.year8_rates_ratios_hub",
+        "ratios-rates.constructing-distance-time-graphs.year7_ratios_rates_hub",
+        "ratios-rates.converting-rates.year7_ratios_rates_hub",
+        "ratios-rates.converting-rates.year8_rates_ratios_hub",
+        "ratios-rates.direct-proportion.year8_rates_ratios_hub",
+        "ratios-rates.distance-time-graphs.year7_ratios_rates_hub",
+        "ratios-rates.distance-time-graphs.year8_rates_ratios_hub",
+        "ratios-rates.equivalent-and-simplified-ratios.year7_ratios_rates_hub",
+        "ratios-rates.equivalent-ratios.year8_rates_ratios_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check full modelling cycle"
+    },
+    {
+      "code": "VC2M9SP01",
+      "description": "recognise the constancy of the sine, cosine and tangent ratios for a given angle in right-angled triangles using properties of similarity",
+      "candidateSkillIds": [
+        "trigonometry.cosine-ratio.year9_trigonometry_hub",
+        "trigonometry.similar-triangles-and-mixed-practice.year9_trigonometry_hub",
+        "trigonometry.sine-ratio.year9_trigonometry_hub",
+        "trigonometry.tangent-ratio.year9_trigonometry_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check similarity justification of constant ratios"
+    },
+    {
+      "code": "VC2M9SP02",
+      "description": "apply the enlargement transformation to shapes and objects using dynamic geometry software as appropriate; identify and explain, using language of similarity, ratio and scale, aspects that remain the same and those that change",
+      "candidateSkillIds": [
+        "geometry.corresponding-angles.year10-core-geo",
+        "geometry.corresponding-vertices.year10-core-geo",
+        "geometry.enlargements.year10-core-geo",
+        "geometry.reductions.year10-core-geo",
+        "geometry.similar-figures.year10-core-geo"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check dynamic geometry and invariants"
+    },
+    {
+      "code": "VC2M9SP03",
+      "description": "design, test and refine algorithms involving a sequence of steps and decisions based on geometric constructions and theorems; discuss and evaluate refinements",
+      "candidateSkillIds": [],
+      "status": "no-candidate",
+      "reviewNote": "Check design, testing and refinement of geometric algorithms"
+    },
+    {
+      "code": "VC2M9ST01",
+      "description": "analyse reports of surveys in digital media and elsewhere for information on how data was obtained around everyday questions and issues involving at least one numerical and at least one categorical variable, to estimate population means and medians",
+      "candidateSkillIds": [
+        "data-analysis.statistical-conclusions.year9_data_analysis_hub",
+        "data-analysis.mean.year7_data_analysis_hub",
+        "data-analysis.mean.year8_data_hub",
+        "data-analysis.median.year7_data_analysis_hub",
+        "data-analysis.median.year8_data_hub",
+        "data-analysis.sampling-and-bias.year8_data_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check survey reports with both variable types and population estimates"
+    },
+    {
+      "code": "VC2M9ST02",
+      "description": "analyse how different sampling methods, and different samples using the same method, can affect the results of surveys and how choice of representation can be used to support a particular point of view",
+      "candidateSkillIds": [
+        "data-analysis.sampling-and-bias.year8_data_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check sampling variability and persuasive displays"
+    },
+    {
+      "code": "VC2M9ST03",
+      "description": "represent the distribution of multiple data sets for numerical variables using comparative representations such as back-to-back stem-and-leaf plots and histograms; describe data, using terms including ‘skewed’, ‘symmetric’ and ‘bi-modal’; compare data distributions using mean, median and range to describe and interpret numerical data sets with consideration of centre, spread and shape, and the effect of outliers on these measures",
+      "candidateSkillIds": [
+        "data-analysis.centre-and-spread.year9_data_analysis_hub",
+        "data-analysis.histograms-and-quartiles.year9_data_analysis_hub",
+        "data-analysis.skewness.year9_data_analysis_hub",
+        "data-analysis.clusters-gaps-and-outliers.year7_data_analysis_hub",
+        "data-analysis.histograms.year8_data_hub",
+        "data-analysis.mean.year7_data_analysis_hub",
+        "data-analysis.mean.year8_data_hub",
+        "data-analysis.median.year7_data_analysis_hub",
+        "data-analysis.median.year8_data_hub",
+        "data-analysis.outliers-and-choosing-a-measure.year7_data_analysis_hub",
+        "data-analysis.outliers.year8_data_hub",
+        "data-analysis.stem-and-leaf-plots.year8_data_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check comparative plots, bimodality and outlier effects"
+    },
+    {
+      "code": "VC2M9ST04",
+      "description": "choose appropriate forms of display or visualisation for a given type of data; justify selections and interpret displays for a given context",
+      "candidateSkillIds": [
+        "data-analysis.histograms-and-quartiles.year9_data_analysis_hub",
+        "data-analysis.histograms.year8_data_hub",
+        "data-analysis.stem-and-leaf-plots.year8_data_hub",
+        "data-visualisation.choosing-graphs-and-misleading-displays.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.column-graphs.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.divided-bar-graphs.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.dot-plots.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.frequency-histograms.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.frequency-polygons.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.frequency-tables.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.line-graphs-and-predictions.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.pictograms.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.sector-graphs.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.stem-and-leaf-plots.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.variables-and-data-types.year7_data_classification_and_visualisation_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check justified display selection"
+    },
+    {
+      "code": "VC2M9ST05",
+      "description": "plan and conduct statistical investigations involving the collection and analysis of different kinds of data; report findings and discuss the strength of evidence to support any conclusions",
+      "candidateSkillIds": [
+        "data-analysis.statistical-conclusions.year9_data_analysis_hub",
+        "data-analysis.collecting-paired-data.year10-core-dat"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check full investigation and strength of evidence"
+    },
+    {
+      "code": "VC2M9P01",
+      "description": "list all outcomes for two-step chance experiments both with and without replacement, using lists, tree diagrams, tables or arrays; assign probabilities to outcomes and events",
+      "candidateSkillIds": [
+        "probability.array-diagrams.year10-core-pro",
+        "probability.outcomes-and-sample-spaces.year7_probability_hub",
+        "probability.sample-spaces.year10-core-pro",
+        "probability.sample-spaces.year8_probability_hub",
+        "probability.tree-diagrams.year10-core-pro",
+        "probability.with-replacement.year10-core-pro",
+        "probability.without-replacement.year10-core-pro"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check two-step outcomes and event probabilities"
+    },
+    {
+      "code": "VC2M9P02",
+      "description": "calculate relative frequencies from given or collected data to estimate probabilities of events involving ‘and’, inclusive ‘or’ and exclusive ‘or’",
+      "candidateSkillIds": [
+        "probability.at-least-one.year10-core-pro",
+        "probability.exactly-one.year10-core-pro",
+        "probability.experimental-probability.year10-core-pro",
+        "probability.experimental-probability.year8_probability_hub",
+        "probability.long-run-relative-frequency.year8_probability_hub",
+        "probability.mutually-exclusive-events.year8_probability_hub",
+        "probability.simulations-and-relative-frequency.year7_probability_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check inclusive and exclusive or explicitly"
+    },
+    {
+      "code": "VC2M9P03",
+      "description": "design and conduct repeated chance experiments and simulations using digital tools to estimate probabilities that cannot be determined exactly",
+      "candidateSkillIds": [
+        "probability.designing-simulations.year10-core-pro",
+        "probability.experimental-probability.year10-core-pro",
+        "probability.experimental-probability.year8_probability_hub",
+        "probability.simulations-and-relative-frequency.year7_probability_hub",
+        "probability.simulations.year8_probability_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check digital experiments for unknown exact probabilities"
+    }
+  ]
+}

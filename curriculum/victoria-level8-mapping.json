@@ -1,0 +1,314 @@
+{
+  "source": "VCAA Victorian Curriculum F\u201310 Mathematics Version 2.0, supplied VC2-Mathematics.docx",
+  "level": 8,
+  "status": "candidate-mapping-not-certified",
+  "requirements": [
+    {
+      "code": "VC2M8N01",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.rational-and-irrational-numbers.year8_fdp_hub",
+        "indices.estimating-roots.year8_indices_hub",
+        "circles.discovering.year8_circles_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check proof/definition and applied irrational examples"
+    },
+    {
+      "code": "VC2M8N02",
+      "candidateSkillIds": [
+        "indices.multiplication-law.year8_indices_hub",
+        "indices.division-law.year8_indices_hub",
+        "indices.power-of-a-power.year8_indices_hub",
+        "indices.power-of-a-power.year9_indices_hub",
+        "indices.zero-index.year8_indices_hub",
+        "indices.zero-index.year9_indices_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, examples and assessments against source."
+    },
+    {
+      "code": "VC2M8N03",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.recurring-decimals.year8_fdp_hub",
+        "fractions-decimals-percentages.conversions.year8_fdp_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check conversion in both directions"
+    },
+    {
+      "code": "VC2M8N04",
+      "candidateSkillIds": [
+        "rational-numbers.adding-integers.year8_number_hub",
+        "integers.adding-integers.year7_integers_hub",
+        "rational-numbers.subtracting-integers.year8_number_hub",
+        "integers.subtracting-integers.year7_integers_hub",
+        "rational-numbers.multiplying-integers.year8_number_hub",
+        "integers.multiplying-integers.year7_integers_hub",
+        "rational-numbers.dividing-integers.year8_number_hub",
+        "integers.dividing-integers.year7_integers_hub",
+        "rational-numbers.fraction-operations.year8_number_hub",
+        "fractions-decimals-percentages.decimal-calculations.year8_fdp_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check estimation and strategy choice"
+    },
+    {
+      "code": "VC2M8N05",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.percentage-change.year8_fdp_hub",
+        "fractions-decimals-percentages.percentage-multipliers.year8_fdp_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check percentage error"
+    },
+    {
+      "code": "VC2M8N06",
+      "candidateSkillIds": [
+        "financial-mathematics.profit.year8_financial_hub",
+        "financial-mathematics.loss.year8_financial_hub",
+        "financial-mathematics.profit-as-a-percentage-of-cost.year8_financial_hub",
+        "financial-mathematics.loss-percentage.year8_financial_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Add model formulation and evaluation if absent"
+    },
+    {
+      "code": "VC2M8A01",
+      "candidateSkillIds": [
+        "algebra.collecting-like-terms.year8_algebra_hub",
+        "algebra.collecting-like-terms.year7_algebraic_techniques_hub",
+        "algebra.collecting-like-terms.year9_algebraic_techniques_hub",
+        "algebra.expanding-brackets.year8_algebra_hub",
+        "algebra.expanding-brackets.year7_algebraic_techniques_hub",
+        "algebra.expanding-brackets.year9_algebraic_techniques_hub",
+        "algebra.factorising-expressions.year8_algebra_hub",
+        "algebra.patterns-and-arithmetic-laws.year8_algebra_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check rearrangement and all named properties"
+    },
+    {
+      "code": "VC2M8A02",
+      "candidateSkillIds": [
+        "linear-relationships.graphing-linear-relationships.year8_linear_hub",
+        "linear-relationships.graphical-solutions.year8_linear_hub",
+        "equations.non-integer-solutions.year8_equations_hub",
+        "equations.verification-by-substitution.year8_equations_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check graphical and algebraic inequalities"
+    },
+    {
+      "code": "VC2M8A03",
+      "candidateSkillIds": [
+        "linear-relationships.real-life-linear-models.year8_linear_hub",
+        "linear-relationships.real-life-linear-models.year10-core-lin",
+        "equations.word-problems.year8_equations_hub",
+        "equations.word-problems.year7_equations_hub",
+        "equations.word-problems.year9_equations_hub",
+        "financial-mathematics.profit.year8_financial_hub",
+        "financial-mathematics.loss.year8_financial_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check financial linear models and evaluation"
+    },
+    {
+      "code": "VC2M8A04",
+      "candidateSkillIds": [
+        "algebra.applications-and-verification.year8_algebra_hub",
+        "equations.verification-by-substitution.year8_equations_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check algorithm debugging tasks"
+    },
+    {
+      "code": "VC2M8A05",
+      "candidateSkillIds": [
+        "linear-relationships.comparing-straight-lines.year8_linear_hub",
+        "linear-relationships.geometric-patterns.year8_linear_hub",
+        "linear-relationships.geometric-patterns.year7_linear_relationships_hub",
+        "linear-relationships.finding-a-rule.year8_linear_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check digital conjecture testing"
+    },
+    {
+      "code": "VC2M8M01",
+      "candidateSkillIds": [
+        "circles.composite-perimeter.year8_circles_hub",
+        "measurement.composite-perimeter.year8_measurement_hub",
+        "measurement.composite-perimeter.year7_measurement_hub",
+        "circles.composite-area.year8_circles_hub",
+        "measurement.composite-area.year8_measurement_hub",
+        "measurement.composite-area.year7_measurement_hub",
+        "measurement.area-conversions.year8_measurement_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, examples and assessments against source."
+    },
+    {
+      "code": "VC2M8M02",
+      "candidateSkillIds": [
+        "measurement.rectangular-prisms.year8_measurement_hub",
+        "measurement.triangular-prisms.year8_measurement_hub",
+        "measurement.triangular-prisms.year10-core-vol",
+        "measurement.capacity.year8_measurement_hub",
+        "measurement.volume-conversions.year8_measurement_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check general right prisms"
+    },
+    {
+      "code": "VC2M8M03",
+      "candidateSkillIds": [
+        "circles.circumference.year8_circles_hub",
+        "circles.area-of-a-circle.year8_circles_hub",
+        "circles.applications-and-rounding.year8_circles_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, examples and assessments against source."
+    },
+    {
+      "code": "VC2M8M04",
+      "candidateSkillIds": [],
+      "status": "targeted-review",
+      "reviewNote": "Locate time-zone content outside junior catalogue or develop"
+    },
+    {
+      "code": "VC2M8M05",
+      "candidateSkillIds": [
+        "ratios-rates.unit-rates.year8_rates_ratios_hub",
+        "ratios-rates.converting-rates.year8_rates_ratios_hub",
+        "ratios-rates.converting-rates.year7_ratios_rates_hub",
+        "ratios-rates.speed-distance-and-time.year8_rates_ratios_hub",
+        "ratios-rates.speed-distance-and-time.year7_ratios_rates_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, examples and assessments against source."
+    },
+    {
+      "code": "VC2M8M06",
+      "candidateSkillIds": [
+        "pythagoras.the-theorem.year8_pythagoras_hub",
+        "pythagoras.finding-the-hypotenuse.year8_pythagoras_hub",
+        "pythagoras.finding-a-shorter-side.year8_pythagoras_hub",
+        "pythagoras.multi-step-applications.year8_pythagoras_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, examples and assessments against source."
+    },
+    {
+      "code": "VC2M8M07",
+      "candidateSkillIds": [
+        "ratios-rates.distance-time-graphs.year8_rates_ratios_hub",
+        "ratios-rates.distance-time-graphs.year7_ratios_rates_hub",
+        "ratios-rates.direct-proportion.year8_rates_ratios_hub",
+        "ratios-rates.best-buys.year8_rates_ratios_hub",
+        "ratios-rates.best-buys.year7_ratios_rates_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check formulation and evaluation of models"
+    },
+    {
+      "code": "VC2M8SP01",
+      "candidateSkillIds": [
+        "trigonometry.similar-triangles-and-mixed-practice.year9_trigonometry_hub",
+        "geometry.similar-figures.year10-core-geo"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check congruence criteria and transformations"
+    },
+    {
+      "code": "VC2M8SP02",
+      "candidateSkillIds": [
+        "geometry.quadrilateral-properties.year8_quadrilaterals_hub",
+        "geometry.parallelogram-angles.year8_quadrilaterals_hub",
+        "geometry.rhombus-diagonals.year8_quadrilaterals_hub",
+        "geometry.multi-step-angle-reasoning.year8_quadrilaterals_hub",
+        "angles.multi-step-angle-reasoning.year7_angle_relationships_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check deductive proofs using congruent triangles"
+    },
+    {
+      "code": "VC2M8SP03",
+      "candidateSkillIds": [],
+      "status": "targeted-review",
+      "reviewNote": "Check 3D Cartesian coordinates and digital tools"
+    },
+    {
+      "code": "VC2M8SP04",
+      "candidateSkillIds": [
+        "geometry.similar-figures.year10-core-geo",
+        "trigonometry.similar-triangles-and-mixed-practice.year9_trigonometry_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check decision algorithms for congruence and similarity"
+    },
+    {
+      "code": "VC2M8ST01",
+      "candidateSkillIds": [
+        "data-analysis.sampling-and-bias.year8_data_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check census, experiments, observations and implications"
+    },
+    {
+      "code": "VC2M8ST02",
+      "candidateSkillIds": [
+        "data-analysis.sampling-and-bias.year8_data_hub",
+        "data-analysis.distribution-shape.year8_data_hub",
+        "data-analysis.comparing-distributions.year8_data_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check random and non-random samples and reporting"
+    },
+    {
+      "code": "VC2M8ST03",
+      "candidateSkillIds": [
+        "data-analysis.sampling-and-bias.year8_data_hub",
+        "data-analysis.comparing-distributions.year8_data_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check repeated samples and sample size effect"
+    },
+    {
+      "code": "VC2M8ST04",
+      "candidateSkillIds": [
+        "data-analysis.sampling-and-bias.year8_data_hub",
+        "data-analysis.comparing-distributions.year8_data_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check ethical investigation and uncertainty"
+    },
+    {
+      "code": "VC2M8P01",
+      "candidateSkillIds": [
+        "probability.complementary-events.year8_probability_hub",
+        "probability.complementary-events.year7_probability_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, examples and assessments against source."
+    },
+    {
+      "code": "VC2M8P02",
+      "candidateSkillIds": [
+        "probability.two-stage-experiments.year8_probability_hub",
+        "probability.tables-of-outcomes.year8_probability_hub",
+        "probability.tree-diagrams.year10-core-pro"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check two-way tables and Venn diagrams"
+    },
+    {
+      "code": "VC2M8P03",
+      "candidateSkillIds": [
+        "probability.simulations.year8_probability_hub",
+        "probability.two-stage-experiments.year8_probability_hub",
+        "probability.long-run-relative-frequency.year8_probability_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check digital compound-event simulations"
+    }
+  ]
+}

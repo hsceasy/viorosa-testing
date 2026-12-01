@@ -1,0 +1,149 @@
+{
+  "source": "VCAA Victorian Curriculum F–10 Mathematics Version 2.0; original Viorosa supplementary material",
+  "lessons": [
+    {
+      "code": "VC2M9A02",
+      "id": "vic9-vc2m9a02",
+      "title": "Monic quadratic factorisation",
+      "notes": "For x²+bx+c, find integers p and q with p+q=b and pq=c. Then write (x+p)(x+q). Check by expansion.",
+      "workedExample": "x²−x−12=(x−4)(x+3), since −4+3=−1 and −4×3=−12.",
+      "practice": [
+        {
+          "question": "Factorise x²+7x+12.",
+          "answer": "(x+3)(x+4)"
+        },
+        {
+          "question": "Factorise x²−2x−15.",
+          "answer": "(x−5)(x+3)"
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M9A05",
+      "id": "vic9-vc2m9a05",
+      "title": "Quadratic equations and the null factor law",
+      "notes": "Rearrange to zero, factorise, then set each factor equal to zero. Roots correspond to x-intercepts; use graphing software to check.",
+      "workedExample": "x²−5x+6=0 gives (x−2)(x−3)=0, hence x=2 or 3.",
+      "practice": [
+        {
+          "question": "Solve x²+x−12=0.",
+          "answer": "x=3 or −4"
+        },
+        {
+          "question": "Graph y=x²−9 and identify its zeros.",
+          "answer": "x=−3 and 3"
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M9A07",
+      "id": "vic9-vc2m9a07",
+      "title": "Investigating graph parameters",
+      "notes": "Use graphing software to vary one parameter at a time in y=a(x−h)²+k, with a nonzero. Record vertex, opening and width. The vertex is (h,k); negative a reverses opening; larger |a| narrows the graph.",
+      "workedExample": "Compare y=x² and y=−2(x−3)²+1: vertex moves to (3,1), opening reverses and graph narrows.",
+      "practice": [
+        {
+          "question": "Plot y=(x+2)²−4. State its vertex.",
+          "answer": "(−2,−4)"
+        },
+        {
+          "question": "Compare y=0.5x² and y=3x².",
+          "answer": "Both open upwards; y=3x² is narrower."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M9M04",
+      "id": "vic9-vc2m9m04",
+      "title": "Absolute, relative and percentage measurement error",
+      "notes": "Given a nonzero reference value, absolute error is |measured−reference|, relative error is absolute error divided by |reference|, and percentage error is relative error ×100%. Distinguish known error from a rounding uncertainty bound.",
+      "workedExample": "Measured 98 cm, reference 100 cm: absolute error 2 cm, relative error 0.02, percentage error 2%.",
+      "practice": [
+        {
+          "question": "Measured 51 g, reference 50 g. Find all three errors.",
+          "answer": "1 g, 0.02, 2%"
+        },
+        {
+          "question": "Measured 7.8 m, reference 8 m. Find all three errors.",
+          "answer": "0.2 m, 0.025, 2.5%"
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M9SP03",
+      "id": "vic9-vc2m9sp03",
+      "title": "Geometric construction algorithms",
+      "notes": "Design a decision procedure to classify triangles from side lengths. First sort a≤b≤c and reject nonpositive lengths or a+b≤c. Compare a²+b² with c²: equal means right, greater acute, smaller obtuse. Test and refine boundary cases.",
+      "workedExample": "For 3,4,5, triangle inequality holds and 9+16=25, so right. For 1,2,3 reject before classification.",
+      "practice": [
+        {
+          "question": "Test 4,5,6.",
+          "answer": "Valid acute triangle because 16+25>36."
+        },
+        {
+          "question": "A procedure accepts 2,3,5. Explain a refinement.",
+          "answer": "Reject a+b≤c before angle classification; this is degenerate."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M9ST02",
+      "id": "vic9-vc2m9st02",
+      "title": "Sampling methods and misleading displays",
+      "notes": "Compare convenience, simple random and stratified samples. Even random samples vary. Inspect graph axes and denominators before interpreting claims.",
+      "workedExample": "A survey of 40 sports club members estimates school-wide exercise habits poorly because the sampling frame excludes nonmembers.",
+      "practice": [
+        {
+          "question": "How could you sample 60 students from three equally sized year groups?",
+          "answer": "Randomly select 20 from each group."
+        },
+        {
+          "question": "A bar chart starts at 95 and compares 96 with 98. What is the concern?",
+          "answer": "Truncated baseline exaggerates the visual difference; use a zero baseline for bars."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M9P02",
+      "id": "vic9-vc2m9p02",
+      "title": "And, inclusive or and exclusive or",
+      "notes": "For observed events A and B, estimate probabilities using counts divided by total trials. Inclusive or counts either or both: n(A)+n(B)−n(A∩B). Exclusive or excludes both: subtract twice the overlap.",
+      "workedExample": "In 100 trials A occurs 40 times, B 30, both 10. And=0.10, inclusive or=0.60, exclusive or=0.50.",
+      "practice": [
+        {
+          "question": "In 80 trials A=30, B=25, both=5. Find inclusive or.",
+          "answer": "50/80=0.625"
+        },
+        {
+          "question": "For the same data find exclusive or and and.",
+          "answer": "45/80=0.5625; 5/80=0.0625"
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M9P03",
+      "id": "vic9-vc2m9p03",
+      "title": "Estimating probability by simulation",
+      "notes": "Define a random model and success condition, run repeated trials using a spreadsheet or code, and divide successes by trials. Compare independent runs and sample sizes; an estimate is not an exact probability.",
+      "workedExample": "Simulate three random integers from 1 to 6 per trial and count trials with sum at least 15. If 91 of 1000 succeed, estimate 0.091.",
+      "practice": [
+        {
+          "question": "A simulation has 147 successes in 2000 trials. Estimate probability.",
+          "answer": "0.0735"
+        },
+        {
+          "question": "Two runs give 0.08 and 0.10. How can you improve precision?",
+          "answer": "Increase independent trials under the same model; compare results and check model assumptions."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    }
+  ]
+}

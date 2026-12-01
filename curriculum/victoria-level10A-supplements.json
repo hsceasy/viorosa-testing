@@ -1,0 +1,95 @@
+{
+  "source": "VCAA Victorian Curriculum F–10 Mathematics Version 2.0; original Viorosa supplementary material",
+  "lessons": [
+    {
+      "code": "VC2M10AN02",
+      "id": "vic10a-vc2m10an02",
+      "title": "Fractional indices and surds",
+      "notes": "For positive a, a^(m/n) = (nth root of a)^m. Negative indices give reciprocals. Simplify surds by extracting square factors; only like surds can be added.",
+      "workedExample": "27^(2/3) = (cube root of 27)^2 = 3² = 9. Also √48 − √12 = 4√3 − 2√3 = 2√3.",
+      "practice": [
+        {
+          "question": "Evaluate 16^(−3/4).",
+          "answer": "1/(fourth root of 16)^3 = 1/8."
+        },
+        {
+          "question": "Simplify 2√18 + √8.",
+          "answer": "6√2 + 2√2 = 8√2."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10AM01",
+      "id": "vic10a-vc2m10am01",
+      "title": "Pyramids, cones and spheres",
+      "notes": "Volume of a pyramid or cone is one third of base area times perpendicular height. Cone curved area is πrl, where l is slant height. Sphere area is 4πr² and volume is 4πr³/3. For composite solids exclude joined faces from external area.",
+      "workedExample": "A cone with radius 3 cm and height 4 cm has slant height √(9+16)=5 cm. Volume = 12π cm³; total area = 9π+15π=24π cm².",
+      "practice": [
+        {
+          "question": "Find volume of a square pyramid with base side 6 cm and height 9 cm.",
+          "answer": "36×9/3=108 cm³."
+        },
+        {
+          "question": "A hemisphere of radius 3 cm sits on a cylinder of radius 3 cm and height 5 cm. Find external area including bottom.",
+          "answer": "18π+30π+9π=57π cm²."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10ASP02",
+      "id": "vic10a-vc2m10asp02",
+      "title": "Sine, cosine and triangle area rules",
+      "notes": "With sides opposite matching angles, a/sin A=b/sin B. Dropping an altitude gives area = ab sin C/2 and the sine rule by equating area formulas. Resolving a side into components gives c²=(a−b cos C)²+(b sin C)²=a²+b²−2ab cos C. Check possible ambiguous sine-rule angles.",
+      "workedExample": "Sides 5 and 8 enclose 60°. Opposite side squared =25+64−80×0.5=49, so c=7. Area=20 sin 60°=10√3.",
+      "practice": [
+        {
+          "question": "Find b if a=10, A=30°, B=45°.",
+          "answer": "b=10 sin45°/sin30°=10√2."
+        },
+        {
+          "question": "Find area with sides 6 and 9 enclosing 120°.",
+          "answer": "27 sin120°=27√3/2."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10ASP05",
+      "id": "vic10a-vc2m10asp05",
+      "title": "Three-dimensional trigonometry",
+      "notes": "Draw the horizontal projection first, then a vertical right triangle. A cuboid space diagonal is √(l²+w²+h²). The angle to the base plane is the angle to the horizontal projection.",
+      "workedExample": "A cuboid is 6 m by 8 m by 5 m. Base diagonal=10 m. Space diagonal=√125=5√5 m. Angle to base=arctan(5/10)≈26.6°.",
+      "practice": [
+        {
+          "question": "Find space diagonal of a 3 by 4 by 12 cm cuboid.",
+          "answer": "Base diagonal=5; space diagonal=13 cm."
+        },
+        {
+          "question": "A cable rises 6 m above a point 8 m horizontally away. Find elevation angle.",
+          "answer": "arctan(6/8)≈36.9°."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10ASP06",
+      "id": "vic10a-vc2m10asp06",
+      "title": "Spatial optimisation algorithms",
+      "notes": "Represent a spatial problem with coordinates and constraints. Enumerate feasible candidates, compute an objective, compare and retain the best. Test boundary cases and refine the search grid; a finite grid optimum need not be the continuous optimum.",
+      "workedExample": "Choose an integer-grid point on y=0 between x=0 and x=6 nearest to (2.4,3). Compute squared distance (x−2.4)²+9 for each x. Minimum at x=2, distance √9.16. Refining to tenths gives x=2.4, distance 3.",
+      "practice": [
+        {
+          "question": "Use a spreadsheet to find the integer x from 0 to 8 on y=0 nearest to (5.7,4).",
+          "answer": "x=6; squared distance=16.09."
+        },
+        {
+          "question": "Refine to tenths and explain why the result is optimal.",
+          "answer": "x=5.7; distance=4. Any horizontal offset increases squared distance above 16."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    }
+  ]
+}

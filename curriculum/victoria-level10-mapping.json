@@ -1,0 +1,429 @@
+{
+  "source": "VCAA Victorian Curriculum F–10 Mathematics Version 2.0, supplied VC2-Mathematics.docx",
+  "level": 10,
+  "status": "candidate-mapping-not-certified",
+  "requirements": [
+    {
+      "code": "VC2M10N01",
+      "description": "recognise the effect of using approximations of real numbers in repeated calculations and compare the results when using exact representations",
+      "candidateSkillIds": [
+        "magnitude.significant-figures.year9_numbers_of_any_magnitude_hub",
+        "magnitude.rounding-and-truncation.year9_numbers_of_any_magnitude_hub",
+        "circles.applications-and-rounding.year8_circles_hub",
+        "fractions-decimals-percentages.decimal-place-value-and-rounding.year7_fdp_hub",
+        "angles.angles-around-a-point.year7_angle_relationships_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A01",
+      "description": "factorise algebraic expressions by taking out a common algebraic factor",
+      "candidateSkillIds": [
+        "algebra.factorising-expressions.year8_algebra_hub",
+        "algebra.factorising.year7_algebraic_techniques_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A02",
+      "description": "simplify algebraic products and quotients using exponent laws",
+      "candidateSkillIds": [
+        "nonlinear-relationships.exponential-growth.year10-core-nli",
+        "nonlinear-relationships.exponential-decay.year10-core-nli",
+        "indices.index-notation.year9_indices_hub",
+        "indices.zero-index.year9_indices_hub",
+        "indices.negative-numerical-indices.year9_indices_hub",
+        "indices.index-form.year9_indices_hub",
+        "indices.mixed-index-laws.year9_indices_hub",
+        "nonlinear-relationships.exponential-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-growth.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-decay.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponentials-in-context.year9_nonlinear_relationships_hub",
+        "indices.index-notation.year8_indices_hub",
+        "indices.zero-index.year8_indices_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A03",
+      "description": "apply the 4 operations to simple algebraic fractions with numerical or single variable denominators",
+      "candidateSkillIds": [
+        "equations.one-algebraic-fraction.year9_equations_hub",
+        "algebra.algebraic-fractions.year8_algebra_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A04",
+      "description": "expand binomial products and factorise monic quadratic expressions using a variety of strategies",
+      "candidateSkillIds": [
+        "nonlinear-relationships.quadratic-tables.year10-core-nli",
+        "nonlinear-relationships.identifying-quadratic-equations.year10-core-nli",
+        "algebra.binomial-products.year9_algebraic_techniques_hub",
+        "algebra.signed-binomial-products.year9_algebraic_techniques_hub",
+        "nonlinear-relationships.quadratic-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratic-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratics-in-context.year9_nonlinear_relationships_hub",
+        "algebra.factorising-expressions.year8_algebra_hub",
+        "equations.quadratic-equations.year8_equations_hub",
+        "algebra.factorising.year7_algebraic_techniques_hub",
+        "equations.simple-quadratic-equations.year7_equations_hub",
+        "equations.quadratics-in-context-and-exact-answers.year7_equations_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A05",
+      "description": "substitute values into formulas to determine an unknown and rearrange formulas to solve for a particular term",
+      "candidateSkillIds": [
+        "financial-mathematics.compound-interest-formula.year10-core-fin",
+        "financial-mathematics.depreciation-formula.year10-core-fin",
+        "equations.substitution-into-formulas.year9_equations_hub",
+        "algebra.substitution-with-negatives.year8_algebra_hub",
+        "equations.verification-by-substitution.year8_equations_hub",
+        "equations.substitution-into-formulas.year8_equations_hub",
+        "algebra.substitution.year7_algebraic_techniques_hub",
+        "equations.checking-by-substitution.year7_equations_hub",
+        "equations.equations-from-formulas.year7_equations_hub",
+        "linear-relationships.rules-and-substitution.year7_linear_relationships_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A06",
+      "description": "implement algorithms that use data structures using pseudocode or a general purpose programming language",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [],
+      "status": "gap-candidate",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A07",
+      "description": "solve problems involving linear equations, including those derived from formulas",
+      "candidateSkillIds": [
+        "linear-relationships.solving-equations-graphically.year7_linear_relationships_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A08",
+      "description": "solve linear inequalities and graph their solutions on a number line",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [],
+      "status": "gap-candidate",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A09",
+      "description": "solve simultaneous linear equations, using algebraic and graphical techniques including using digital tools",
+      "candidateSkillIds": [
+        "nonlinear-relationships.graphical-simultaneous-equations.year10-core-nli"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A10",
+      "description": "solve problems involving gradients of parallel and perpendicular lines",
+      "candidateSkillIds": [
+        "linear-relationships.graphing-positive-gradients.year10-core-lin",
+        "linear-relationships.graphing-negative-gradients.year10-core-lin",
+        "linear-relationships.fractional-gradients.year10-core-lin",
+        "linear-relationships.changing-gradient.year10-core-lin",
+        "linear-relationships.parallel-lines.year10-core-lin",
+        "linear-relationships.perpendicular-gradients.year10-core-lin",
+        "linear-relationships.parallel-line-through-a-point.year10-core-lin",
+        "linear-relationships.perpendicular-line-through-a-point.year10-core-lin",
+        "data-analysis.parallel-box-plots.year9_data_analysis_hub",
+        "linear-relationships.gradient.year9_linear_relationships_hub",
+        "linear-relationships.positive-and-negative-gradients.year9_linear_relationships_hub",
+        "linear-relationships.horizontal-and-vertical-gradients.year9_linear_relationships_hub",
+        "linear-relationships.parallel-lines.year9_linear_relationships_hub",
+        "geometry.parallelogram-angles.year8_quadrilaterals_hub",
+        "geometry.parallel-line-reasoning.year8_quadrilaterals_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A11",
+      "description": "explore the connection between algebraic and graphical representations of relations such as simple quadratic, reciprocal, circle and exponential, using digital tools as appropriate",
+      "candidateSkillIds": [
+        "nonlinear-relationships.quadratic-tables.year10-core-nli",
+        "nonlinear-relationships.identifying-quadratic-equations.year10-core-nli",
+        "nonlinear-relationships.exponential-growth.year10-core-nli",
+        "nonlinear-relationships.exponential-decay.year10-core-nli",
+        "geometry.similar-circles.year10-core-geo",
+        "nonlinear-relationships.quadratic-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratic-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-growth.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-decay.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratics-in-context.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponentials-in-context.year9_nonlinear_relationships_hub",
+        "equations.quadratic-equations.year8_equations_hub",
+        "circles.circle-features.year8_circles_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A12",
+      "description": "solve linear equations involving simple algebraic fractions",
+      "candidateSkillIds": [
+        "equations.one-algebraic-fraction.year9_equations_hub",
+        "algebra.algebraic-fractions.year8_algebra_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A13",
+      "description": "solve simple quadratic equations using a range of strategies, including null factor law",
+      "candidateSkillIds": [
+        "nonlinear-relationships.quadratic-tables.year10-core-nli",
+        "nonlinear-relationships.identifying-quadratic-equations.year10-core-nli",
+        "nonlinear-relationships.quadratic-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratic-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratics-in-context.year9_nonlinear_relationships_hub",
+        "equations.quadratic-equations.year8_equations_hub",
+        "equations.simple-quadratic-equations.year7_equations_hub",
+        "equations.quadratics-in-context-and-exact-answers.year7_equations_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A14",
+      "description": "solve simple exponential equations",
+      "candidateSkillIds": [
+        "nonlinear-relationships.exponential-growth.year10-core-nli",
+        "nonlinear-relationships.exponential-decay.year10-core-nli",
+        "nonlinear-relationships.exponential-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-growth.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-decay.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponentials-in-context.year9_nonlinear_relationships_hub"
+      ],
+      "candidateSeniorUrls": [
+        "year11_advanced_exponential-and-logarithmic-functions_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A15",
+      "description": "use mathematical modelling to solve applied problems involving inverse proportion, growth and decay, including in financial contexts to establish the compound interest formula as repeated applications of simple interest; formulate problems, choosing to apply linear, quadratic or exponential models; interpret solutions in terms of the situation; evaluate and modify models as necessary and report assumptions, methods and findings",
+      "candidateSkillIds": [
+        "financial-mathematics.compound-interest-formula.year10-core-fin",
+        "nonlinear-relationships.exponential-growth.year10-core-nli",
+        "nonlinear-relationships.exponential-decay.year10-core-nli",
+        "nonlinear-relationships.exponential-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-growth.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-decay.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponentials-in-context.year9_nonlinear_relationships_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10A16",
+      "description": "solve equations graphically or using systematic numerical guess-check-and-refine with digital tools, with consideration of whether all solutions have been found",
+      "candidateSkillIds": [
+        "nonlinear-relationships.graphical-simultaneous-equations.year10-core-nli",
+        "linear-relationships.graphical-solutions.year8_linear_hub",
+        "linear-relationships.solving-equations-graphically.year7_linear_relationships_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10M01",
+      "description": "solve problems involving the surface area and volume of composite objects using appropriate units",
+      "candidateSkillIds": [
+        "measurement.rectangular-prism-surface-area.year10-core-are",
+        "measurement.triangular-prism-surface-area.year10-core-are",
+        "measurement.volume-conversions.year8_measurement_hub",
+        "measurement.volume-and-capacity-units.year7_measurement_hub",
+        "measurement.volume-of-prisms.year7_measurement_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10M02",
+      "description": "interpret and use logarithmic scales in applied contexts involving small and large quantities and change",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [
+        "year11_advanced_exponential-and-logarithmic-functions_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10M03",
+      "description": "solve practical problems by applying Pythagoras’ theorem and trigonometry to right-angled triangles, including problems involving direction and angles of elevation and depression",
+      "candidateSkillIds": [
+        "trigonometry.angles-of-elevation.year10-core-trg",
+        "trigonometry.angles-of-depression.year10-core-trg",
+        "trigonometry.true-bearings.year10-core-trg",
+        "trigonometry.compass-bearings.year10-core-trg",
+        "trigonometry.converting-bearings.year10-core-trg",
+        "trigonometry.reverse-bearings.year10-core-trg",
+        "trigonometry.bearing-components.year10-core-trg"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10M04",
+      "description": "use mathematical modelling to solve practical problems involving direct and inverse proportion and scaling of objects; formulate problems and interpret solutions in terms of the situation, including the impact of measurement errors on the accuracy of results; evaluate and modify models as necessary, and report assumptions, methods and findings",
+      "candidateSkillIds": [
+        "geometry.proportion.year10-core-geo",
+        "geometry.map-scales.year10-core-geo",
+        "geometry.mixed-scale-problems.year10-core-geo",
+        "ratios-rates.direct-proportion.year8_rates_ratios_hub",
+        "ratios-rates.scale-drawings.year8_rates_ratios_hub",
+        "ratios-rates.scale-and-proportional-reasoning.year7_ratios_rates_hub",
+        "probability.probability-scale.year7_probability_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10SP01",
+      "description": "apply deductive reasoning to formulate proofs involving shapes in the plane and use theorems to solve spatial problems",
+      "candidateSkillIds": [
+        "geometry.similar-figures.year10-core-geo",
+        "geometry.similar-circles.year10-core-geo",
+        "trigonometry.similar-triangles-and-mixed-practice.year9_trigonometry_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10SP02",
+      "description": "interpret networks and network diagrams used to represent relationships in practical situations and describe connectedness",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [],
+      "status": "gap-candidate",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ST01",
+      "description": "compare data distributions for continuous numerical variables using quartiles and interquartile range and appropriate data displays including boxplots, histograms and dot plots; discuss the shapes of these distributions in terms of centre, spread, shape and outliers in the context of the data",
+      "candidateSkillIds": [
+        "data-analysis.quartiles.year9_data_analysis_hub",
+        "data-analysis.interquartile-range.year9_data_analysis_hub",
+        "data-analysis.constructing-box-plots.year9_data_analysis_hub",
+        "data-analysis.reading-box-plots.year9_data_analysis_hub",
+        "data-analysis.parallel-box-plots.year9_data_analysis_hub",
+        "data-analysis.quartiles-from-dot-plots.year9_data_analysis_hub",
+        "data-analysis.histograms-and-quartiles.year9_data_analysis_hub",
+        "data-analysis.histograms.year8_data_hub",
+        "data-analysis.outliers.year8_data_hub",
+        "data-visualisation.frequency-histograms.year7_data_classification_and_visualisation_hub",
+        "data-analysis.clusters-gaps-and-outliers.year7_data_analysis_hub",
+        "data-analysis.outliers-and-choosing-a-measure.year7_data_analysis_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ST02",
+      "description": "construct scatterplots and consider a line of good fit; comment on the association between the 2 numerical variables in terms of strength, direction and linearity",
+      "candidateSkillIds": [
+        "data-analysis.constructing-scatter-plots.year10-core-dat",
+        "data-analysis.line-of-best-fit-by-eye.year10-core-dat"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ST03",
+      "description": "construct two-way tables and discuss possible relationship between categorical variables",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [],
+      "status": "gap-candidate",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ST04",
+      "description": "analyse claims, inferences and conclusions of statistical reports in the media and other places, by linking claims to displays, statistics and representative data, including ethical considerations and identification of potential sources of bias",
+      "candidateSkillIds": [
+        "data-analysis.sampling-and-bias.year8_data_hub",
+        "data-visualisation.choosing-graphs-and-misleading-displays.year7_data_classification_and_visualisation_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ST05",
+      "description": "plan and conduct statistical investigations of situations that involve bivariate data, including where the independent variable is time; evaluate and report findings with consideration of limitations of any inferences",
+      "candidateSkillIds": [
+        "data-analysis.univariate-and-bivariate-data.year10-core-dat",
+        "data-analysis.constructing-scatter-plots.year10-core-dat"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10P01",
+      "description": "use the language of ‘if … then …’, ‘given’, ‘of’ and ‘knowing that’ to investigate conditional statements and identify common mistakes in interpreting such language, and describe and interpret situations involving conditional probability; design and conduct simulations using digital tools to model conditional probability and interpret results",
+      "candidateSkillIds": [
+        "probability.designing-simulations.year10-core-pro",
+        "probability.simulations.year8_probability_hub",
+        "probability.simulations-and-relative-frequency.year7_probability_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10P02",
+      "description": "describe the results of two- and three-step chance experiments, both with and without replacements, assign probabilities to outcomes and determine probabilities of events; investigate the concept of independence",
+      "candidateSkillIds": [
+        "data-analysis.independent-and-dependent-variables.year10-core-dat",
+        "probability.independent-events.year10-core-pro",
+        "probability.tree-diagrams.year10-core-pro",
+        "probability.with-replacement.year10-core-pro",
+        "probability.without-replacement.year10-core-pro"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    }
+  ]
+}

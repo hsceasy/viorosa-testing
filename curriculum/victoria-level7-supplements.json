@@ -1,0 +1,169 @@
+{
+  "source": "VCAA Victorian Curriculum F–10 Mathematics Version 2.0; original Viorosa supplementary material",
+  "lessons": [
+    {
+      "code": "VC2M7N10",
+      "id": "vic7-vc2m7n10",
+      "title": "Best buys and financial modelling",
+      "notes": "Compare total cost divided by quantity in the same units. Check whether the larger pack is useful before recommending it.",
+      "workedExample": "A 750 g pack costs $6 and a 1 kg pack costs $7.50. The unit prices are $8/kg and $7.50/kg; the second is cheaper per kg.",
+      "practice": [
+        {
+          "question": "A 500 g pack costs $4.50 and a 1.5 kg pack costs $12. Which is cheaper per kg?",
+          "answer": "The 1.5 kg pack: $8/kg versus $9/kg."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M7A06",
+      "id": "vic7-vc2m7a06",
+      "title": "Exploring formulas with spreadsheets",
+      "notes": "Enter length and width in separate spreadsheet cells and use =A2*B2 for area. Change one input at a time, then both.",
+      "workedExample": "A rectangle 3 by 4 has area 12. Doubling length alone gives 24; doubling both dimensions gives 48.",
+      "practice": [
+        {
+          "question": "If both dimensions of a rectangle triple, by what factor does its area change?",
+          "answer": "9, because 3 × 3 = 9."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M7SP04",
+      "id": "vic7-vc2m7sp04",
+      "title": "Classifying quadrilaterals with decisions",
+      "notes": "Test whether all four sides are equal and whether all four angles are right angles. Both means square; only equal sides means non-square rhombus; only right angles means non-square rectangle. Otherwise test other properties.",
+      "workedExample": "A quadrilateral with four equal sides and angles of 60°, 120°, 60°, 120° is a rhombus but not a square.",
+      "practice": [
+        {
+          "question": "A quadrilateral has four right angles and side lengths 3, 5, 3, 5. What is its most specific classification?",
+          "answer": "Non-square rectangle."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M7P02",
+      "id": "vic7-vc2m7p02",
+      "title": "Simulating repeated chance experiments",
+      "notes": "Use a spreadsheet with =RANDBETWEEN(1,6) in each trial row. Count sixes using COUNTIF and divide by the trial count. Compare 30, 300 and 3000 trials with 1/6. Larger samples tend to give more stable relative frequencies, but are not guaranteed to be closer.",
+      "workedExample": "In 300 trials, 54 sixes give 54/300 = 0.18, compared with 1/6 ≈ 0.167.",
+      "practice": [
+        {
+          "question": "In 600 trials, 96 sixes occur. Find the relative frequency and expected count.",
+          "answer": "0.16; expected count 100."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M7N02",
+      "id": "vic7-vc2m7n02",
+      "title": "Powers and prime factorisation",
+      "notes": "Expand each digit using its place value as a power of ten. Divide by prime factors until the quotient is 1; combine repeated factors as powers.",
+      "workedExample": "4,205 = 4 × 10³ + 2 × 10² + 5 × 10⁰. Also 72 = 2³ × 3².",
+      "practice": [
+        {
+          "question": "Write 3,060 in expanded notation.",
+          "answer": "3 × 10³ + 6 × 10¹."
+        },
+        {
+          "question": "Express 180 as a product of prime powers.",
+          "answer": "2² × 3² × 5."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M7A04",
+      "id": "vic7-vc2m7a04",
+      "title": "Interpreting authentic data graphs",
+      "notes": "Collect actual observations, label axes and units, plot ordered pairs and describe increases, decreases and constant sections. Do not assume causation or interpolate without justification.",
+      "workedExample": "Illustrative (not measured) temperatures at 9, 10 and 11 am are 18, 20 and 21°C. The rise slows from 2 to 1°C per hour.",
+      "practice": [
+        {
+          "question": "Measure room temperature hourly for four hours and plot it.",
+          "answer": "Check labelled time and temperature axes, correct points and a description supported by observations."
+        },
+        {
+          "question": "For illustrative readings 18, 20, 21, what is the overall change?",
+          "answer": "3°C."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M7M06",
+      "id": "vic7-vc2m7m06",
+      "title": "Scaling lengths, areas and volumes",
+      "notes": "For similar figures with linear scale factor k, area scales by k² and volume by k³. State the similarity assumption and use consistent units.",
+      "workedExample": "A model box 2 × 3 × 4 cm is enlarged by factor 3. Volume changes from 24 to 648 cm³.",
+      "practice": [
+        {
+          "question": "A similar garden plan doubles all lengths. Original area is 15 m². Find new area.",
+          "answer": "60 m²."
+        },
+        {
+          "question": "A 125 cm³ cube is scaled by factor 2. Find volume.",
+          "answer": "1000 cm³."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M7SP01",
+      "id": "vic7-vc2m7sp01",
+      "title": "Representing solids",
+      "notes": "Orthographic views show front, side and top without perspective. Isometric sketches show three dimensions together. Nets show faces unfolded and help calculate surface area. No single view necessarily determines the whole solid.",
+      "workedExample": "A 6 × 4 × 2 cm rectangular prism has top 6 × 4, front 6 × 2 and side 4 × 2 rectangles.",
+      "practice": [
+        {
+          "question": "Give three views of a 5 × 3 × 2 cm box.",
+          "answer": "Top 5 × 3, front 5 × 2, side 3 × 2 cm, for the stated orientation."
+        },
+        {
+          "question": "Which representation helps check how faces fold together?",
+          "answer": "A net."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M7SP03",
+      "id": "vic7-vc2m7sp03",
+      "title": "Coordinate transformations",
+      "notes": "Translate (x,y) by (a,b) to (x+a,y+b). Reflect in x-axis to (x,−y), y-axis to (−x,y). Rotate 90° anticlockwise about origin to (−y,x), 90° clockwise to (y,−x), 180° to (−x,−y).",
+      "workedExample": "Rotate (3,−2) 90° anticlockwise: (2,3).",
+      "practice": [
+        {
+          "question": "Reflect (−4,2) in the y-axis.",
+          "answer": "(4,2)."
+        },
+        {
+          "question": "Translate (2,−3) by (−5,4), then rotate 180° about origin.",
+          "answer": "(−3,1), then (3,−1)."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M7ST03",
+      "id": "vic7-vc2m7st03",
+      "title": "Statistical investigations",
+      "notes": "Pose a question, choose discrete counts or continuous measurements, collect primary data or cite secondary data, display distributions, calculate summaries and report limitations.",
+      "workedExample": "Illustrative reading times 10, 12, 12, 15, 21 minutes: mean 14, median 12, range 11. The longer time pulls the mean upward.",
+      "practice": [
+        {
+          "question": "For 2, 3, 3, 4, 8 books read, calculate mean, median and range.",
+          "answer": "Mean 4, median 3, range 6."
+        },
+        {
+          "question": "Investigate actual travel times to school using voluntary anonymous responses; report distribution and limitations.",
+          "answer": "Check source, units, display, centre, spread, shape and limitations; avoid generalising beyond sample."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    }
+  ]
+}

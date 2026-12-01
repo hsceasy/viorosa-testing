@@ -1,0 +1,345 @@
+{
+  "source": "VCAA Victorian Curriculum F\u201310 Mathematics Version 2.0, supplied VC2-Mathematics.docx",
+  "level": 7,
+  "status": "candidate-mapping-not-certified",
+  "requirements": [
+    {
+      "code": "VC2M7N01",
+      "candidateSkillIds": [
+        "indices.squares-and-square-roots.year8_indices_hub",
+        "indices.estimating-roots.year8_indices_hub",
+        "pythagoras.squares-and-square-roots.year8_pythagoras_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7N02",
+      "candidateSkillIds": [
+        "indices.index-notation.year8_indices_hub",
+        "indices.powers-of-ten.year8_indices_hub",
+        "indices.divisibility-and-prime-factors.year8_indices_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check expanded notation and prime powers explicitly."
+    },
+    {
+      "code": "VC2M7N03",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.equivalent-fractions-and-hcf.year7_fdp_hub",
+        "fractions-decimals-percentages.comparing-fractions-and-mixed-numbers.year7_fdp_hub",
+        "fractions-decimals-percentages.converting-fractions-decimals-and-percentages.year7_fdp_hub",
+        "fractions-decimals-percentages.ordering-signed-numbers-and-fdp.year7_fdp_hub",
+        "rational-numbers.rational-numbers.year8_number_hub",
+        "rational-numbers.ordering-rational-numbers.year8_number_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7N04",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.decimal-place-value-and-rounding.year7_fdp_hub",
+        "fractions-decimals-percentages.decimal-operations.year7_fdp_hub",
+        "integers.problem-solving-and-digital-checks.year7_integers_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7N05",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.multiplying-and-dividing-fractions.year7_fdp_hub",
+        "fractions-decimals-percentages.decimal-operations.year7_fdp_hub",
+        "fractions-decimals-percentages.multiplying-fractions.year8_fdp_hub",
+        "fractions-decimals-percentages.dividing-fractions.year8_fdp_hub",
+        "fractions-decimals-percentages.decimal-calculations.year8_fdp_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7N06",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.adding-and-subtracting-fractions.year7_fdp_hub",
+        "fractions-decimals-percentages.multiplying-and-dividing-fractions.year7_fdp_hub",
+        "fractions-decimals-percentages.decimal-operations.year7_fdp_hub",
+        "fractions-decimals-percentages.unitary-method-and-problem-solving.year7_fdp_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7N07",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.fractions-and-percentages-of-quantities.year7_fdp_hub",
+        "fractions-decimals-percentages.percentage-change-and-financial-maths.year7_fdp_hub",
+        "financial-mathematics.percentage-of-a-price.year8_financial_hub",
+        "financial-mathematics.profit-as-a-percentage-of-cost.year8_financial_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7N08",
+      "candidateSkillIds": [
+        "integers.direction-and-magnitude.year7_integers_hub",
+        "integers.number-lines-and-ordering.year7_integers_hub",
+        "integers.adding-integers.year7_integers_hub",
+        "integers.subtracting-integers.year7_integers_hub",
+        "integers.directed-number-sentences.year7_integers_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7N09",
+      "candidateSkillIds": [
+        "ratios-rates.understanding-ratios.year7_ratios_rates_hub",
+        "ratios-rates.equivalent-and-simplified-ratios.year7_ratios_rates_hub",
+        "ratios-rates.ratios-with-different-units.year7_ratios_rates_hub",
+        "ratios-rates.sharing-in-a-ratio.year7_ratios_rates_hub",
+        "ratios-rates.unitary-method.year7_ratios_rates_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7N10",
+      "candidateSkillIds": [
+        "ratios-rates.unitary-method.year7_ratios_rates_hub",
+        "ratios-rates.best-buys.year7_ratios_rates_hub",
+        "fractions-decimals-percentages.percentage-change-and-financial-maths.year7_fdp_hub",
+        "fractions-decimals-percentages.unitary-method-and-problem-solving.year7_fdp_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check complete modelling cycle, algorithm design and justification."
+    },
+    {
+      "code": "VC2M7A01",
+      "candidateSkillIds": [
+        "algebra.algebraic-notation.year7_algebraic_techniques_hub",
+        "algebra.substitution.year7_algebraic_techniques_hub",
+        "equations.equations-from-formulas.year7_equations_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7A02",
+      "candidateSkillIds": [
+        "algebra.number-properties.year7_algebraic_techniques_hub",
+        "algebra.writing-expressions.year7_algebraic_techniques_hub",
+        "algebra.expanding-brackets.year7_algebraic_techniques_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7A03",
+      "candidateSkillIds": [
+        "equations.equality-and-balance.year7_equations_hub",
+        "equations.addition-and-subtraction.year7_equations_hub",
+        "equations.multiplication-and-division.year7_equations_hub",
+        "equations.two-step-equations.year7_equations_hub",
+        "equations.unknowns-on-both-sides.year7_equations_hub",
+        "equations.checking-by-substitution.year7_equations_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7A04",
+      "candidateSkillIds": [
+        "linear-relationships.comparing-graphs.year7_linear_relationships_hub",
+        "linear-relationships.real-world-linear-models.year7_linear_relationships_hub",
+        "ratios-rates.distance-time-graphs.year7_ratios_rates_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check authentic data rather than invented graphs."
+    },
+    {
+      "code": "VC2M7A05",
+      "candidateSkillIds": [
+        "linear-relationships.the-cartesian-plane.year7_linear_relationships_hub",
+        "linear-relationships.geometric-patterns.year7_linear_relationships_hub",
+        "linear-relationships.increasing-and-decreasing-patterns.year7_linear_relationships_hub",
+        "linear-relationships.rules-and-substitution.year7_linear_relationships_hub",
+        "linear-relationships.tables-of-values.year7_linear_relationships_hub",
+        "linear-relationships.drawing-straight-line-graphs.year7_linear_relationships_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7A06",
+      "candidateSkillIds": [
+        "algebra.substitution.year7_algebraic_techniques_hub",
+        "equations.equations-from-formulas.year7_equations_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Add or verify interactive multivariable formula variation."
+    },
+    {
+      "code": "VC2M7M01",
+      "candidateSkillIds": [
+        "measurement.area-units.year7_measurement_hub",
+        "measurement.rectangles-and-triangles.year7_measurement_hub",
+        "measurement.parallelograms.year7_measurement_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check derivations, not just formula application."
+    },
+    {
+      "code": "VC2M7M02",
+      "candidateSkillIds": [
+        "measurement.volume-and-capacity-units.year7_measurement_hub",
+        "measurement.volume-of-prisms.year7_measurement_hub",
+        "measurement.rectangular-prisms.year8_measurement_hub",
+        "measurement.triangular-prisms.year8_measurement_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7M03",
+      "candidateSkillIds": [
+        "circles.circle-features.year8_circles_hub",
+        "circles.discovering.year8_circles_hub",
+        "circles.circumference.year8_circles_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7M04",
+      "candidateSkillIds": [
+        "angles.parallel-and-perpendicular-lines.year7_angle_relationships_hub",
+        "angles.corresponding-angles.year7_angle_relationships_hub",
+        "angles.alternate-angles.year7_angle_relationships_hub",
+        "angles.co-interior-angles.year7_angle_relationships_hub",
+        "angles.multi-step-angle-reasoning.year7_angle_relationships_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7M05",
+      "candidateSkillIds": [
+        "geometry.triangle-angle-sum.year7_properties_of_geometrical_figures_hub",
+        "geometry.quadrilateral-angle-sum.year7_properties_of_geometrical_figures_hub",
+        "geometry.triangle-angle-sum.year8_quadrilaterals_hub",
+        "geometry.quadrilateral-angle-sum.year8_quadrilaterals_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check general polygon angle sum and demonstration."
+    },
+    {
+      "code": "VC2M7M06",
+      "candidateSkillIds": [
+        "ratios-rates.scale-and-proportional-reasoning.year7_ratios_rates_hub",
+        "measurement.multi-step-measurement.year7_measurement_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check ratios of areas and volumes, modelling and justification."
+    },
+    {
+      "code": "VC2M7SP01",
+      "candidateSkillIds": [
+        "measurement.volume-of-prisms.year7_measurement_hub",
+        "measurement.rectangular-prisms.year8_measurement_hub",
+        "measurement.triangular-prisms.year8_measurement_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check nets, views and comparison of representations."
+    },
+    {
+      "code": "VC2M7SP02",
+      "candidateSkillIds": [
+        "geometry.triangles-by-side-length.year7_properties_of_geometrical_figures_hub",
+        "geometry.triangles-by-angle.year7_properties_of_geometrical_figures_hub",
+        "geometry.convex-and-non-convex-quadrilaterals.year7_properties_of_geometrical_figures_hub",
+        "geometry.parallelograms-rectangles-and-squares.year7_properties_of_geometrical_figures_hub",
+        "geometry.rhombuses-kites-and-trapeziums.year7_properties_of_geometrical_figures_hub",
+        "geometry.quadrilateral-classification.year7_properties_of_geometrical_figures_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check polygons beyond triangles and quadrilaterals."
+    },
+    {
+      "code": "VC2M7SP03",
+      "candidateSkillIds": [
+        "linear-relationships.the-cartesian-plane.year7_linear_relationships_hub",
+        "linear-relationships.fractional-coordinates.year7_linear_relationships_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Coordinate transformations not evidenced by these headings."
+    },
+    {
+      "code": "VC2M7SP04",
+      "candidateSkillIds": [
+        "geometry.quadrilateral-classification.year7_properties_of_geometrical_figures_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Classification algorithm with decisions not evidenced by headings."
+    },
+    {
+      "code": "VC2M7ST01",
+      "candidateSkillIds": [
+        "data-visualisation.variables-and-data-types.year7_data_classification_and_visualisation_hub",
+        "data-analysis.mean.year7_data_analysis_hub",
+        "data-analysis.median.year7_data_analysis_hub",
+        "data-analysis.mode-and-modality.year7_data_analysis_hub",
+        "data-analysis.range.year7_data_analysis_hub",
+        "data-analysis.outliers-and-choosing-a-measure.year7_data_analysis_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check acquisition of both numerical data types."
+    },
+    {
+      "code": "VC2M7ST02",
+      "candidateSkillIds": [
+        "data-visualisation.dot-plots.year7_data_classification_and_visualisation_hub",
+        "data-visualisation.stem-and-leaf-plots.year7_data_classification_and_visualisation_hub",
+        "data-analysis.digital-tools.year7_data_analysis_hub",
+        "data-analysis.comparing-datasets.year7_data_analysis_hub",
+        "data-analysis.clusters-gaps-and-outliers.year7_data_analysis_hub",
+        "data-analysis.shape-of-distributions.year7_data_analysis_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7ST03",
+      "candidateSkillIds": [
+        "data-analysis.comparing-datasets.year7_data_analysis_hub",
+        "data-analysis.shape-of-distributions.year7_data_analysis_hub",
+        "data-analysis.census-samples-and-conclusions.year7_data_analysis_hub",
+        "data-analysis.sampling-and-bias.year8_data_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check complete investigation and primary/secondary sources."
+    },
+    {
+      "code": "VC2M7P01",
+      "candidateSkillIds": [
+        "probability.outcomes-and-sample-spaces.year7_probability_hub",
+        "probability.events-and-equally-likely-outcomes.year7_probability_hub",
+        "probability.theoretical-probability.year7_probability_hub",
+        "probability.expected-frequency.year7_probability_hub"
+      ],
+      "status": "candidate-reuse",
+      "reviewNote": "Verify lesson body, worked examples and assessment coverage against source."
+    },
+    {
+      "code": "VC2M7P02",
+      "candidateSkillIds": [
+        "probability.observed-probability.year7_probability_hub",
+        "probability.simulations-and-relative-frequency.year7_probability_hub",
+        "probability.comparing-observed-and-theoretical-probability.year7_probability_hub"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Check large digital simulations and sample-size explanation."
+    }
+  ]
+}

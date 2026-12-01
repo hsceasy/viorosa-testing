@@ -1,0 +1,149 @@
+{
+  "source": "VCAA Victorian Curriculum F–10 Mathematics Version 2.0; original Viorosa supplementary material",
+  "lessons": [
+    {
+      "code": "VC2M8N05",
+      "id": "vic8-vc2m8n05",
+      "title": "Percentage error",
+      "notes": "Divide the absolute difference between measured and reference values by the absolute reference value (nonzero), then multiply by 100%.",
+      "workedExample": "A measured length of 49 cm has reference 50 cm: error = 1/50 × 100% = 2%.",
+      "practice": [
+        {
+          "question": "A scale reads 204 g for a 200 g reference. Find percentage error.",
+          "answer": "2%"
+        },
+        {
+          "question": "A measurement is 76 cm instead of 80 cm. Find percentage error.",
+          "answer": "5%"
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M8A02",
+      "id": "vic8-vc2m8a02",
+      "title": "Linear inequalities",
+      "notes": "Solve as for equations, reversing the inequality when multiplying or dividing by a negative number. Graph the boundary with an open circle for strict inequalities and a closed circle otherwise. Verify by substitution.",
+      "workedExample": "−2x + 3 < 9 gives −2x < 6, so x > −3. Testing x = 0 gives 3 < 9.",
+      "practice": [
+        {
+          "question": "Solve 3x + 2 ≤ 14.",
+          "answer": "x ≤ 4"
+        },
+        {
+          "question": "Solve −4x > 12 and describe the number line.",
+          "answer": "x < −3; open circle at −3, shade left."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M8A04",
+      "id": "vic8-vc2m8a04",
+      "title": "Testing and debugging algorithms",
+      "notes": "Specify inputs and expected outputs before running an algorithm. Test ordinary, boundary and unusual valid inputs. Compare results and correct faulty steps.",
+      "workedExample": "A discount algorithm uses price × 20 instead of price × 0.20. For $50 it gives $1000 rather than $10. Correct the multiplier.",
+      "practice": [
+        {
+          "question": "An area algorithm returns 2(l+w). Test l=5,w=3 and correct it.",
+          "answer": "Returns 16 rather than 15; use l×w."
+        },
+        {
+          "question": "A rule grants free delivery for orders over $50 but code uses ≥50. Give a failing test.",
+          "answer": "$50; expected no free delivery; replace ≥ with >."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M8M04",
+      "id": "vic8-vc2m8m04",
+      "title": "Time zones and elapsed time",
+      "notes": "Convert both times to a common zone using supplied UTC offsets. Account for date changes and use 24-hour time before calculating duration.",
+      "workedExample": "Depart at 22:00 UTC+10 and arrive at 16:00 UTC+8 on the next day. UTC times are 12:00 and 08:00 next day, giving 20 hours.",
+      "practice": [
+        {
+          "question": "It is 09:30 in UTC+10. What time is it in UTC+2?",
+          "answer": "01:30"
+        },
+        {
+          "question": "Depart 23:00 UTC+2 and arrive 03:00 next day UTC+4. Duration?",
+          "answer": "2 hours"
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M8SP03",
+      "id": "vic8-vc2m8sp03",
+      "title": "Three-dimensional coordinates",
+      "notes": "Use ordered triples (x,y,z) to locate points relative to three perpendicular axes. In a 3D graphing tool plot points and rotate the view; coordinates stay fixed.",
+      "workedExample": "From (2,3,1), move 4 units in positive z and 2 in negative x to reach (0,3,5).",
+      "practice": [
+        {
+          "question": "Move from (1,−2,3) by +2 in x and −4 in z.",
+          "answer": "(3,−2,−1)"
+        },
+        {
+          "question": "Plot (2,1,0) and (2,1,5) in a 3D graphing tool. How are they related?",
+          "answer": "Same x and y; second is 5 units higher along z."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M8SP04",
+      "id": "vic8-vc2m8sp04",
+      "title": "Congruence and similarity algorithms",
+      "notes": "For triangles compare corresponding side lengths in sorted order. Equal triples imply congruence by SSS; equal ratios imply similarity. Test valid triangles and nonmatching examples. For other polygons side ratios alone are insufficient; compare corresponding angles too.",
+      "workedExample": "Triangles with sides 3,4,5 and 6,8,10 are similar with scale factor 2, not congruent.",
+      "practice": [
+        {
+          "question": "Classify triangles 5,5,6 and 10,10,12.",
+          "answer": "Similar, not congruent."
+        },
+        {
+          "question": "Classify triangles 4,5,6 and 6,4,5.",
+          "answer": "Congruent (and similar)."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M8ST03",
+      "id": "vic8-vc2m8st03",
+      "title": "Sampling variability",
+      "notes": "Draw repeated random samples of equal size from the same population, calculate a statistic for each and compare their distributions. Repeat with larger samples; variability generally decreases. Use a spreadsheet random generator to simulate sampling with replacement.",
+      "workedExample": "For a population with half successes, simulate 20 samples of size 10 and 20 of size 100 using random 0/1 values. Compare the spread of sample proportions.",
+      "practice": [
+        {
+          "question": "Two samples of 10 give 4 and 7 successes. Find proportions.",
+          "answer": "0.4 and 0.7"
+        },
+        {
+          "question": "Which usually varies less across repeated random samples: proportions from size 20 or size 200?",
+          "answer": "Size 200; not a guarantee for every sample."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M8P03",
+      "id": "vic8-vc2m8p03",
+      "title": "Compound probability simulations",
+      "notes": "Simulate two independent fair dice using two random integers from 1 to 6 per row. Count rows satisfying the event and divide by trial count. Compare with theoretical probability from 36 equally likely ordered outcomes.",
+      "workedExample": "Sum 7 has six outcomes, so probability is 1/6. If 170 of 1000 trials give 7, relative frequency is 0.17.",
+      "practice": [
+        {
+          "question": "Find theoretical probability of two sixes.",
+          "answer": "1/36"
+        },
+        {
+          "question": "In 720 simulated rolls of two dice, 18 give two sixes. Compare observed and theoretical probabilities.",
+          "answer": "18/720=0.025; theoretical 1/36≈0.0278."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    }
+  ]
+}

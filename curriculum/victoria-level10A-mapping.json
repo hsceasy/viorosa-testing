@@ -1,0 +1,308 @@
+{
+  "source": "VCAA Victorian Curriculum F–10 Mathematics Version 2.0, supplied VC2-Mathematics.docx",
+  "level": "10A",
+  "status": "candidate-mapping-not-certified",
+  "requirements": [
+    {
+      "code": "VC2M10AN01",
+      "description": "define rational and irrational numbers and perform operations with surds and fractional indices",
+      "candidateSkillIds": [
+        "fractions-decimals-percentages.rational-and-irrational-numbers.year8_fdp_hub",
+        "fractions-decimals-percentages.terminating-recurring-and-irrational-numbers.year7_fdp_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AN02",
+      "description": "perform operations on numbers involving fractional exponents and surds",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [],
+      "status": "gap-candidate",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AN03",
+      "description": "use the definition of a logarithm to establish and apply the laws of logarithms and investigate logarithmic scales in measurement",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [
+        "year11_advanced_exponential-and-logarithmic-functions_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA01",
+      "description": "investigate the concept of a polynomial and apply the factor and remainder theorems to solve problems",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [
+        "year11_advanced_working-with-functions_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA02",
+      "description": "devise and use algorithms and simulations to solve mathematical problems",
+      "candidateSkillIds": [
+        "probability.designing-simulations.year10-core-pro",
+        "probability.simulations.year8_probability_hub",
+        "probability.simulations-and-relative-frequency.year7_probability_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA03",
+      "description": "simplify combinations of linear expressions with rational coefficients and the solution of related equations",
+      "candidateSkillIds": [
+        "equations.one-algebraic-fraction.year9_equations_hub",
+        "algebra.algebraic-fractions.year8_algebra_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA04",
+      "description": "explore the inverse relationship between exponential functions and logarithmic functions and the solution of related equations",
+      "candidateSkillIds": [
+        "nonlinear-relationships.exponential-growth.year10-core-nli",
+        "nonlinear-relationships.exponential-decay.year10-core-nli",
+        "nonlinear-relationships.exponential-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-growth.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponential-decay.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.exponentials-in-context.year9_nonlinear_relationships_hub"
+      ],
+      "candidateSeniorUrls": [
+        "year11_advanced_exponential-and-logarithmic-functions_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA05",
+      "description": "describe, interpret, and sketch parabolas, hyperbolas, circles and exponential functions and their transformations",
+      "candidateSkillIds": [
+        "nonlinear-relationships.parabolas.year10-core-nli",
+        "nonlinear-relationships.plotting-parabolas.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.recognising-parabolas.year9_nonlinear_relationships_hub"
+      ],
+      "candidateSeniorUrls": [
+        "year11_advanced_graph-transformations_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA06",
+      "description": "apply understanding of polynomials to sketch a range of curves and describe the features of these curves from their equation",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [
+        "year11_advanced_working-with-functions_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA07",
+      "description": "factorise monic and non-monic quadratic expressions and solve a wide range of quadratic equations derived from a variety of contexts",
+      "candidateSkillIds": [
+        "nonlinear-relationships.quadratic-tables.year10-core-nli",
+        "nonlinear-relationships.identifying-quadratic-equations.year10-core-nli",
+        "nonlinear-relationships.quadratic-relationships.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratic-tables.year9_nonlinear_relationships_hub",
+        "nonlinear-relationships.quadratics-in-context.year9_nonlinear_relationships_hub",
+        "algebra.factorising-expressions.year8_algebra_hub",
+        "equations.quadratic-equations.year8_equations_hub",
+        "algebra.factorising.year7_algebraic_techniques_hub",
+        "equations.simple-quadratic-equations.year7_equations_hub",
+        "equations.quadratics-in-context-and-exact-answers.year7_equations_hub"
+      ],
+      "candidateSeniorUrls": [
+        "year11_advanced_working-with-functions_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA08",
+      "description": "use function notation to describe the relationship between dependent and independent variables in modelling contexts",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [
+        "year11_advanced_working-with-functions_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA09",
+      "description": "solve linear and non-linear simultaneous equations using graphing or systematic guess-check-and-refine with digital tools",
+      "candidateSkillIds": [
+        "nonlinear-relationships.graphical-simultaneous-equations.year10-core-nli"
+      ],
+      "candidateSeniorUrls": [
+        "year11_advanced_working-with-functions_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AA10",
+      "description": "experiment with functions and relations using digital tools, making and testing conjectures and generalising emerging patterns",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [
+        "year11_advanced_graph-transformations_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AM01",
+      "description": "solve problems involving surface area and volume of right pyramids, right cones, spheres and related composite solids",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [],
+      "status": "gap-candidate",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AM02",
+      "description": "explore the effect of increasingly small changes in the value of variables on the average rate of change and in relation to limiting values",
+      "candidateSkillIds": [
+        "linear-relationships.graphing-positive-gradients.year10-core-lin",
+        "linear-relationships.graphing-negative-gradients.year10-core-lin",
+        "linear-relationships.fractional-gradients.year10-core-lin",
+        "linear-relationships.changing-gradient.year10-core-lin",
+        "linear-relationships.perpendicular-gradients.year10-core-lin",
+        "linear-relationships.gradient.year9_linear_relationships_hub",
+        "linear-relationships.positive-and-negative-gradients.year9_linear_relationships_hub",
+        "linear-relationships.horizontal-and-vertical-gradients.year9_linear_relationships_hub"
+      ],
+      "candidateSeniorUrls": [
+        "year11_advanced_introduction-to-differentiation_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ASP01",
+      "description": "prove and apply relationships between angles and various lines associated with circles (radii, diameters, chords, tangents)",
+      "candidateSkillIds": [
+        "trigonometry.tangent-ratio.year9_trigonometry_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ASP02",
+      "description": "establish the sine, cosine and area rules for any triangle and solve related problems",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [],
+      "status": "gap-candidate",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ASP03",
+      "description": "use the unit circle to define the simple trigonometric functions of  ,  and  as functions of a real variable, and graph them with and without the use of digital tools",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [
+        "year11_advanced_trigonometry-and-measure-of-angles_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ASP04",
+      "description": "solve simple trigonometric equations",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [
+        "year11_advanced_trigonometric-identities-and-equations_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ASP05",
+      "description": "apply Pythagoras’ theorem and trigonometry to solving three-dimensional problems in right-angled triangles",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [],
+      "status": "gap-candidate",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10ASP06",
+      "description": "design, test and refine solutions to spatial problems using algorithms and digital tools; communicate and justify solutions",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [],
+      "status": "gap-candidate",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AST01",
+      "description": "calculate and interpret the mean and standard deviation of data and use these to compare data sets; investigate the effect of individual data values, including outliers, on the standard deviation",
+      "candidateSkillIds": [
+        "data-analysis.standard-deviation.year9_data_analysis_hub"
+      ],
+      "candidateSeniorUrls": [
+        "year11_advanced_probability-and-data_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AST02",
+      "description": "identify measures of spread, and understand their interpretation and usefulness with respect to different data distributions",
+      "candidateSkillIds": [
+        "data-analysis.centre-and-spread.year9_data_analysis_hub",
+        "data-analysis.quartiles.year9_data_analysis_hub",
+        "data-analysis.interquartile-range.year9_data_analysis_hub",
+        "data-analysis.quartiles-from-dot-plots.year9_data_analysis_hub",
+        "data-analysis.histograms-and-quartiles.year9_data_analysis_hub",
+        "data-analysis.mode-and-range.year8_data_hub",
+        "data-analysis.range.year7_data_analysis_hub"
+      ],
+      "candidateSeniorUrls": [
+        "year11_advanced_probability-and-data_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AST03",
+      "description": "use digital tools to investigate bivariate numerical data sets; where appropriate use a straight line to describe the relationship allowing for variation, make predictions based on this straight line and discuss limitations",
+      "candidateSkillIds": [
+        "data-analysis.constructing-scatter-plots.year10-core-dat",
+        "data-analysis.line-of-best-fit-by-eye.year10-core-dat"
+      ],
+      "candidateSeniorUrls": [
+        "year11_advanced_probability-and-data_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AP01",
+      "description": "explore counting principles, and factorial notation as a representation that provides efficient counting in multiplicative contexts, including calculations of probabilities",
+      "candidateSkillIds": [],
+      "candidateSeniorUrls": [
+        "year11_advanced_probability-and-data_hub.html"
+      ],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    },
+    {
+      "code": "VC2M10AP02",
+      "description": "investigate reports of studies in digital media and elsewhere for information on their planning and implementation",
+      "candidateSkillIds": [
+        "data-analysis.sampling-and-bias.year8_data_hub"
+      ],
+      "candidateSeniorUrls": [],
+      "status": "targeted-review",
+      "reviewNote": "Verify full lesson and assessment coverage; heading match only."
+    }
+  ]
+}

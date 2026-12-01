@@ -1,0 +1,149 @@
+{
+  "source": "VCAA Victorian Curriculum F–10 Mathematics Version 2.0; original Viorosa supplementary material",
+  "lessons": [
+    {
+      "code": "VC2M10A06",
+      "id": "vic10-vc2m10a06",
+      "title": "Algorithms using lists",
+      "notes": "A list stores ordered values. Initialise a total and count, loop through the list, and update both only when a value satisfies the condition. Test empty lists before dividing.",
+      "workedExample": "For [2,7,9,4], set total=0 and count=0. For each value greater than 5, add it to total and increment count. Total=16, count=2, mean=8.",
+      "practice": [
+        {
+          "question": "Apply the algorithm to [6,1,10,3].",
+          "answer": "Total=16, count=2, mean=8."
+        },
+        {
+          "question": "What should happen for [1,2,3]?",
+          "answer": "Count=0; report no qualifying values rather than dividing by zero."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10A08",
+      "id": "vic10-vc2m10a08",
+      "title": "Linear inequalities",
+      "notes": "Solve as for equations, but reverse the inequality when multiplying or dividing by a negative. On a number line use an open endpoint for strict inequalities and a filled endpoint when equality is allowed.",
+      "workedExample": "−3x+2≤14 → −3x≤12 → x≥−4. Filled dot at −4, shade right.",
+      "practice": [
+        {
+          "question": "Solve and describe the number line for 2x−5<9.",
+          "answer": "x<7; open dot at 7, shade left."
+        },
+        {
+          "question": "Solve −2x+1>9.",
+          "answer": "−2x>8, so x<−4; open dot, shade left."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10SP02",
+      "id": "vic10-vc2m10sp02",
+      "title": "Networks and connectedness",
+      "notes": "Vertices represent objects and edges represent relationships. A path connects vertices along edges. An undirected network is connected if every pair of vertices has a path.",
+      "workedExample": "Edges AB, BC, CD connect four vertices. A can reach D via A–B–C–D. Removing BC splits the network into two components.",
+      "practice": [
+        {
+          "question": "Edges AB, AC, DE: is the network connected?",
+          "answer": "No; components {A,B,C} and {D,E}."
+        },
+        {
+          "question": "Which single edge could connect those components?",
+          "answer": "BD is one possibility; any edge between the components works."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10ST03",
+      "id": "vic10-vc2m10st03",
+      "title": "Two-way categorical tables",
+      "notes": "Organise counts for two categorical variables in rows and columns. Compute totals and compare conditional proportions using the appropriate row or column denominator. Association does not establish causation.",
+      "workedExample": "Of 20 bus riders, 12 bring lunch; of 30 walkers, 9 bring lunch. The proportions are 12/20=60% and 9/30=30%. Overall 21/50=42%.",
+      "practice": [
+        {
+          "question": "Of 40 students in a club, 24 cycle; of 60 outside it, 18 cycle. Compare proportions.",
+          "answer": "60% versus 30%; cycling is more common in the club sample."
+        },
+        {
+          "question": "How many of the 100 students cycle?",
+          "answer": "24+18=42, or 42%."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10M02",
+      "id": "vic10-vc2m10m02",
+      "title": "Logarithmic scales",
+      "notes": "On a base-ten logarithmic scale equal steps represent equal multiplicative factors. A change of one in log₁₀(quantity) corresponds to multiplying the quantity by ten.",
+      "workedExample": "Quantities 100 and 10000 have logarithms 2 and 4. They differ by two scale units and a factor of 100.",
+      "practice": [
+        {
+          "question": "Compare quantities 10³ and 10⁶.",
+          "answer": "Three scale units; factor 1000."
+        },
+        {
+          "question": "A quantity moves from log₁₀ value 4 to 2. What happens?",
+          "answer": "It becomes 1/100 of its original value."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10A15",
+      "id": "vic10-vc2m10a15",
+      "title": "Modelling growth and inverse proportion",
+      "notes": "Choose a model based on the situation: fixed addition gives linear growth, fixed percentage gives exponential growth, and a constant product gives inverse proportion. State assumptions and check predictions.",
+      "workedExample": "A $500 balance grows 4% annually with no deposits or fees. After two years: 500×1.04²=$540.80. This assumes a fixed annual rate.",
+      "practice": [
+        {
+          "question": "Find the balance after three years at 4%.",
+          "answer": "$562.43 to the nearest cent."
+        },
+        {
+          "question": "Six identical pumps empty a tank in 8 hours. How long for four, assuming constant rates?",
+          "answer": "6×8=48 pump-hours; 48/4=12 hours."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10P01",
+      "id": "vic10-vc2m10p01",
+      "title": "Conditional probability and simulation",
+      "notes": "P(A given B) counts outcomes in both A and B divided by outcomes in B. In a simulation retain only trials satisfying B and calculate the fraction also satisfying A.",
+      "workedExample": "Roll a fair die. Given an even result, possible outcomes are 2,4,6. Probability of a result greater than 3 is 2/3.",
+      "practice": [
+        {
+          "question": "Given a die result greater than 2, find the probability it is even.",
+          "answer": "Outcomes 3,4,5,6; two even, so 1/2."
+        },
+        {
+          "question": "Simulate 600 die rolls using a spreadsheet random integer from 1 to 6. Of 390 results greater than 2, 192 are even. Estimate the conditional probability.",
+          "answer": "192/390≈0.492; compare with theoretical 0.5."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    },
+    {
+      "code": "VC2M10A16",
+      "id": "vic10-vc2m10a16",
+      "title": "Finding all solutions numerically",
+      "notes": "Plot both sides or plot their difference. Identify intersections and refine brackets by testing intermediate values. A sign change brackets a root for continuous functions, but roots that touch zero may not change sign.",
+      "workedExample": "For x²=2, test x=1.4 and 1.5: squares 1.96 and 2.25. Refine to 1.414 and 1.415; symmetry gives a second root near −1.414.",
+      "practice": [
+        {
+          "question": "Bracket the positive root of x²=5 between consecutive tenths.",
+          "answer": "2.2 and 2.3 because 4.84<5<5.29."
+        },
+        {
+          "question": "Why can a sign-change search miss the root of (x−2)²=0?",
+          "answer": "The graph touches zero at x=2 without changing sign."
+        }
+      ],
+      "status": "draft-supplement-not-integrated"
+    }
+  ]
+}

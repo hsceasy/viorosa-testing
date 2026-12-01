@@ -1,0 +1,3 @@
+# Shared maths content library
+
+This is an inventory of existing NSW hub resources and actual mini-lesson headings, not extracted lesson bodies or question banks. Topic IDs are curriculum-neutral. Skill IDs identify source lessons; candidateConceptId suggests possible matches, not proven equivalence. Do not use candidate matches to merge progress or certify curriculum coverage. Review scope and difficulty before mapping a new curriculum. Existing URLs and storage keys are unchanged. The existing junior renderer continues to use schemaVersion 2; added fields are backward compatible. Future mappings may reference resource IDs and reviewed skill IDs. Lesson indices are inventory references, not deep links. Rebuild or reconcile inventory after edits to source lessons.
