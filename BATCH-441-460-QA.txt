@@ -1,0 +1,31 @@
+Viorosa Maths — Year 9 NAPLAN expansion
+Batch: Questions 441–460
+Baseline: cumulative 440-question expansion ZIP
+
+Added:
+- 8 multiple-response questions (441–448)
+- 4 graph-choice questions (449–452)
+- 3 drag-and-drop / tap-to-place questions (453–455)
+- 5 numerical-response questions (456–460)
+
+Validation:
+- Total question bank: 460
+- New batch: 20 unique IDs; no duplicate IDs detected
+- All new questions have prompts and worked solutions
+- MCQ and multiple-response answer keys match their options
+- Placement schemas match the bundled interface contract; token sets and ordered target positions checked
+- Graph-choice answers checked against the rendered line parameters
+- Numerical answers independently recalculated
+- JavaScript syntax and bank parsing passed
+- Automated data validation passed with zero errors
+- Calculator allocation in this batch: 8 allowed, 12 not allowed
+
+Content QA notes:
+- Multi-response questions use plausible misconception distractors and exact-set marking
+- Graph-choice questions use supported graphChoices/customChoices renderer schemas
+- Placement questions use quarter-unit positions supported by the existing number-line interface
+- Multi-step volume, average-speed, successive-discount, arithmetic-sequence and mean-revision questions checked
+
+Limitations:
+- Chromium headless smoke testing is not available in this environment; browser and live mobile interaction testing remain unverified.
+- Assessment length remains 48 questions; this batch expands the source bank only.
