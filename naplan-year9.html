@@ -1,5 +1,122 @@
-<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Year 9 Numeracy Practice | Viorosa Maths</title><style>
-[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:#f4f6f7;color:#23313b;font:17px/1.55 system-ui,sans-serif}header,footer{background:white;border-bottom:1px solid #cbd4da;padding:14px max(16px,calc((100% - 1000px)/2));display:flex;gap:12px;align-items:center;flex-wrap:wrap}header strong{color:#675478}header span{margin-left:auto;font-variant-numeric:tabular-nums}main{max-width:1000px;margin:24px auto;padding:0 16px}article{background:white;border:1px solid #cbd4da;border-radius:8px;padding:clamp(18px,4vw,42px);min-height:350px}h1{font-size:25px}h2{font-size:20px}button,input{font:inherit}button{background:white;border:1px solid #81919d;border-radius:5px;padding:9px 16px;cursor:pointer;color:inherit}button.primary{background:#315d82;color:white;border-color:#315d82}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #6695be;outline-offset:3px}label.option{display:flex;gap:12px;align-items:center;padding:10px 0;cursor:pointer}input[type=radio],input[type=checkbox]{flex-shrink:0;width:20px;height:20px;accent-color:#315d82}input[type=text]{padding:9px;border:1px solid #81919d;border-radius:4px;width:150px}nav{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}nav button{padding:5px 10px;min-width:38px}nav .answered{background:#e1eaf0}nav .current{outline:2px solid #315d82}footer{justify-content:space-between;border-top:1px solid #cbd4da}#visual{overflow:auto;margin:12px 0}dialog{border:1px solid #81919d;border-radius:8px;max-width:95vw}dialog::backdrop{background:#0005}.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.keys button{padding:8px}small{color:#52616b}.review{border-top:1px solid #ccd4da;padding:16px 0}a{color:#315d82}.graphoptions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.graphoptions label{border:1px solid #ccd4da;padding:8px;display:block}.graphoptions svg{display:block}@media(max-width:500px){.graphoptions{grid-template-columns:1fr}}
-.placement-bank{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.placement-bank [aria-pressed=true]{outline:3px solid #315d82;background:#e1eaf0}.placement-scroll{overflow-x:auto}.placement-line{position:relative;min-width:640px;height:150px;margin:12px 0}.axis{position:absolute;left:5%;right:5%;top:75px;border-top:2px solid currentColor}.tick{position:absolute;top:66px;transform:translateX(-50%);text-align:center}.tick>span{display:block;height:19px;border-left:2px solid currentColor;width:1px;margin:auto}.tick small{display:block}.drop-slot{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);min-width:58px;padding:6px;border-style:dashed;background:#fff}
-@media(max-width:500px){header,footer{padding:10px;gap:8px}footer button{padding:8px 10px;font-size:14px}main{margin:12px auto;padding:0 10px}article{padding:16px}nav button{min-width:40px;min-height:40px}label.option{min-height:44px}#visual svg{max-width:100%;height:auto}}
-</style></head><body><header><strong>Viorosa Maths</strong> Year 9 · Numeracy practice <span id="clock"></span><button id="calc" hidden>Calculator</button></header><main id="main"></main><footer id="foot" hidden></footer><dialog id="calculator"><h2>Scientific calculator</h2><p><small>Angles in degrees. Use × for multiplication. % divides by 100.</small></p><input id="display" type="text" readonly aria-label="Calculator display" style="width:100%;margin-bottom:10px"><div class="keys" id="keys"></div><p><button id="closeCalc">Close</button></p></dialog><script src="naplan-year9-pilot.js"></script><script src="naplan-year9-visuals.js"></script><script src="naplan-year9-adaptive.js"></script><script src="naplan-year9-interface.js"></script></body></html>
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Year 9 Numeracy Practice | Viorosa Maths</title>
+<meta name="description" content="Year 9 mock NAPLAN numeracy practice from Viorosa Maths.">
+<style>
+:root{
+  --cream:#fffcf7;--ink:#50404b;--muted:#776b72;--rose:#ba6072;
+  --rose-dark:#9e4e61;--peach:#ffe4d8;--pink:#f8e0ec;--lilac:#eee5f7;
+  --butter:#f9edc9;--line:#efded8;--white:#fff;--sage:#e8efdf;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{min-height:78px;padding:15px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:1px solid var(--line);background:rgba(255,252,247,.96)}
+.brand{font-family:Georgia,serif;font-weight:700;font-size:27px;letter-spacing:-1px;color:var(--rose);text-decoration:none}
+.brand small{display:block;text-align:center;font:700 8px/1.2 system-ui;letter-spacing:4px;margin-top:-2px}
+.header-title{font-size:15px;font-weight:650;color:var(--ink);padding-left:18px;border-left:1px solid var(--line)}
+.header-spacer{flex:1}
+#clock{font-variant-numeric:tabular-nums;font-weight:750;color:var(--rose);background:var(--pink);border-radius:999px;padding:7px 13px}
+main{max-width:1050px;margin:34px auto 52px;padding:0 22px}
+article{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,54px);box-shadow:0 12px 35px rgba(80,64,75,.055)}
+.eyebrow{font-size:11px;font-weight:850;letter-spacing:2.1px;text-transform:uppercase;color:var(--rose);margin:0 0 10px}
+h1,h2,h3{color:var(--ink);line-height:1.2}
+h1{font:700 clamp(30px,4vw,43px)/1.15 Georgia,serif;letter-spacing:-.8px;margin:0 0 16px}
+h2{font-size:clamp(21px,3vw,27px);letter-spacing:-.5px;margin:14px 0}
+h3{font-size:20px;margin:0 0 10px}
+p{color:var(--muted);margin:0 0 17px}
+.lead{font-size:17px;max-width:720px}
+.intro-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;margin:24px 0}
+.info-tile{padding:19px 21px;border-radius:17px;background:var(--peach);border:1px solid #f2d7cb}
+.info-tile:nth-child(2){background:var(--butter);border-color:#eee2bd}
+.info-tile strong{display:block;color:var(--ink);margin-bottom:4px}
+button,input{font:inherit}
+button{border:1px solid #e6cbd0;border-radius:999px;padding:11px 19px;background:#fff;color:var(--ink);font-weight:700;cursor:pointer;transition:transform .15s,background .15s,border-color .15s}
+button:hover:not(:disabled){transform:translateY(-1px);border-color:var(--rose)}
+button.primary{background:var(--rose);border-color:var(--rose);color:#fff;padding:13px 24px}
+button.primary:hover:not(:disabled){background:var(--rose-dark)}
+button:disabled{opacity:.42;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #c78a9a;outline-offset:3px}
+a{color:var(--rose);font-weight:700}
+#history{display:flex;flex-wrap:wrap;gap:9px}
+#history button{background:var(--lilac);border-color:#e2d6ef}
+.question-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.question-kicker{font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--rose)}
+.mode-pill{font-size:12px;font-weight:750;border-radius:999px;padding:6px 12px;background:var(--sage);color:#526348}
+.progress-track{height:8px;border-radius:99px;background:#f3e9e5;overflow:hidden;margin:12px 0 26px}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#d98c9b,#ba6072);border-radius:99px;transition:width .2s}
+.question-prompt{font:700 clamp(23px,3vw,30px)/1.35 Georgia,serif;margin:8px 0 20px}
+#visual{overflow:auto;margin:14px 0 20px;padding:16px;border-radius:17px;background:#fffaf4;border:1px solid #f1e6df}
+#visual svg{max-width:100%;height:auto}
+label.option{display:flex;gap:13px;align-items:center;padding:13px 15px;margin:9px 0;border:1px solid var(--line);border-radius:14px;background:#fffdfb;cursor:pointer;min-height:52px}
+label.option:has(input:checked){background:#f9eaf0;border-color:#dcaab6}
+input[type=radio],input[type=checkbox]{flex-shrink:0;width:20px;height:20px;accent-color:var(--rose)}
+input[type=text]{padding:12px 14px;border:1px solid #e4cbd0;border-radius:12px;width:min(240px,100%);background:#fffdfb}
+.answer-input{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.answer-input input{font-size:18px}
+.graphoptions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.graphoptions label{display:block;border:1px solid var(--line);border-radius:15px;padding:12px;background:#fffdfb}
+.graphoptions label:has(input:checked){background:#f9eaf0;border-color:#dcaab6}
+.graphoptions svg{display:block;margin-top:8px}
+nav.question-nav{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 4px}
+nav.question-nav button{min-width:39px;min-height:39px;padding:5px 9px;font-size:13px;background:#fff;border-color:var(--line)}
+nav.question-nav .answered{background:var(--sage);border-color:#d4dfc8}
+nav.question-nav .current{outline:2px solid var(--rose);outline-offset:1px}
+footer{max-width:1050px;margin:0 auto 45px;padding:0 22px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+footer button{min-width:112px}
+footer button.primary{min-width:145px}
+#foot{display:flex}
+.review{border-top:1px solid var(--line);padding:25px 0}
+.review h2{font:700 23px Georgia,serif}
+.review-status{display:inline-block;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:800;background:var(--sage);color:#53634a}
+.review-status.incorrect{background:var(--pink);color:#8c4e62}
+.review-answer{background:#fff8f4;border:1px solid var(--line);padding:13px 16px;border-radius:13px;margin:10px 0}
+.placement-bank{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.placement-bank button{background:var(--lilac);border-color:#e1d5ed}
+.placement-bank [aria-pressed=true]{outline:3px solid #ad91c7;background:#f3ecfa}
+.placement-scroll{overflow-x:auto}
+.placement-line{position:relative;min-width:640px;height:150px;margin:12px 0}
+.axis{position:absolute;left:5%;right:5%;top:75px;border-top:2px solid #8b7b85}
+.tick{position:absolute;top:66px;transform:translateX(-50%);text-align:center}
+.tick>span{display:block;height:19px;border-left:2px solid #8b7b85;width:1px;margin:auto}
+.tick small{display:block}
+.drop-slot{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);min-width:58px;padding:6px 9px;border-style:dashed;background:#fff}
+dialog{border:1px solid var(--line);border-radius:22px;max-width:95vw;padding:24px;background:var(--cream);color:var(--ink)}
+dialog::backdrop{background:rgba(55,40,52,.42)}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.keys button{padding:9px;background:#fff}
+small{color:var(--muted)}
+@media(max-width:650px){
+ header{padding:12px 16px;gap:10px}.brand{font-size:23px}.header-title{font-size:13px;padding-left:10px}
+ main{margin:18px auto 30px;padding:0 12px}article{padding:21px 17px;border-radius:19px}
+ .intro-grid{grid-template-columns:1fr}.graphoptions{grid-template-columns:1fr}
+ footer{padding:0 12px;gap:8px}footer button{min-width:0;padding:10px 12px;font-size:14px}
+ nav.question-nav button{min-width:40px;min-height:40px}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="australia.html">Viorosa Maths<small>CONFIDENCE THAT GROWS</small></a>
+  <div class="header-title">Year 9 · Numeracy practice</div>
+  <div class="header-spacer"></div>
+  <span id="clock" hidden></span>
+  <button id="calc" hidden>Calculator</button>
+</header>
+<main id="main"></main>
+<footer id="foot" hidden></footer>
+<dialog id="calculator">
+  <p class="eyebrow">Assessment tool</p><h2>Scientific calculator</h2>
+  <p><small>Angles in degrees. Use × for multiplication. % divides by 100.</small></p>
+  <input id="display" type="text" readonly aria-label="Calculator display" style="width:100%;margin-bottom:10px">
+  <div class="keys" id="keys"></div><p style="margin-top:16px"><button id="closeCalc">Close calculator</button></p>
+</dialog>
+<script src="naplan-year9-pilot.js"></script>
+<script src="naplan-year9-visuals.js"></script>
+<script src="naplan-year9-adaptive.js"></script>
+<script src="naplan-year9-interface.js"></script>
+</body></html>

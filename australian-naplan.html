@@ -400,6 +400,19 @@ padding:20px;
 html{scroll-behavior:auto}
 *{transition:none!important}
 }
+
+/* NAPLAN pathway cards: Viorosa pastel treatment */
+.au-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.au-grid .au-card{min-height:245px;padding:30px;border-radius:22px;box-shadow:0 10px 28px rgba(80,64,75,.045);transition:transform .18s,box-shadow .18s}
+.au-grid .au-card:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(80,64,75,.08)}
+.au-grid .au-card h3{font:700 29px Georgia,serif;color:#50404b;margin-bottom:12px}
+.au-grid .au-card p{font-size:16px;min-height:0}
+.au-grid .au-card .au-start{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:11px 18px;border-radius:999px;background:#ba6072;color:white;text-decoration:none;font-weight:800}
+.au-grid .au-card .au-start:hover{background:#9e4e61}
+.au-grid .au-card.peach{background:#ffe4d8}
+.au-grid .au-card.honey{background:#f9edc9}
+@media(max-width:650px){.au-grid{grid-template-columns:1fr}}
+
 </style>
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-180BGJQCSL"></script>
