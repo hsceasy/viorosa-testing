@@ -23,3 +23,7 @@ main.wrap{margin:auto}main .hub-links{margin-bottom:16px}main .hub-title{font:40
 
 /* Grade 10 course-note diagrams */
 #notes svg{display:block;max-width:100%;height:auto;margin:12px 0} #notes svg:not([width]){width:min(100%,350px)}
+
+.ca26-frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.2;margin:0 .12em;white-space:nowrap}.ca26-frac>span:first-child{border-bottom:1px solid currentColor;padding:0 .18em .12em}.ca26-frac>span:last-child{padding:.12em .18em 0}.ca26-visual{margin:14px auto;max-width:440px;padding:10px;background:#fff;border:1px solid #ded7e5;border-radius:10px}.ca26-visual svg{display:block;width:100%;height:auto}.ca26-visual figcaption{font-size:.88rem;text-align:center;color:#51495b;margin-top:6px}
+
+.ca27-table{overflow-x:auto;max-width:100%}.ca27-table table{border-collapse:collapse;width:100%;font-size:.95rem}.ca27-table th,.ca27-table td{padding:.45em;border:1px solid #ded7e5;text-align:center;white-space:nowrap}.ca27-table th{background:#f2eef8}.ca27-table tbody tr:last-child{background:#edf5f8}
