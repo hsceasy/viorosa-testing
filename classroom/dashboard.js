@@ -1,4 +1,4 @@
-import {initAnalysis} from './assessment-analysis.js?v=40';
+import {initAnalysis} from './assessment-analysis.js?v=41';
 import {initAssessmentBuilder} from './assessment-builder.js?v=38';
 import {catalog,lessonMap} from './curriculum-catalog.js';
 import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
