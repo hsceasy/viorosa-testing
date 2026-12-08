@@ -13,3 +13,15 @@ export function formatMath(node, value) {
  node.append(document.createTextNode(text.slice(end)));return node;
 }
 export function mathElement(tag,text){return formatMath(document.createElement(tag),text);}
+
+// Only same-site raster assets in the classroom visual directory.
+export function visualElement(visual){
+ const box=document.createElement('div');
+ if(visual==null)return box;
+ if(visual.type!=='image'||typeof visual.path!=='string'||!/^classroom\/visuals\/[a-zA-Z0-9_-]+\.(png|webp|jpg)$/.test(visual.path)||typeof visual.alt!=='string'||!visual.alt.trim()){
+  box.textContent='Diagram unavailable. Please tell your teacher.';return box;
+ }
+ const img=document.createElement('img');img.alt=visual.alt;img.style.cssText='display:block;max-width:100%;height:auto;max-height:480px;object-fit:contain;margin:12px auto';
+ img.addEventListener('error',()=>{box.textContent='Diagram could not load. Please tell your teacher.';},{once:true});
+ img.src=new URL('./'+visual.path.slice('classroom/'.length),import.meta.url).href;box.append(img);return box;
+}
