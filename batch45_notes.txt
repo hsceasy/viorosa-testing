@@ -1,0 +1,1 @@
+130 unique lessons across 14 topics. 131 diagnostic questions, every lesson represented, no cross-topic questions. Skills filter repaired. JS syntax checked. Chromium navigation blocked by administrator; visual and functional checks not completed. Full mathematical and curriculum audit not certified. Garden remains custom implementation, not exact NSW engine.

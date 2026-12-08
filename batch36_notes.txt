@@ -1,0 +1,10 @@
+Decimal place value to thousandths — B1.4
+Comparing and ordering decimals — B1.4
+Rounding terminating decimals — B1.5
+Rounding repeating decimals — B1.5
+Prime factorisation and factor trees — B2.6
+Properties of operations — B2
+Order of operations — B2
+Vertical number lines — B1.2
+Comparing integers, fractions and decimals — B1.3
+Initial lesson additions; visuals, additional practice and full browser QA pending.
