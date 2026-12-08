@@ -11,7 +11,7 @@ export function renderRevision(db,classroom,assessment,questions,grouped,complet
  const stats=revisionStats(questions,grouped,completed);const weak=stats.filter(v=>v.accuracy!==null&&v.accuracy<.7);
  if(!weak.length)root.append(el('p','No answered skill is below the 70% review threshold. Check unanswered questions before deciding what to revise.'));
  for(const v of stats){const p=el('p',`${v.name}: ${v.correct}/${v.answered} correct · ${v.accuracy===null?'No answers':Math.round(v.accuracy*100)+'% accuracy'} · ${v.possible-v.answered} unanswered${v.accuracy!==null&&v.accuracy<.7?' · Review suggested':''}${completed<5||v.answered<5?' · Small sample':''}`);root.append(p);}
- const topic=catalog.find(t=>t.region==='Ontario'&&Number(t.grade)===7&&t.file===`${assessment?.topic_id}_hub.html`);
+ const topic=catalog.find(t=>t.region==='Ontario'&&t.file===`${assessment?.topic_id}_hub.html`);
  if(!topic){root.append(el('p','No verified lesson mapping for this assessment yet. Use the regular Assignments section to choose revision.'));return root;}
  root.append(el('h3',`Revision lessons — ${topic.topic}`),el('p','These are topic-level matches, not automatic skill-level matches. Choose the lessons that address the gaps you observed. Previously completed lessons remain complete.'));
  const form=el('form'), checks=[];for(const l of topic.lessons){const label=el('label'),c=el('input');c.type='checkbox';c.disabled=!classroom.is_active;checks.push([c,l]);const link=el('a','Preview lesson');link.href='../'+l.id;link.target='_blank';link.rel='noopener noreferrer';label.append(c,document.createTextNode(l.title),link);form.append(label);}
