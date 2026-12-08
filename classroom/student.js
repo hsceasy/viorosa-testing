@@ -1,4 +1,4 @@
-import {loadTests} from './student-assessment.js?v=40';
+import {loadTests} from './student-assessment.js?v=41';
 import {catalog} from './curriculum-catalog.js';
 const lessonMap=new Map(catalog.flatMap(t=>t.lessons.map(l=>[l.id,l])));
 import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
