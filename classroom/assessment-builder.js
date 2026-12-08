@@ -4,8 +4,8 @@ export function initAssessmentBuilder(db,classroom){
  const $=id=>document.getElementById(id), el=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n;}, check=r=>{if(r.error)throw r.error;return r.data;};
  const form=$('assessment-form'), note=$('assessment-status');let selected=new Set(),busy=false,draft=null,saved=0;
  const grade=Number(String(classroom.grade).match(/\d+/)?.[0]);
- const available=bank.filter(q=>q.grade===grade&&((classroom.curriculum==='Ontario'&&q.topic.startsWith('ontario_'))||(classroom.curriculum==='British Columbia'&&q.topic.startsWith('bc_'))||(classroom.curriculum==='NSW'&&/^year[78]_/.test(q.topic))));
- const topics=Object.fromEntries([...new Set(available.map(q=>q.topic))].map(k=>[k,catalog.find(t=>t.file===k+'_hub.html')?.topic||k]));
+ const available=bank.filter(q=>q.grade===grade&&((classroom.curriculum==='Ontario'&&q.topic.startsWith('ontario_'))||(classroom.curriculum==='British Columbia'&&q.topic.startsWith('bc_'))||(classroom.curriculum==='NSW'&&/^year(?:[789]_|10-core\/)/.test(q.topic))));
+ const topics=Object.fromEntries([...new Set(available.map(q=>q.topic))].map(k=>[k,catalog.find(t=>t.file===k+'_hub.html'||t.file===k+'.html')?.topic||k]));
  function opts(id,values){$(id).replaceChildren(...values.map(([v,t])=>{const o=el('option',t);o.value=v;return o;}));}
  opts('assessment-topic',Object.entries(topics));opts('assessment-difficulty',[['','All difficulties'],...[...new Set(available.map(q=>q.difficulty))].sort().map(x=>[x,x])]);
  function pool(){return available.filter(q=>q.topic===$('assessment-topic').value&&(!$('assessment-difficulty').value||q.difficulty===$('assessment-difficulty').value)&&($('assessment-type').value==='custom_test'||($('assessment-type').value==='exam_practice'?['testPrep','bank'].includes(q.section):$('assessment-type').value==='diagnostic'?q.section==='diagnostic':['groups','bank'].includes(q.section))));}
