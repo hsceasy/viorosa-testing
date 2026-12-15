@@ -78,7 +78,7 @@ if(page==='practice'){
 }
 if(page==='exam'){
  const area=$('assessment'),setup=$('exam-setup'),picker=$('test-skills'),info=$('test-info'),diff=$('test-difficulty');
- const pool=bank.filter(q=>q.options?.length>=2&&q.options.includes(q.answer)),selected=()=>[...picker.querySelectorAll('input:checked')].map(c=>c.value);
+ const pool=bank.filter(q=>q.examEligible!==false&&q.options?.length>=2&&q.options.includes(q.answer)),selected=()=>[...picker.querySelectorAll('input:checked')].map(c=>c.value);
  for(const s of skills){const l=el('label'),c=el('input');c.type='checkbox';c.value=s;c.checked=true;l.append(c,document.createTextNode(s));picker.append(l)}
  function count(){$('skills-count').textContent=selected().length+' of '+skills.length+' selected'}picker.onchange=count;$('skills-all').onclick=()=>{picker.querySelectorAll('input').forEach(c=>c.checked=true);count()};$('skills-none').onclick=()=>{picker.querySelectorAll('input').forEach(c=>c.checked=false);count()};count();
  $('timed').onchange=()=>{$('minutes-label').hidden=!$('timed').checked};
