@@ -74,3 +74,5 @@ main #vm-tabs{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
 
 /* Keep multi-graph questions readable on narrow screens. */
 .diagram svg{display:block;max-width:100%;height:auto;margin:8px auto}.diagram>div[style*="inline-block"]{box-sizing:border-box;padding:3px}@media(max-width:620px){.diagram>div[style*="inline-block"]{display:block!important;width:100%!important}}
+
+.frac .frac{font-size:.88em}
