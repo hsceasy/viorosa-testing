@@ -71,3 +71,6 @@ main #vm-tabs{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
 #new-set{background:#e4eddf;border-color:#c6d6c2}
 .question-card .option{white-space:normal}
 @media(max-width:700px){main #vm-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.growth-rail{margin:0;position:static}.growth-rail svg{height:65px;max-height:65px}#test-skills{grid-template-columns:1fr}.vm-mini-card{padding:12px}.vm-mini-card span{white-space:normal}.lesson-nav{gap:6px}.vm-back{font-size:.9rem;padding:8px}.hero h1{font-size:1.9rem}}
+
+/* Keep multi-graph questions readable on narrow screens. */
+.diagram svg{display:block;max-width:100%;height:auto;margin:8px auto}.diagram>div[style*="inline-block"]{box-sizing:border-box;padding:3px}@media(max-width:620px){.diagram>div[style*="inline-block"]{display:block!important;width:100%!important}}
