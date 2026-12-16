@@ -23,6 +23,27 @@ const normalize=x=>plain(x).trim().toLowerCase().replace(/[−–]/g,'-').replac
 
 function canonicalMath(v){return normalize(v).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻]+/g,m=>'^'+[...m].map(c=>'0123456789n+-'['⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻'.indexOf(c)]).join(''))}
 function distinctQuestions(items){const seen=new Set();return items.filter(q=>{const k=canonicalMath(q.prompt)+'|'+canonicalMath(q.answer)+'|'+(q.diagram||'');if(seen.has(k))return false;seen.add(k);return true})}
+// For topics with a diagram target, balance exams while keeping selected skills represented.
+function balanceExam(items,pool,fraction){
+ if(!fraction||!items.length)return items;
+ const result=[...items],goal=Math.ceil(result.length*fraction),upper=Math.max(goal,Math.floor(result.length*.6));
+ const diagramCount=()=>result.filter(q=>q.diagram).length;
+ function swap(wantDiagram){
+  const unused=shuffle(pool.filter(q=>Boolean(q.diagram)===wantDiagram&&!result.includes(q)));
+  const replaceable=shuffle(result.filter(q=>Boolean(q.diagram)!==wantDiagram));
+  if(!unused.length||!replaceable.length)return false;
+  let old=null,next=null;
+  // First preserve exactly the same skill, then preserve coverage by replacing a repeated skill.
+  for(const q of replaceable){const x=unused.find(z=>z.skill===q.skill);if(x){old=q;next=x;break}}
+  if(!old){old=replaceable.find(q=>result.filter(z=>z.skill===q.skill).length>1);if(old)next=unused[0]}
+  if(!old){old=replaceable[0];next=unused.find(q=>!result.some(z=>z.skill===q.skill))||unused[0]}
+  result[result.indexOf(old)]=next;return true;
+ }
+ while(diagramCount()<goal&&swap(true)){}
+ while(diagramCount()>upper&&swap(false)){}
+ return shuffle(result);
+}
+
 const currencyPattern=/^\$[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/;
 function moneyText(v){return normalize(v).replace(/(?<=\d),(?=\d{3}(?:,|\.|$))/g,'')}
 function equal(a,b){a=normalize(a);b=normalize(b);if(a===b)return true;const moneyB=moneyText(b);if(currencyPattern.test(moneyB)){const moneyA=moneyText(a);const lhs=moneyA.replace(/^\$/,'');if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(lhs))return false;return Math.abs(Number(lhs)-Number(moneyB.slice(1)))<1e-10}
@@ -93,7 +114,7 @@ if(page==='exam'){
  function render(){const end=Math.min(at+size,current.length);area.replaceChildren(el('h2','Practice exam'),el('p','Questions '+(at+1)+'–'+end+' of '+current.length));if(deadline){const t=el('p');t.id='exam-timer';t.setAttribute('role','timer');area.append(t)}const answered=el('p',Object.keys(responses).length+' of '+current.length+' answered');area.append(answered);current.slice(at,end).forEach((q,j)=>area.append(questionCard(q,at+j,order[at+j],responses[q.id],v=>{responses[q.id]=v;answered.textContent=Object.keys(responses).length+' of '+current.length+' answered';saveExam()})));const nav=el('div',null,'exam-nav'),prev=button('← Previous',()=>{at=Math.max(0,at-size);render();area.scrollIntoView()});prev.disabled=!at;nav.append(prev,button(end===current.length?'Submit assessment':'Next section →',()=>{if(end===current.length)submit();else{at+=size;render();area.scrollIntoView()}},'primary'));area.append(nav,button('Cancel exam',()=>{if(confirm('Discard this unfinished practice exam?')){clearInterval(tick);sessionStorage.removeItem(E);area.replaceChildren();setup.hidden=false;submitted=true}}));saveExam();updateTimer()}
  $('custom-test').onclick=()=>{const s=selected();if(!s.length){info.textContent='Choose at least one skill.';return}const a=distinctQuestions(pool.filter(q=>(q.skills||[q.skill]).some(k=>s.includes(k))&&(diff.value==='All'||q.level===diff.value)));if(!a.length){info.textContent='No multiple-choice questions match these selections.';return}const n=+$('test-length').value;let minutes=+$('minutes').value;if($('timed').checked&&(!Number.isInteger(minutes)||minutes<1||minutes>180)){info.textContent='Enter a time limit from 1 to 180 minutes.';return}
  // Prioritise coverage while preserving existing question IDs and avoiding duplicate questions.
- let seed=[];for(const k of shuffle(s)){const q=shuffle(a.filter(x=>x.skill===k&&!seed.includes(x)))[0];if(q)seed.push(q)}current=[...seed,...shuffle(a.filter(q=>!seed.includes(q)))].slice(0,n);order=current.map(q=>shuffle(q.options));at=0;responses={};submitted=false;started=new Date().toISOString();deadline=$('timed').checked?Date.now()+minutes*60000:null;setup.hidden=true;render();if(deadline)tick=setInterval(updateTimer,1000);area.scrollIntoView()};
+ let seed=[];for(const k of shuffle(s)){const q=shuffle(a.filter(x=>x.skill===k&&!seed.includes(x)))[0];if(q)seed.push(q)}current=balanceExam([...seed,...shuffle(a.filter(q=>!seed.includes(q)))].slice(0,n),a,data.minExamDiagramFraction);order=current.map(q=>shuffle(q.options));at=0;responses={};submitted=false;started=new Date().toISOString();deadline=$('timed').checked?Date.now()+minutes*60000:null;setup.hidden=true;render();if(deadline)tick=setInterval(updateTimer,1000);area.scrollIntoView()};
  try{const draft=JSON.parse(sessionStorage.getItem(E)||'null');if(draft?.current?.length){const restored=draft.current.map(id=>pool.find(q=>q.id===id));if(restored.every(Boolean)){current=restored;order=draft.order;responses=draft.responses;at=draft.at;started=draft.started;deadline=draft.deadline;setup.hidden=true;render();if(deadline&&!submitted)tick=setInterval(updateTimer,1000)}}}catch{}
  return;
 }

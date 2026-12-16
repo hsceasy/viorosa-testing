@@ -76,3 +76,6 @@ main #vm-tabs{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
 .diagram svg{display:block;max-width:100%;height:auto;margin:8px auto}.diagram>div[style*="inline-block"]{box-sizing:border-box;padding:3px}@media(max-width:620px){.diagram>div[style*="inline-block"]{display:block!important;width:100%!important}}
 
 .frac .frac{font-size:.88em}
+
+/* Data displays remain readable at mobile widths. */
+.diagram{max-width:100%;min-width:0;overflow-x:auto}.diagram table{width:auto;max-width:100%;border-collapse:collapse;color:#493843}.diagram caption{font-weight:650;margin-bottom:6px}.diagram th{background:#f2e9f6;font-weight:650;padding:6px 12px;border:1px solid #c9b8c1}.diagram td{text-align:center}.diagram svg{display:block;margin:8px auto;max-width:100%;height:auto}.diagram p{max-width:100%;overflow-wrap:break-word}@media(max-width:620px){.diagram table td,.diagram table th{padding:6px 8px!important;font-size:.9rem}.diagram caption{font-size:.92rem}}
