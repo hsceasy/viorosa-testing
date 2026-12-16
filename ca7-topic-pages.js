@@ -49,6 +49,30 @@ function moneyText(v){return normalize(v).replace(/(?<=\d),(?=\d{3}(?:,|\.|$))/g
 function equal(a,b){a=normalize(a).replace(/(?<=\d),(?=\d{3}(?:,|\.|$))/g,'');b=normalize(b).replace(/(?<=\d),(?=\d{3}(?:,|\.|$))/g,'');if(a===b)return true;const moneyB=moneyText(b);if(currencyPattern.test(moneyB)){const moneyA=moneyText(a);const lhs=moneyA.replace(/^\$/,'');if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(lhs))return false;return Math.abs(Number(lhs)-Number(moneyB.slice(1)))<1e-10}
  const num=x=>{if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:\/[+-]?\d+(?:\.\d+)?)?%?$/.test(x))return NaN;let [n,d]=x.replace('%','').split('/').map(Number);return n/(d??1)/(x.endsWith('%')?100:1)};let x=num(a),y=num(b);return Number.isFinite(x)&&Number.isFinite(y)&&Math.abs(x-y)<1e-10}
 
+// Ontario FDP answer forms are marked as forms, not just equivalent values.
+function formMatch(response,expected,form){
+ const clean=v=>plain(v).trim().toLowerCase().replace(/[−–]/g,'-').replace(/\s*\/\s*/g,'/').replace(/\s*%/g,'%').replace(/\s+/g,' ');
+ const a=clean(response),b=clean(expected);
+ if(form==='pair'){
+  const split=v=>v.split(/\s*(?:;|,|\band\b)\s*/);const aa=split(a),bb=split(b);
+  return aa.length===bb.length&&bb.every((x,i)=>formMatch(aa[i],x,x.endsWith('%')?'percent':x.includes('/')?'simplestFraction':'decimal'));
+ }
+ if(form==='yesNo')return a===b;
+ if(form==='students')return equal(a.replace(/\s*students?$/,''),b.replace(/\s*students?$/,''));
+ if(form==='percent')return /^[-+]?\d+(?:\.\d+)?%$/.test(a)&&equal(a,b);
+ if(form==='decimal')return /^[-+]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(a)&&equal(a,b);
+ if(form==='mixed'){
+  const match=v=>v.match(/^(-?)(\d+) (\d+)\/(\d+)$/);const x=match(a),y=match(b);if(!x||!y)return false;
+  const value=m=>{const d=BigInt(m[4]),n=BigInt(m[3]);if(d===0n||n>=d)return null;return [(m[1]?-1n:1n)*(BigInt(m[2])*d+n),d]};const u=value(x),v=value(y);return !!u&&!!v&&u[0]*v[1]===v[0]*u[1];
+ }
+ if(form==='fraction'||form==='simplestFraction'){
+  const m=a.match(/^([+-]?\d+)\/(\d+)$/);if(!m||Number(m[2])===0)return false;
+  if(form==='simplestFraction'){let n=BigInt(m[1]);if(n<0n)n=-n;let d=BigInt(m[2]);while(d){[n,d]=[d,n%d]}if(n!==1n)return false}
+  return equal(a,b);
+ }
+ return equal(a,b);
+}
+function answerEqual(q,r){return q.answerForm?formMatch(r,q.answer,q.answerForm):equal(r,q.answer)}
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n}, link=(text,href,cls)=>{const n=el('a',text,cls);n.href=href;return n}, button=(text,fn,cls)=>{const n=el('button',text,cls);n.type='button';n.onclick=fn;return n};
 function htmlP(value){const p=el('p');p.innerHTML=math(value);return p}
@@ -72,12 +96,12 @@ if(routeLegacy())return;
 window.addEventListener('hashchange',routeLegacy);
 if(params.has('classroom'))for(const a of document.querySelectorAll('a[href]'))if(a.getAttribute('href').startsWith(prefix))a.href=carry(a.getAttribute('href'));
 drawGarden();markLesson();
-const mistakesRoot=$('ca-topic-mistakes');if(mistakesRoot){const rows=(read(mistakeKey,[])||[]).filter(x=>x.topic===topic);if(!rows.length)mistakesRoot.append(el('p','No recorded mistakes yet.'));for(const type of ['Diagnostic','Skills Practice','Practice Test']){const group=rows.filter(x=>x.source===type);if(!group.length)continue;const box=el('details');box.append(el('summary',type+' ('+group.length+')'));for(const r of group){const item=el('details');item.append(el('summary',r.prompt),el('p','Your answer: '+r.selected,'incorrect'),el('p','Correct answer: '+r.answer),el('p',r.solution||''));if(r.visual){const v=el('div',null,'diagram');v.innerHTML=r.visual;item.append(v)}box.append(item)}mistakesRoot.append(box)}}
+const mistakesRoot=$('ca-topic-mistakes');if(mistakesRoot){const rows=(read(mistakeKey,[])||[]).filter(x=>x.topic===topic);if(!rows.length)mistakesRoot.append(el('p','No recorded mistakes yet.'));for(const type of ['Diagnostic','Skills Practice','Practice Test']){const group=rows.filter(x=>x.source===type);if(!group.length)continue;const box=el('details');box.append(el('summary',type+' ('+group.length+')'));for(const r of group){const item=el('details');item.append(el('summary',r.prompt),Object.assign(htmlP('Your answer: '+esc(r.selected)),{className:'incorrect'}),htmlP('Correct answer: '+esc(r.answer)),htmlP(esc(r.solution||'')));if(r.visual){const v=el('div',null,'diagram');v.innerHTML=r.visual;item.append(v)}box.append(item)}mistakesRoot.append(box)}}
 function questionCard(q,i,ordered,selected,choose,unknown=false){const card=el('article',null,'question-card vm-question');card.dataset.q=q.id;card.append(el('small',q.skill));const h=el('h3');h.innerHTML=(i+1)+'. '+math(q.prompt);card.append(h);if(q.diagram){const d=el('div',null,'diagram');d.innerHTML=q.diagram;card.append(d)}
  for(const [j,v] of (unknown?[...ordered,'I don’t know yet']:ordered).entries()){
  const b=button('',()=>{card.querySelectorAll('.option').forEach(x=>{x.classList.remove('selected');x.setAttribute('aria-pressed','false')});b.classList.add('selected');b.setAttribute('aria-pressed','true');choose(v,b)},'option'+(selected===v?' selected':''));b.innerHTML=String.fromCharCode(65+j)+'. '+math(v);b.setAttribute('aria-pressed',String(selected===v));b.dataset.answer=v;card.append(b)}
  return card}
-function row(q,r,typed=false){return {...q,response:r??'',given:r??'Not answered',correct:r!=null&&r!==''&&r!=='I don’t know yet'&&(typed?equal(r,q.answer):r===q.answer),ok:r!=null&&r!==''&&r!=='I don’t know yet'&&(typed?equal(r,q.answer):r===q.answer)}}
+function row(q,r,typed=false){return {...q,response:r??'',given:r??'Not answered',correct:r!=null&&r!==''&&r!=='I don’t know yet'&&(typed?answerEqual(q,r):r===q.answer),ok:r!=null&&r!==''&&r!=='I don’t know yet'&&(typed?answerEqual(q,r):r===q.answer)}}
 function cleanRow(r){return {...r,response:r.response??r.given??'',correct:r.correct??r.ok??false}}
 function attempt(type,rows,started){return {id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),type,started,submitted:new Date().toISOString(),score:rows.filter(r=>r.correct).length,total:rows.length,results:rows}}
 function savedDiagnostic(){const x=read(K)[topic];return x?.rows?.length?{type:'diagnostic',started:x.started,submitted:x.date,id:x.id,results:x.rows.map(cleanRow)}:null}
@@ -100,7 +124,7 @@ if(page==='practice'){
  const field=$('skill'),diff=$('difficulty');for(const s of ['All',...skills])field.add(new Option(s,s));if(skills.includes(params.get('skill')))field.value=params.get('skill');let current=[];
  function render(){const pool=bank.filter(q=>(field.value==='All'||(q.skills||[q.skill]).includes(field.value))&&(diff.value==='All'||q.level===diff.value));current=shuffle(distinctQuestions(pool)).slice(0,10);const marks=new Map();$('practice-count').textContent=current.length+' questions in this set';$('questions').replaceChildren();for(const [i,q] of current.entries()){
  let response='',feedback=el('p');feedback.setAttribute('aria-live','polite');const options=q.options?.includes(q.answer)?shuffle(q.options):[];const card=questionCard(q,i,options,null,v=>{response=v;feedback.textContent='';feedback.className=''});
- let input;const numeric=/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:\/[+-]?\d+(?:\.\d+)?)?%?$/.test(normalize(q.answer).replace(/(?<=\d),(?=\d{3}(?:,|\.|$))/g,''))||currencyPattern.test(moneyText(q.answer));const selfCheck=!options.length&&(!numeric||/give a rational|explain|justify|repeated addition|describe/i.test(plain(q.prompt)));if(!options.length){input=el('input');input.type='text';input.placeholder=normalize(q.answer).endsWith('%')?'Your answer (include %)':'Your answer';input.setAttribute('aria-label','Your answer');card.append(input)}
+ let input;const numeric=/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:\/[+-]?\d+(?:\.\d+)?)?%?$/.test(normalize(q.answer).replace(/(?<=\d),(?=\d{3}(?:,|\.|$))/g,''))||currencyPattern.test(moneyText(q.answer));const selfCheck=!options.length&&((!numeric&&!q.answerForm)||/give a rational|explain|justify|repeated addition|describe/i.test(plain(q.prompt)));if(!options.length){input=el('input');input.type='text';input.placeholder=({mixed:'e.g. 2 1/3',simplestFraction:'Simplified fraction, e.g. 3/4',fraction:'Fraction, e.g. 3/4',pair:'Separate answers with a semicolon',percent:'Your answer (include %)',decimal:'Your decimal answer',yesNo:'Yes or no'})[q.answerForm]||(normalize(q.answer).endsWith('%')?'Your answer (include %)':'Your answer');input.setAttribute('aria-label','Your answer');card.append(input)}
  const check=button('Check answer',()=>{const r=options.length?response:input.value.trim();if(!r){feedback.className='incorrect';feedback.textContent='Enter or choose an answer first.';return}if(selfCheck){solution.open=true;feedback.className='';feedback.textContent='Compare your response and working with the solution below.';grow('rose','bank:'+q.id);return}const marked=row(q,r,!options.length);feedback.textContent=marked.correct?'Correct!':'Incorrect — review the worked solution or try again.';feedback.className=marked.correct?'correct':'incorrect';mistake(q,r,marked.correct,'Skill Practice');if(marked.correct)grow('violet','practice:'+q.id);marks.set(q.id,marked.correct);if(marks.size===current.length&&field.value!=='All')window.vmCaClassroomAssessment?.('skills_practice',[...marks.values()].filter(Boolean).length,current.length,skills.indexOf(field.value));solution.open=true},'primary');card.append(check,feedback);const solution=el('details');solution.append(el('summary','Show answer and working'),htmlP(q.answer),htmlP(q.solution));card.append(solution);$('questions').append(card)}
  if(!current.length)$('questions').append(el('p','No questions match these filters. Choose another skill or difficulty.'));
  }
