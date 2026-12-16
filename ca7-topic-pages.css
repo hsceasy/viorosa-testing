@@ -84,3 +84,5 @@ body[data-topic="probability"] .diagram svg{width:100%;max-width:340px;height:au
 
 /* Financial records and longer comparison options. */
 body[data-topic="financial"] .diagram td{border:1px solid #c9b8c1;padding:6px 10px}body[data-topic="financial"] .diagram table{margin:8px auto}body[data-topic="financial"] .option .frac{line-height:1.2;flex-shrink:0}body[data-topic="financial"] .option{white-space:normal;overflow-wrap:break-word}
+/* Circle rules are visually distinct from examples and use proper mathematical units. */
+.vm-circle-formula{display:block;font-size:1.22rem;line-height:1.6;font-weight:700;color:#5d4868;background:#f1e8f4;border:1px solid #e0cde6;border-radius:10px;padding:10px 14px;margin:12px 0;max-width:100%;overflow-wrap:anywhere}
