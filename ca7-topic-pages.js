@@ -15,7 +15,7 @@ function math(value){
   for(const a of [...el.attributes])if(!((a.name==='class'&&a.value==='frac')||(a.name==='style'&&/^text-decoration:\s*overline;?$/i.test(a.value))))el.removeAttribute(a.name);
  }
  const walker=document.createTreeWalker(t.content,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
- for(const n of nodes){if(n.parentElement?.closest('.frac,sup,sub'))continue;const s=n.textContent;if(!/(?<![\w\d])[-−]?\d+\/\d+(?![\w\d])|[a-zA-Z0-9)]\^-?\d+|[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻]+|[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]/.test(s))continue;const frag=document.createElement('template');frag.innerHTML=esc(s).replace(/(?<![\w\d])([-−]?\d+)\/(\d+)(?![\w\d])/g,'<span class="frac"><span>$1</span><span>$2</span></span>').replace(/([a-zA-Z0-9)])\^(-?\d+)/g,'$1<sup>$2</sup>').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻]+/g,m=>'<sup>'+[...m].map(c=>'0123456789n+-'['⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻'.indexOf(c)]).join('')+'</sup>').replace(/[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]/g,c=>{const [a,b]=vulgar[c].split('/');return '<span class="frac"><span>'+a+'</span><span>'+b+'</span></span>'});n.replaceWith(frag.content);}
+ for(const n of nodes){if(n.parentElement?.closest('.frac,sup,sub'))continue;const s=n.textContent;if(!/\([a-zA-Z0-9 +−-]+\)\/\d+|[a-zA-Z]\/\d+|(?<![\w\d])[-−]?\d+\/\d+(?![\w\d])|[a-zA-Z0-9)]\^-?\d+|[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻]+|[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]/.test(s))continue;const frag=document.createElement('template');frag.innerHTML=esc(s).replace(/\(([a-zA-Z0-9 +−-]+)\)\/(\d+)/g,'<span class="frac"><span>$1</span><span>$2</span></span>').replace(/(?<![\w\d])([a-zA-Z])\/(\d+)/g,'<span class="frac"><span>$1</span><span>$2</span></span>').replace(/(?<![\w\d])([-−]?\d+)\/(\d+)(?![\w\d])/g,'<span class="frac"><span>$1</span><span>$2</span></span>').replace(/([a-zA-Z0-9)])\^(-?\d+)/g,'$1<sup>$2</sup>').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻]+/g,m=>'<sup>'+[...m].map(c=>'0123456789n+-'['⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻'.indexOf(c)]).join('')+'</sup>').replace(/[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]/g,c=>{const [a,b]=vulgar[c].split('/');return '<span class="frac"><span>'+a+'</span><span>'+b+'</span></span>'});n.replaceWith(frag.content);}
  return t.innerHTML;
 }
 function plain(v){const d=document.createElement('template');d.innerHTML=String(v??'');[...d.content.querySelectorAll('.frac')].reverse().forEach(x=>{if(x.children.length===2){const group=v=>/[+−\-*/]/.test(v.slice(1))?'('+v+')':v;const a=x.children[0].textContent,b=x.children[1].textContent;x.replaceWith(group(a)+'/'+group(b))}});d.content.querySelectorAll('sup').forEach(x=>x.replaceWith('^'+x.textContent));return d.content.textContent}
@@ -50,9 +50,35 @@ function equal(a,b){a=normalize(a).replace(/(?<=\d),(?=\d{3}(?:,|\.|$))/g,'');b=
  const num=x=>{if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:\/[+-]?\d+(?:\.\d+)?)?%?$/.test(x))return NaN;let [n,d]=x.replace('%','').split('/').map(Number);return n/(d??1)/(x.endsWith('%')?100:1)};let x=num(a),y=num(b);return Number.isFinite(x)&&Number.isFinite(y)&&Math.abs(x-y)<1e-10}
 
 // Ontario FDP answer forms are marked as forms, not just equivalent values.
+// Exact structural comparison of linear algebraic expressions, without evaluating user code.
+function algebraTerms(v,expanded=false){
+ v=plain(v).toLowerCase().replace(/[−–]/g,'-').replace(/[×·]/g,'*').replace(/÷/g,'/').replace(/\s+/g,'').replace(/cm(?:²|\^2)$/,'');
+ if(v.length>160)return null;
+ const strip=()=>{while(v.startsWith('(')&&v.endsWith(')')){let d=0,full=true;for(let i=0;i<v.length;i++){if(v[i]==='(')d++;if(v[i]===')')d--;if(d===0&&i<v.length-1){full=false;break}}if(!full)break;v=v.slice(1,-1)}};strip();
+ if(expanded){
+  const terms=v.match(/[+-]?[^+-]+/g);if(!terms||terms.join('')!==v)return null;const out={};
+  for(const t of terms){let m=t.match(/^([+-]?)(?:(\d+(?:\.\d+)?|\.\d+)\*?)?([a-z])$/),key,val;
+   if(m){key=m[3];val=(m[1]==='-'?-1:1)*Number(m[2]||1)}
+   else if((m=t.match(/^([+-]?)([a-z])\*(\d+(?:\.\d+)?)$/))){key=m[2];val=(m[1]==='-'?-1:1)*Number(m[3])}
+   else if(/^[+-]?(?:\d+(?:\.\d+)?|\.\d+)$/.test(t)){key='';val=Number(t)}
+   else return null;
+   if(Object.prototype.hasOwnProperty.call(out,key)||(!val&&(key!==''||terms.length>1)))return null;out[key]=val;
+  }return out;
+ }
+ const tokens=v.match(/\d+(?:\.\d+)?|\.\d+|[a-z]|[-+*/()]/g);if(!tokens||tokens.join('')!==v)return null;let k=0;
+ const scalar=n=>({'':n}),plus=(a,b,m=1)=>{let o={...a};for(const [x,y] of Object.entries(b))o[x]=(o[x]||0)+m*y;return o},scale=(a,m)=>Object.fromEntries(Object.entries(a).map(([x,y])=>[x,y*m])),constant=a=>Object.entries(a).every(([x,y])=>!x||Math.abs(y)<1e-12);
+ const mul=(a,b)=>{if(constant(a))return scale(b,a['']||0);if(constant(b))return scale(a,b['']||0);throw 0};
+ function atom(){const t=tokens[k++];if(t==='+')return atom();if(t==='-')return scale(atom(),-1);if(t==='('){let a=add();if(tokens[k++]!==')')throw 0;return a}if(/^[a-z]$/.test(t||''))return {[t]:1};if(/^(?:\d+(?:\.\d+)?|\.\d+)$/.test(t||''))return scalar(Number(t));throw 0}
+ function product(){let a=atom();while(k<tokens.length){const t=tokens[k];if(t==='*'){k++;a=mul(a,atom())}else if(t==='/'){k++;const b=atom();if(!constant(b)||!(b['']))throw 0;a=scale(a,1/b[''])}else if(t==='('||/^[a-z]$/.test(t)){a=mul(a,atom())}else break}return a}
+ function add(){let a=product();while(tokens[k]==='+'||tokens[k]==='-'){const t=tokens[k++];a=plus(a,product(),t==='+'?1:-1)}return a}
+ try{const a=add();return k===tokens.length&&Object.values(a).every(Number.isFinite)?a:null}catch{return null}
+}
+function sameAlgebra(a,b,expanded){const x=algebraTerms(a,expanded),y=algebraTerms(b,false);return !!x&&!!y&&[...new Set([...Object.keys(x),...Object.keys(y)])].every(k=>Math.abs((x[k]||0)-(y[k]||0))<1e-10)}
 function formMatch(response,expected,form){
  const clean=v=>plain(v).trim().toLowerCase().replace(/[−–]/g,'-').replace(/\s*\/\s*/g,'/').replace(/\s*%/g,'%').replace(/\s+/g,' ');
  const a=clean(response),b=clean(expected);
+ if(form==='algebraExpression'||form==='algebraExpanded')return sameAlgebra(response,expected,form==='algebraExpanded');
+ if(form==='sequence'){const parse=v=>v.split(/\s*[,;]\s*/);const x=parse(a),y=parse(b);return x.length===y.length&&x.every((v,i)=>/^[-+]?\d+(?:\.\d+)?$/.test(v)&&equal(v,y[i]))}
  if(form==='ratio'){
   const parse=v=>/^\d+(?:\.\d+)?(?:\s*:\s*\d+(?:\.\d+)?)+$/.test(v)?v.split(':').map(Number):null;const x=parse(a),y=parse(b);return !!x&&!!y&&x.length===y.length&&x.every((n,i)=>n===y[i]);
  }
@@ -137,7 +163,7 @@ if(page==='practice'){
  const field=$('skill'),diff=$('difficulty');for(const s of ['All',...skills])field.add(new Option(s,s));if(skills.includes(params.get('skill')))field.value=params.get('skill');let current=[];
  function render(){const pool=bank.filter(q=>(field.value==='All'||(q.skills||[q.skill]).includes(field.value))&&(diff.value==='All'||q.level===diff.value));current=shuffle(distinctQuestions(pool)).slice(0,10);const marks=new Map();$('practice-count').textContent=current.length+' questions in this set';$('questions').replaceChildren();for(const [i,q] of current.entries()){
  let response='',feedback=el('p');feedback.setAttribute('aria-live','polite');const options=q.options?.includes(q.answer)?shuffle(q.options):[];const card=questionCard(q,i,options,null,v=>{response=v;feedback.textContent='';feedback.className=''});
- let input;const numeric=/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:\/[+-]?\d+(?:\.\d+)?)?%?$/.test(normalize(q.answer).replace(/(?<=\d),(?=\d{3}(?:,|\.|$))/g,''))||currencyPattern.test(moneyText(q.answer));const selfCheck=!options.length&&((!numeric&&!q.answerForm)||/give a rational|explain|justify|repeated addition|describe/i.test(plain(q.prompt)));if(!options.length){input=el('input');input.type='text';input.placeholder=({ratio:'Ratio, e.g. 2:3',sharePair:'Enter both shares, e.g. 12 and 18',unitValue:'Your answer',bestBuyPair:'Pack and difference, e.g. A, 1.50',choiceText:'Your answer',mixed:'e.g. 2 1/3',simplestFraction:'Simplified fraction, e.g. 3/4',fraction:'Fraction, e.g. 3/4',pair:'Separate answers with a semicolon',percent:'Your answer (include %)',decimal:'Your decimal answer',yesNo:'Yes or no'})[q.answerForm]||(normalize(q.answer).endsWith('%')?'Your answer (include %)':'Your answer');input.setAttribute('aria-label','Your answer');card.append(input)}
+ let input;const numeric=/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:\/[+-]?\d+(?:\.\d+)?)?%?$/.test(normalize(q.answer).replace(/(?<=\d),(?=\d{3}(?:,|\.|$))/g,''))||currencyPattern.test(moneyText(q.answer));const selfCheck=!options.length&&((!numeric&&!q.answerForm)||/give a rational|explain|justify|repeated addition|describe/i.test(plain(q.prompt)));if(!options.length){input=el('input');input.type='text';input.placeholder=({algebraExpression:'Your expression, e.g. 3x+4',algebraExpanded:'Simplified expression, e.g. 3x+4',sequence:'Separate the values with commas',ratio:'Ratio, e.g. 2:3',sharePair:'Enter both shares, e.g. 12 and 18',unitValue:'Your answer',bestBuyPair:'Pack and difference, e.g. A, 1.50',choiceText:'Your answer',mixed:'e.g. 2 1/3',simplestFraction:'Simplified fraction, e.g. 3/4',fraction:'Fraction, e.g. 3/4',pair:'Separate answers with a semicolon',percent:'Your answer (include %)',decimal:'Your decimal answer',yesNo:'Yes or no'})[q.answerForm]||(normalize(q.answer).endsWith('%')?'Your answer (include %)':'Your answer');input.setAttribute('aria-label','Your answer');card.append(input)}
  const check=button('Check answer',()=>{const r=options.length?response:input.value.trim();if(!r){feedback.className='incorrect';feedback.textContent='Enter or choose an answer first.';return}if(selfCheck){solution.open=true;feedback.className='';feedback.textContent='Compare your response and working with the solution below.';grow('rose','bank:'+q.id);return}const marked=row(q,r,!options.length);feedback.textContent=marked.correct?'Correct!':'Incorrect — review the worked solution or try again.';feedback.className=marked.correct?'correct':'incorrect';mistake(q,r,marked.correct,'Skill Practice');if(marked.correct)grow('violet','practice:'+q.id);marks.set(q.id,marked.correct);if(marks.size===current.length&&field.value!=='All')window.vmCaClassroomAssessment?.('skills_practice',[...marks.values()].filter(Boolean).length,current.length,skills.indexOf(field.value));solution.open=true},'primary');card.append(check,feedback);const solution=el('details');solution.append(el('summary','Show answer and working'),htmlP(q.answer),htmlP(q.solution));card.append(solution);$('questions').append(card)}
  if(!current.length)$('questions').append(el('p','No questions match these filters. Choose another skill or difficulty.'));
  }
