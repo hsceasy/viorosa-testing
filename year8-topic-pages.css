@@ -79,3 +79,8 @@ main #vm-tabs{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
 
 /* Data displays remain readable at mobile widths. */
 .diagram{max-width:100%;min-width:0;overflow-x:auto}.diagram table{width:auto;max-width:100%;border-collapse:collapse;color:#493843}.diagram caption{font-weight:650;margin-bottom:6px}.diagram th{background:#f2e9f6;font-weight:650;padding:6px 12px;border:1px solid #c9b8c1}.diagram td{text-align:center}.diagram svg{display:block;margin:8px auto;max-width:100%;height:auto}.diagram p{max-width:100%;overflow-wrap:break-word}@media(max-width:620px){.diagram table td,.diagram table th{padding:6px 8px!important;font-size:.9rem}.diagram caption{font-size:.92rem}}
+/* Probability: retain the natural diagram scale and readable tables. */
+body[data-topic="probability"] .diagram svg{width:100%;max-width:340px;height:auto}body[data-topic="probability"] .diagram td{border:1px solid #c9b8c1;padding:6px 10px}body[data-topic="probability"] .diagram table{margin:8px auto}body[data-topic="probability"] .option .frac{line-height:1.2;flex-shrink:0}body[data-topic="probability"] .option{white-space:normal;overflow-wrap:break-word}
+
+/* Financial records and longer comparison options. */
+body[data-topic="financial"] .diagram td{border:1px solid #c9b8c1;padding:6px 10px}body[data-topic="financial"] .diagram table{margin:8px auto}body[data-topic="financial"] .option .frac{line-height:1.2;flex-shrink:0}body[data-topic="financial"] .option{white-space:normal;overflow-wrap:break-word}
