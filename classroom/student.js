@@ -1,5 +1,5 @@
 import {stagingConfig} from '../staging-supabase.js';
-import {showStudentBloom} from './student-bloom.js?v=y8b1';
+import {showStudentBloom} from './student-bloom.js?v=vicb1';
 import {loadTests} from './student-assessment.js?v=44';
 import {catalog} from './curriculum-catalog.js';
 const lessonMap=new Map(catalog.flatMap(t=>t.lessons.map(l=>[l.id,l])));

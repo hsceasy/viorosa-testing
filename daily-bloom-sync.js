@@ -12,7 +12,7 @@ export function validDay(key,d){
 function trueUnion(a,b){const r={...object(b),...object(a)};for(const [k,v] of Object.entries(object(b)))if(v===true)r[k]=true;return r;}
 export function mergeClassroomState(key,confirmed,local){
  const a=object(confirmed),b=object(local),merged={...a,...b};
- if(key===DAILY||key==='vm.daily.nsw8.v1'){
+ if(key===DAILY||['vm.daily.nsw8.v1','vm.daily.vic7.v1','vm.daily.vic8.v1'].includes(key)){
   merged.days={};
   for(const [k,v] of Object.entries(object(a.days)))if(validDay(k,v))merged.days[k]=v;
   for(const [k,v] of Object.entries(object(b.days))){
@@ -20,7 +20,7 @@ export function mergeClassroomState(key,confirmed,local){
    const prior=merged.days[k];
    if(!prior||(!prior.finished&&(v.finished||v.answers.length>prior.answers.length)))merged.days[k]=v;
   }
- }else if(key===PREVIEW||key==='viorosa.y8.daily-bloom.preview.v1'){
+ }else if(key===PREVIEW||['viorosa.y8.daily-bloom.preview.v1','viorosa.vic7.daily-bloom.preview.v1','viorosa.vic8.daily-bloom.preview.v1'].includes(key)){
   merged.visits=trueUnion(a.visits,b.visits);
   merged.blooms=trueUnion(a.blooms,b.blooms);
   const dates=[a.daily,b.daily].filter(x=>typeof x==='string').sort();
