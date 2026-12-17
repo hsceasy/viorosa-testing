@@ -1,5 +1,5 @@
 import {stagingConfig} from '../staging-supabase.js';
-import {initBloomTeacher} from './daily-bloom-teacher.js?v=1';
+import {initBloomTeacher} from './daily-bloom-teacher.js?v=hubs2';
 import {initAnalysis} from './assessment-analysis.js?v=41';
 import {initAssessmentBuilder} from './assessment-builder.js?v=43';
 import {catalog,lessonMap} from './curriculum-catalog.js';
