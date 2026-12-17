@@ -1,6 +1,6 @@
 // Use the original Canadian hub and lesson identifiers for classroom records.
 const data=window.vmCa7Topic,params=new URLSearchParams(location.search),checks=[...document.querySelectorAll('input[data-classroom-ca-lesson]')],requested=params.get('classroom');
-let cached;try{cached=localStorage.getItem('sb-srzfbojjtrbmflhsgczt-auth-token')}catch{}
+let cached;try{cached=localStorage.getItem('sb-jggvbmlifpyksgxjhpcb-auth-token')}catch{}
 if(data&&(cached||requested)){
  let ready=connect();
  window.vmCaClassroomAssessment=async(type,n,total,i)=>{if(!Number.isFinite(n)||!Number.isFinite(total)||total<=0||n<0||n>total)return;const c=await ready;if(!c)return;try{await c.check(await c.db.rpc('record_assessment',{p_student_id:c.member.id,p_assessment_id:data.hub+'#'+type+(i==null?'':'-'+(i+1)),p_assessment_type:type,p_score:Math.round(10000*n/total)/100}));c.say('Practice result saved to your classroom.')}catch{c.say('Online result could not be saved. Local results are retained.')}};
@@ -9,7 +9,7 @@ async function connect(){
  const banner=document.createElement('p');banner.setAttribute('role','status');banner.style.cssText='padding:12px;background:#e9eee3;border-radius:8px';(document.querySelector('main')||document.querySelector('.wrap')||document.body).prepend(banner);
  const say=t=>banner.textContent=t;say('Connecting classroom progress…');
  try{
- const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');const db=createClient('https://srzfbojjtrbmflhsgczt.supabase.co','sb_publishable_rBrE4fngo6aZVw_s3ln2nw_ndnOejQ3');const check=r=>{if(r.error)throw r.error;return r.data};
+ const {stagingConfig}=await import('./staging-supabase.js');const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');const db=createClient(stagingConfig().url,stagingConfig().key);const check=r=>{if(r.error)throw r.error;return r.data};
  const session=check(await db.auth.getSession()).session;if(!session){say('Not signed in. Progress stays on this device.');return}
  const user=check(await db.auth.getUser()).user;if(!user?.is_anonymous){banner.remove();return}
  const members=check(await db.from('students').select('id,username').eq('auth_user_id',user.id));const member=requested?members.find(m=>m.id===requested):members.length===1?members[0]:null;

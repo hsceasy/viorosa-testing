@@ -6,7 +6,7 @@ const lessonId=c=>file+'#'+c.closest('details[id]').id;
 const requested=new URLSearchParams(location.search).get('classroom');
 function openLesson(){const target=document.getElementById(location.hash.slice(1));if(!target||!target.matches('details'))return;document.querySelector('[data-tab="0"]')?.click();target.open=true;target.scrollIntoView({block:'start'});}
 openLesson();window.addEventListener('hashchange',openLesson);
-const key='sb-srzfbojjtrbmflhsgczt-auth-token';
+const key='sb-jggvbmlifpyksgxjhpcb-auth-token';
 let cached;try{cached=localStorage.getItem(key)}catch{}
 if(cached||requested) void connect();
 async function connect(){

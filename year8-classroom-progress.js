@@ -9,7 +9,7 @@ const lessonId=c=>topicFile+'#'+c.closest('details[id],article[id]').id;
 const requested=new URLSearchParams(location.search).get('classroom');
 function openLesson(){const target=document.getElementById(location.hash.slice(1));if(!target||!target.matches('details,article'))return;const panel=target.closest('section');const button=panel?.id?document.querySelector('button[aria-controls="'+CSS.escape(panel.id)+'"]'):document.querySelector('[data-tab="0"]');if(button&&panel?.hidden)button.click();if(target.matches('details'))target.open=true;else if(target.hidden){const card=document.querySelector('button[aria-controls="'+CSS.escape(target.id)+'"]');if(card)card.click();else target.hidden=false;}target.scrollIntoView({block:'start'});}
 if(document.readyState==='complete')openLesson();else window.addEventListener('load',openLesson,{once:true});window.addEventListener('hashchange',openLesson);
-const key='sb-srzfbojjtrbmflhsgczt-auth-token';
+const key='sb-jggvbmlifpyksgxjhpcb-auth-token';
 let cached;try{cached=localStorage.getItem(key)}catch{}
 if(cached||requested) void connect();
 async function connect(){
