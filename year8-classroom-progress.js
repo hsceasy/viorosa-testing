@@ -18,8 +18,8 @@ async function connect(){
  const say=t=>msg.textContent=t;
  say('Connecting classroom progress…');
  try{
- const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
- const db=createClient('https://srzfbojjtrbmflhsgczt.supabase.co','sb_publishable_rBrE4fngo6aZVw_s3ln2nw_ndnOejQ3');
+ const {stagingConfig}=await import('./staging-supabase.js');const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+ const db=createClient(stagingConfig().url,stagingConfig().key);
  const unwrap=r=>{if(r.error)throw r.error;return r.data};
  const session=unwrap(await db.auth.getSession()).session;if(!session){say('Not signed in. Progress stays on this device.');return;}
  const user=unwrap(await db.auth.getUser()).user;if(!user?.is_anonymous){banner.remove();return;}

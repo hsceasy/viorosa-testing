@@ -7,8 +7,8 @@ const adapter={getItem(k){return localStorage.getItem(prefix+k)},setItem(k,v){lo
 function sync(k,v){queue=queue.catch(()=>{}).then(async()=>{const {error}=await db.from('daily_bloom_state').upsert({student_id:membership,storage_key:k,payload:JSON.parse(v)},{onConflict:'student_id,storage_key'});if(error)throw error;note.textContent='Your classroom Daily Bloom progress is saved.'}).catch(()=>{note.textContent='Saved on this device. Classroom sync unavailable; reload to retry.'});}
 async function init(){
  if(!params.has('classroom'))return;
- const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
- db=createClient('https://srzfbojjtrbmflhsgczt.supabase.co','sb_publishable_rBrE4fngo6aZVw_s3ln2nw_ndnOejQ3');
+ const {stagingConfig}=await import('./staging-supabase.js');const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+ db=createClient(stagingConfig().url,stagingConfig().key);
  const {data,error}=await db.auth.getUser();if(error||!data.user?.is_anonymous)throw Error('Open Daily Bloom from your student dashboard.');
  membership=params.get('classroom');
  const m=await db.from('students').select('id,class_id').eq('id',membership).eq('auth_user_id',data.user.id).maybeSingle();if(m.error||!m.data)throw Error('Classroom profile unavailable.');

@@ -1,8 +1,9 @@
+import {stagingConfig} from '../staging-supabase.js';
 import {loadTests} from './student-assessment.js?v=44';
 import {catalog} from './curriculum-catalog.js';
 const lessonMap=new Map(catalog.flatMap(t=>t.lessons.map(l=>[l.id,l])));
 import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
-const db=createClient('https://srzfbojjtrbmflhsgczt.supabase.co','sb_publishable_rBrE4fngo6aZVw_s3ln2nw_ndnOejQ3');
+const db=createClient(stagingConfig().url,stagingConfig().key);
 const $=id=>document.getElementById(id), say=t=>$('status').textContent=t;
 const check=r=>{if(r.error)throw r.error;return r.data;};
 const node=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n;};

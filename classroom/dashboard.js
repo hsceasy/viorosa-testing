@@ -1,9 +1,10 @@
+import {stagingConfig} from '../staging-supabase.js';
 import {initBloomTeacher} from './daily-bloom-teacher.js?v=1';
 import {initAnalysis} from './assessment-analysis.js?v=41';
 import {initAssessmentBuilder} from './assessment-builder.js?v=43';
 import {catalog,lessonMap} from './curriculum-catalog.js';
 import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
-const db=createClient('https://srzfbojjtrbmflhsgczt.supabase.co','sb_publishable_rBrE4fngo6aZVw_s3ln2nw_ndnOejQ3');
+const db=createClient(stagingConfig().url,stagingConfig().key);
 const $=id=>document.getElementById(id), id=new URLSearchParams(location.search).get('class');
 const say=t=>$('status').textContent=t;
 const el=(tag,t)=>{const n=document.createElement(tag);n.textContent=t;return n;};
