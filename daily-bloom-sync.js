@@ -5,14 +5,14 @@ export function parseState(raw){try{return object(JSON.parse(raw||'{}'));}catch{
 export function validDay(key,d){
  return /^\d{4}-\d{2}-\d{2}$/.test(key)&&d?.date===key&&typeof d.finished==='boolean'&&
   Array.isArray(d.questions)&&d.questions.length===5&&new Set(d.questions.map(q=>q?.id)).size===5&&
-  d.questions.every(q=>q&&['id','topic','skill','prompt','answer','solution'].every(k=>typeof q[k]==='string'))&&
+  d.questions.every(q=>q&&['id','topic','skill','prompt','answer','solution'].every(k=>typeof q[k]==='string'))&&d.questions.every(q=>q.options===undefined||(Array.isArray(q.options)&&q.options.length>=2&&q.options.length<=8&&q.options.every(x=>typeof x==='string'&&x.length<=256)&&q.options.includes(q.answer)))&&
   Array.isArray(d.answers)&&d.answers.length<=5&&d.answers.every(a=>a&&typeof a.given==='string'&&typeof a.correct==='boolean')&&
   (!d.finished||d.answers.length===5);
 }
 function trueUnion(a,b){const r={...object(b),...object(a)};for(const [k,v] of Object.entries(object(b)))if(v===true)r[k]=true;return r;}
 export function mergeClassroomState(key,confirmed,local){
  const a=object(confirmed),b=object(local),merged={...a,...b};
- if(key===DAILY){
+ if(key===DAILY||key==='vm.daily.nsw8.v1'){
   merged.days={};
   for(const [k,v] of Object.entries(object(a.days)))if(validDay(k,v))merged.days[k]=v;
   for(const [k,v] of Object.entries(object(b.days))){
@@ -20,7 +20,7 @@ export function mergeClassroomState(key,confirmed,local){
    const prior=merged.days[k];
    if(!prior||(!prior.finished&&(v.finished||v.answers.length>prior.answers.length)))merged.days[k]=v;
   }
- }else if(key===PREVIEW){
+ }else if(key===PREVIEW||key==='viorosa.y8.daily-bloom.preview.v1'){
   merged.visits=trueUnion(a.visits,b.visits);
   merged.blooms=trueUnion(a.blooms,b.blooms);
   const dates=[a.daily,b.daily].filter(x=>typeof x==='string').sort();

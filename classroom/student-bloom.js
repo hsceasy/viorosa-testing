@@ -27,7 +27,8 @@ let request=0,currentMembership=null;
 export async function showStudentBloom(db,member){
  const root=$('student-bloom');if(!root)return;
  const seq=++request,c=member?.classroom;
- const eligible=!!(c?.is_active&&/^(NSW|New South Wales)$/i.test(c.curriculum)&&/^(year\s*)?7$/i.test(String(c.grade)));
+ const grade=Number(String(c?.grade||'').trim().replace(/^year\s*/i,''));
+ const eligible=!!(c?.is_active&&/^(NSW|New South Wales)$/i.test(c.curriculum)&&[7,8].includes(grade));
  root.hidden=!eligible;$('bloom-garden-shortcut').hidden=!eligible;
  const status=$('student-bloom-status'),total=$('student-bloom-total'),calendar=$('student-bloom-calendar'),cells=$('student-bloom-days'),retry=$('student-bloom-retry'),link=$('daily-bloom-link');
  // Immediately remove previous class data so it never flashes on a class switch.
@@ -39,7 +40,7 @@ export async function showStudentBloom(db,member){
  status.textContent='Loading your flowers…';
  retry.onclick=()=>showStudentBloom(db,member);
  try{
-  const {data,error}=await db.from('daily_bloom_state').select('payload').eq('student_id',member.id).eq('storage_key','vm.daily.nsw7.v1').maybeSingle();
+  const {data,error}=await db.from('daily_bloom_state').select('payload').eq('student_id',member.id).eq('storage_key','vm.daily.nsw'+grade+'.v1').maybeSingle();
   if(seq!==request||currentMembership!==member.id)return;
   if(error)throw error;
   if(typeof window.vmBloomArt!=='function'||!Array.isArray(window.vmBloomFlowers))throw Error('Flower illustrations unavailable');
