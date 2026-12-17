@@ -23,7 +23,7 @@ async function connect(){
  const unwrap=r=>{if(r.error)throw r.error;return r.data};
  const session=unwrap(await db.auth.getSession()).session;if(!session){say('Not signed in. Progress stays on this device.');return;}
  const user=unwrap(await db.auth.getUser()).user;if(!user?.is_anonymous){banner.remove();return;}
- const members=unwrap(await db.from('students').select('id,username').eq('auth_user_id',user.id));
+ const members=unwrap(await db.from('students').select('id,username'));
  const member=requested?members.find(m=>m.id===requested):members.length===1?members[0]:null;
  if(!member){say('Choose a classroom from your student dashboard to save online.');return;}
  const rows=unwrap(await db.from('progress').select('lesson_id,completed').eq('student_id',member.id).in('lesson_id',checks.map(lessonId)));
