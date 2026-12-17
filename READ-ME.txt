@@ -1,0 +1,44 @@
+VIOROSA MATHS — ONTARIO GRADE 7 AND 8 DAILY BLOOM (TEST ONLY)
+ 
+This update uses the approved Ontario Grade 7 and 8 course releases and extends
+the existing NSW/Victoria Daily Bloom integration. The approved course pages
+and question banks have been restored where missing or older in testing.
+It includes the Victoria integration too, so the new common files and both
+prior Victorian courses stay compatible even if the VIC patch was not uploaded.
+
+TEST DATABASE: jggvbmlifpyksgxjhpcb (never the main Supabase project).
+1. Run Viorosa-Test-ON-Grades7-8-Daily-Bloom-Migration.sql in the test SQL editor.
+   It requires the previous successful NSW Year 8 migration.
+2. Run Viorosa-Test-ON-Grades7-8-Daily-Bloom-Self-Test.sql in a NEW query.
+   It uses fictional fixtures in a rollback transaction.
+   Expect PASS for NSW 7, NSW 8, Victoria 7/8, Ontario 7/8.
+   Stop if any ERROR; don't upload until the database test passes.
+3. Unzip this file. Upload the CONTENTS of each numbered folder into
+   the root of viorosa-testing, one folder at a time in order (01–05).
+   Do NOT upload the numbered folders themselves or this README.
+   Each batch has fewer than 100 files. In batch 05 preserve the classroom/
+   and curriculum/ folders. Commit each batch to the test repository,
+   allow GitHub Pages to deploy, then hard refresh the published test site.
+   Do not delete any other existing website files.
+
+Live checks:
+- Open daily-bloom.html?region=on&year=7 and then ?region=on&year=8 as a guest.
+- Create test classes for Ontario Grade 7 and Grade 8. Use a test student,
+  complete five Daily Bloom questions, and confirm the earned flower appears
+  in the student dashboard garden and a tick appears under teacher Daily Bloom.
+- Mark an ordinary course skill-practice answer incorrect; check that future
+  Bloom sessions use this skill as evidence, not randomly label all work mastered.
+- Sign in on another device and check progress/flower history. Verify NSW/VIC
+  classroom gardens still load. This patch preserves existing IDs and database
+  rows; the live SQL self-test verifies the expected access constraints.
+- Grade selection is driven by verified classroom membership when logged in.
+
+Local checks: 1,560 selected Ontario questions, 30 topics, 244 skills, 361
+diagram/code figures; structural checks on the selected bank and independent
+recalculation of 145 applicable questions (no discrepancies). 55 JS syntax
+checks, simulated five-question flow and account sync checks across all
+six courses, teacher calendar and garden tests. Local browser launch failed
+because Chromium's binary is unavailable; actual browser and live Supabase
+checks remain necessary. Six pre-existing links to contact/faq/terms pages in
+the supplied testing snapshot are unresolved; they are unrelated to Ontario
+and have intentionally not been changed.
