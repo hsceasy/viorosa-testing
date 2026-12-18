@@ -1,5 +1,6 @@
 (() => {
 'use strict';
+if(window.vmCa7Topic?.province==='ontario'){import('./on7-topic-pages.js?v=onb1').catch(e=>{console.error(e);const n=document.createElement('p');n.textContent='Unable to load this lesson. Please reload the page.';document.querySelector('main')?.prepend(n)});return;}
 const data=window.vmCa7Topic, {province,provinceName,topic,title,skills,slugs,bank,diagnostic}=data, page=document.body.dataset.page, prefix=province+'_grade7_'+topic+'_';
 const file=p=>prefix+p+'.html', $=id=>document.getElementById(id), params=new URLSearchParams(location.search);
 const read=(k,f={})=>{try{return JSON.parse(localStorage.getItem(k)||'null')??f}catch{return f}};

@@ -1,7 +1,7 @@
 // Use the original Canadian hub and lesson identifiers for classroom records.
 const data=window.vmCa7Topic,params=new URLSearchParams(location.search),checks=[...document.querySelectorAll('input[data-classroom-ca-lesson]')],requested=params.get('classroom');
 let cached;try{cached=localStorage.getItem('sb-jggvbmlifpyksgxjhpcb-auth-token')}catch{}
-if(data&&(cached||requested)){
+if(data&&data.province!=='ontario'&&(cached||requested)){
  let ready=connect();
  window.vmCaClassroomAssessment=async(type,n,total,i)=>{if(!Number.isFinite(n)||!Number.isFinite(total)||total<=0||n<0||n>total)return;const c=await ready;if(!c)return;try{await c.check(await c.db.rpc('record_assessment',{p_student_id:c.member.id,p_assessment_id:data.hub+'#'+type+(i==null?'':'-'+(i+1)),p_assessment_type:type,p_score:Math.round(10000*n/total)/100}));c.say('Practice result saved to your classroom.')}catch{c.say('Online result could not be saved. Local results are retained.')}};
 }
