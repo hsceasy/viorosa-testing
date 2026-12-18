@@ -27,8 +27,8 @@ let request=0,currentMembership=null;
 export async function showStudentBloom(db,member){
  const root=$('student-bloom');if(!root)return;
  const seq=++request,c=member?.classroom;
- const grade=Number(String(c?.grade||'').trim().replace(/^year\s*/i,''));
- const region=/^(VIC|Victoria)$/i.test(String(c?.curriculum).trim())?'vic':/^(NSW|New South Wales)$/i.test(String(c?.curriculum).trim())?'nsw':null;
+ const grade=Number(String(c?.grade||'').trim().replace(/^(?:year|grade)\s*/i,''));
+ const region=/^(ON|Ontario)$/i.test(String(c?.curriculum).trim())?'on':/^(VIC|Victoria)$/i.test(String(c?.curriculum).trim())?'vic':/^(NSW|New South Wales)$/i.test(String(c?.curriculum).trim())?'nsw':null;
  const eligible=!!(c?.is_active&&region&&[7,8].includes(grade));
  root.hidden=!eligible;$('bloom-garden-shortcut').hidden=!eligible;
  const status=$('student-bloom-status'),total=$('student-bloom-total'),calendar=$('student-bloom-calendar'),cells=$('student-bloom-days'),retry=$('student-bloom-retry'),link=$('daily-bloom-link');
